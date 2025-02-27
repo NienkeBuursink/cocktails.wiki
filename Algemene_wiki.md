@@ -1,7 +1,15 @@
 Welcome to the cocktails wiki!
 
 ## Our GitHub strategy
-**How do we handle branches**
----
-We create seperate branches per feature
-ddfff
+**How do we handle branches**\
+We create seperate branches per feature, once we start to work on one of these features we deploy a new seperate branch for this feature with a specification for back-end or front-end
+
+**How de we handle pull-requests**\
+Be specific (always use a title and give a description) and ask questions if something is not clear, do not just do something.
+Language does not matter do what feels good for you (if you do have a preference notify your team)
+
+**How do we handle pull-review**\
+Front-enders review eachothers requests vice versa for the back-enders. For big features/commits to the main every teammember reviews the work. 
+
+**When, how, how often do we merge, and solve merge conflicts**\
+
