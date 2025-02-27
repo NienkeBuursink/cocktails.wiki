@@ -14,3 +14,8 @@ Front-enders review eachothers requests vice versa for the back-enders. For big 
 **When, how, how often do we merge, and solve merge conflicts**\
 When conflicts appear message your co-coder to make an appointment to review the code together (mostly after classes, if it is urgent call). <ins>Never solve a merge conflict on your own! Always do this with two or more teammembers.</ins> 
 
+**Pushing to main/dev main**\
+Once a week we check this. But push to "dev main" once you finish a feature (without errors) so your teammates are always up to date. As soon as possible test this feature with a teammate to push it to the main branch asap.
+
+
+
