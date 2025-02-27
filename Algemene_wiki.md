@@ -36,14 +36,40 @@ Use <ins>camelCase</ins> do not use - (kebab-case).
 **Quotationmarks**
 Use double qoutations ".
 
-### HTML
+### HTML/EJS
 
 **Script**\
 Below the footer with a defer.
 
-**
+**Semantic elements**\
+Use non-semantic elements as few as possible.
+
+**Partials**\
+Use partials for the set-up.
+- Header
+- Footer
+- Navigation bar
 
 ### CSS
+
+**Root**\
+Work with root as much as possible.
+- colors
+- fonts
+- 
+
+**Selectors**\
+Use classes and id's (no nth-of-type as this is impractical when you change elements in the HTML).
+
+**Nesting**\
+Nest within the selector using && .
+Example: see provided document.
+
+**Units for sizing**\
+Use rem (Absolutely do not use px!).
+Use view-width, vw (no percentage %).
+
+         
 
 ### JavaScript
 
