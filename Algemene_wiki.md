@@ -20,17 +20,32 @@ Once a week we check this. But push to "dev main" once you finish a feature (wit
 **How will we use issues and project board?**\
 We will use it to keep everything organized and straight to the point. If you assign something relativly important/big send a message in our Whatsapp chat and @the teammember. Once you discover a bug or something that needs fixing, mark it as an issue, if you are able to fix it within 5 minutes do this straight away to avoid a super duper big to-do list. If you will not assign yourself to the bug notify the person before just assigning the task to them without any context.
 
-##Coding Standards
+## Coding Standards
 
-###General
+### General
 
 **Comments**\
+Big components get a title. (block of three "slash-lines")
+Use smaller titles within these components (one "slash-line")
+Always describe what the code segment does <ins>above</ins> the codelines. (Do this often!)
+If necessary give an explanation of one line of code <ins>after</ins> the line of code.
 
-###HTML
+**Names**\
+Use <ins>camelCase</ins> do not use - (kebab-case).
 
-###CSS
+**Quotationmarks**
+Use double qoutations ".
 
-###JavaScript
+### HTML
+
+**Script**\
+Below the footer with a defer.
+
+**
+
+### CSS
+
+### JavaScript
 
 ###
 
