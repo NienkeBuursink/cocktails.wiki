@@ -20,6 +20,21 @@ Once a week we check this. But push to "dev main" once you finish a feature (wit
 **How will we use issues and project board?**\
 We will use it to keep everything organized and straight to the point. If you assign something relativly important/big send a message in our Whatsapp chat and @the teammember. Once you discover a bug or something that needs fixing, mark it as an issue, if you are able to fix it within 5 minutes do this straight away to avoid a super duper big to-do list. If you will not assign yourself to the bug notify the person before just assigning the task to them without any context.
 
+##Coding Standards
+
+###General
+
+**Comments**\
+
+###HTML
+
+###CSS
+
+###JavaScript
+
+###
+
+
 
 
 
