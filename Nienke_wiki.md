@@ -1,1 +1,2 @@
-# Week 1
+# Week 3
+Deze week hebben we vooral veel gebrainstormd. Ik heb bij het idee kiezen geholpen door middel van het uitzoeken voor welke onderwerpen API's te vinden zijn en of deze ook echt bruikbaar waren voor ons project. Hiermee hebben we uiteindelijk een goed onderwerp gevonden waar ook een goed bruikbare API voor is.\
