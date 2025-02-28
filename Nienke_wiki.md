@@ -11,7 +11,7 @@ Here is my code and how it looks in a webbrowser:
 ![CSS](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/css-results.png)
 ![Result](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/result-index.png)
 
-##Wireframes
+## Wireframes
 We have all made wireframes to make it a bit easier to wrap our minds around what we are actually gonna make, we compared them and I have noted all the must haves of them.  
 These are the wireframes I've made:  
 ![Wireframes](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/wireframes.png)  
