@@ -1,4 +1,4 @@
-![CSS](file:///Users/nienkebuursink/Documents/blok-tech/testje-glass/results/css-results.png)# Week 3
+# Week 3
 
 ## Brainstorming
 
@@ -8,8 +8,16 @@ This week we did a lot of brainstorming. I helped with choosing the topic for ou
 For our stylesheet I helped by collecting different kinds of inspiration like fonts and buttons. There were doubts in our group if the frosted glass idea could work for the color scheme and vibe of our app. So I made a simple code to test out if it was possible and how it would look. After a visual, we decided the frosted glass effect could definitely work.  
 
 Here is my code and how it looks in a webbrowser:  
-![CSS](file:///Users/nienkebuursink/Documents/blok-tech/testje-glass/results/css-results.png)
-![Result](file:///Users/nienkebuursink/Documents/blok-tech/testje-glass/results/result-index.png)
+![CSS](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/css-results.png)
+![Result](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/result-index.png)
+
+##Wireframes
+We have all made wireframes to make it a bit easier to wrap our minds around what we are actually gonna make, we compared them and I have noted all the must haves of them.  
+These are the wireframes I've made:  
+![Wireframes](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/wireframes.png)  
+
+And these are the notes we got out of them:  
+![Tops](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/tops-wireframes.png)
 
 
 
