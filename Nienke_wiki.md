@@ -9,6 +9,7 @@ For our stylesheet I helped by collecting different kinds of inspiration like fo
 
 Here is my code and how it looks in a webbrowser:  
 ![CSS](file:///Users/nienkebuursink/Documents/blok-tech/testje-glass/results/css-results.png)
+![Result](file:///Users/nienkebuursink/Documents/blok-tech/testje-glass/results/result-index.png)
 
 
 
