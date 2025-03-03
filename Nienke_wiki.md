@@ -1,3 +1,4 @@
+![](/Users/nienkebuursink/Documents/blok-tech/cocktails.wiki/images/nienke/dummyimage.jpeg)
 # Week 3
 
 ## Brainstorming
@@ -8,7 +9,9 @@ This week we did a lot of brainstorming. I helped with choosing the topic for ou
 For our stylesheet I helped by collecting different kinds of inspiration like fonts and buttons. There were doubts in our group if the frosted glass idea could work for the color scheme and vibe of our app. So I made a simple code to test out if it was possible and how it would look. After a visual, we decided the frosted glass effect could definitely work.  
 
 Here is my code and how it looks in a webbrowser:  
+
 ![CSS (still a dummy image)](file:///Users/nienkebuursink/Documents/blok-tech/cocktails.wiki/images/nienke/dummyimage.pdf)
+
 ![Result](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/result-index.png)
 
 ## Wireframes
