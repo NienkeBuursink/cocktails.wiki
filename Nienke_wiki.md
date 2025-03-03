@@ -1,3 +1,4 @@
+![](/Users/nienkebuursink/Documents/blok-tech/cocktails.wiki/images/nienke/dummyimage.jpeg)
 # Week 3
 
 ## Brainstorming
