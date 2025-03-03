@@ -10,7 +10,7 @@ For our stylesheet I helped by collecting different kinds of inspiration like fo
 
 Here is my code and how it looks in a webbrowser:  
 
-<img src="./images/nienke/dummyimage.pdf>
+<img src="./images/nienke/dummyimage.pdf">
 
 ![Result](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/result-index.png)
 
