@@ -45,4 +45,5 @@ Next we also looked at aviable API's and came up with specific concepts based on
 
 
 
+![Screenshot 2025-03-03 162417](https://github.com/user-attachments/assets/268a7e89-d7a4-4faa-b261-5ca6d1d79a99)
 
