@@ -22,8 +22,8 @@ We have all made wireframes to make it a bit easier to wrap our minds around wha
 
 These are the wireframes I've made and the notes I got out of them:  
 
-<img width="400" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
-<img width="400" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
+<img width="500" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
+<img width="200" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
 
 
