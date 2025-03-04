@@ -40,10 +40,18 @@ Next we also looked at aviable API's and came up with specific concepts based on
 - Cocktails - what mood, strong?, color? fruity, sour. -> many possibilities for design  
   [TheCocktailDB API](https://www.thecocktaildb.com/api.php) or [LCBO API](https://github.com/heycarsten/lcbo-api)
 
-## Narrowing it down
+## Narrowing It Down
 
+To make a choice between all the options, each of us created a top 3 of our favorite ideas. When we compared them, we noticed that all of us had written down the cocktail concept—so we decided to go with that. We checked the API to ensure it was usable and then got to work.  
 
+## Creating a Signature Style
 
+To gather inspiration, Lisa created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
 
-![Screenshot 2025-03-03 162417](https://github.com/user-attachments/assets/268a7e89-d7a4-4faa-b261-5ca6d1d79a99)
+![Moodboard](https://github.com/user-attachments/assets/ec1a161a-b540-4166-8cbb-19470beabe69)  
 
+We used this as a reference while developing our stylesheet. One design element we all liked was the **frosted glass effect**, so we plan to incorporate that into our design. Additionally, we found the cocktail-themed inspiration intresting. We will also use that as inspiration  
+
+### Next Steps  
+
+Up next, we 
