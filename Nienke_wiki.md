@@ -12,8 +12,8 @@ For our stylesheet I helped by collecting different kinds of inspiration like fo
 
 Here is my code and how it looks in a webbrowser:  
 
-<img width="554" alt="frosted glass CSS" src="https://github.com/user-attachments/assets/d8a806bb-d7da-44e7-b988-941723922ee6" />
-<img width="489" alt="frosted glass result" src="https://github.com/user-attachments/assets/9b20ec50-745a-41f1-98d4-22128aa7a1ac" />
+<img width="200" alt="frosted glass CSS" src="https://github.com/user-attachments/assets/d8a806bb-d7da-44e7-b988-941723922ee6" />
+<img width="200" alt="frosted glass result" src="https://github.com/user-attachments/assets/9b20ec50-745a-41f1-98d4-22128aa7a1ac" />
 
 
 ## Wireframes
@@ -22,8 +22,8 @@ We have all made wireframes to make it a bit easier to wrap our minds around wha
 
 These are the wireframes I've made and the notes I got out of them:  
 
-<img width="926" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
-<img width="316" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
+<img width="200" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
+<img width="200" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
 
 
