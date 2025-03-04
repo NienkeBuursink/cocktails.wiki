@@ -1,26 +1,30 @@
-![](/Users/nienkebuursink/Documents/blok-tech/cocktails.wiki/images/nienke/dummyimage.jpeg)
+
 # Week 3
 
 ## Brainstorming
 
 This week we did a lot of brainstorming. I helped with choosing the topic for our project by finding out for which topics APIs could be found and whether they were really useful for our project. This is how we narrowed down our choises and found a good topic for which there is also a useful API.
 
+
 ## Stylesheet
+
 For our stylesheet I helped by collecting different kinds of inspiration like fonts and buttons. There were doubts in our group if the frosted glass idea could work for the color scheme and vibe of our app. So I made a simple code to test out if it was possible and how it would look. After a visual, we decided the frosted glass effect could definitely work.  
 
 Here is my code and how it looks in a webbrowser:  
 
-<img src="./images/nienke/dummyimage.pdf">
+<img width="554" alt="frosted glass CSS" src="https://github.com/user-attachments/assets/d8a806bb-d7da-44e7-b988-941723922ee6" />
+<img width="489" alt="frosted glass result" src="https://github.com/user-attachments/assets/9b20ec50-745a-41f1-98d4-22128aa7a1ac" />
 
-![Result](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/result-index.png)
 
 ## Wireframes
-We have all made wireframes to make it a bit easier to wrap our minds around what we are actually gonna make, we compared them and I have noted all the must haves of them.  
-These are the wireframes I've made:  
-![Wireframes](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/wireframes.png)  
 
-And these are the notes we got out of them:  
-![Tops](file:///Users/nienkebuursink/Documents/blok-tech/wiki-images/tops-wireframes.png)
+We have all made wireframes to make it a bit easier to wrap our minds around what we are actually gonna make, we compared them and I have noted all the must haves of them.  
+
+These are the wireframes I've made and the notes I got out of them:  
+
+<img width="926" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
+<img width="316" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
+
 
 
 
