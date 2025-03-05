@@ -26,5 +26,10 @@ These are the wireframes I've made and the notes I got out of them:
 <img width="200" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
 
+# Week 4
+
+This week we started with the last bits of material. I felt like I did nod yet understand how the API's worked after this exercise, so I decided to try it with a different open-source API in my own code. This made me understand how it worked a lot better and 
+
+
 
 
