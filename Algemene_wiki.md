@@ -159,8 +159,23 @@ A potential feature could allow you to find additional cocktails for a party. Yo
 
 ![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
 
-# test results
 
-# wireframes
+# Test results
+
+We went to the cocktailbar called NJOY, which our teacher recommended to us. It was very cozy and the people there were really nice! We We did some observations here about our target audience, asked some questions and of course tried out some cocktails.  
+![njoy group picture](https://github.com/user-attachments/assets/705d8207-50e8-4110-af4e-f6fb8795e924). 
+https://github.com/user-attachments/assets/90e1eb4c-1c80-4676-97e5-34c049ea6db1
+![njoy menu](https://github.com/user-attachments/assets/75ccfd5e-1918-4fe1-b219-12965b1d1de9)
+
+
+
+
+
+## Our target audience
+
+While we went to the cocktail bar called 
+
+
+# Wireframes
 
 
