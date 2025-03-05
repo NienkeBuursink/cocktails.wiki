@@ -22,8 +22,8 @@ We have all made wireframes to make it a bit easier to wrap our minds around wha
 
 These are the wireframes I've made and the notes I got out of them:  
 
-<img width="500" alt="wireframeSketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
-<img width="200" alt="wireframeNotes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
+<img width="500" alt="wireframe first sketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
+<img width="200" alt="wireframe notes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
 
 # Week 4
@@ -32,7 +32,7 @@ These are the wireframes I've made and the notes I got out of them:
 
 This week we started with the last bits of material. I felt like I did nod yet understand how the API's worked after this exercise, so I decided to try it with a different open-source API in my own code. This made me understand how it worked a lot better and made me a little more confident.  
 
-<img width="839" alt="harryPotterAPI" src="https://github.com/user-attachments/assets/f8c25158-20cf-4c1e-ad67-92a57dec4591" />
+<img width="839" alt="code for Harry Potter API" src="https://github.com/user-attachments/assets/f8c25158-20cf-4c1e-ad67-92a57dec4591" />
 
 
 
