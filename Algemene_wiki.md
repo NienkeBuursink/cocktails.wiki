@@ -131,10 +131,17 @@ An app where you can find cocktail recipes. You can filter by ingredients, taste
 
 ## More Recipes  
 A potential feature could allow you to find additional cocktails for a party. You would specify how much extra money you are willing to spend, and the app would suggest recipes based on the ingredients you already have. This way, you can create a variety of cocktails without needing to buy too many extra ingredients.  
+- Would you use this feature?  
 
 ## Color Themes  
 - Which three colors do you associate with cocktails?  
 - Which color palette best suits cocktails?  
 - Which color palette do you find the most professional?  
-- Would you use this feature?  
+
+![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
+
+# test results
+
+# wireframes
+
 
