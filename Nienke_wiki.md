@@ -28,7 +28,14 @@ These are the wireframes I've made and the notes I got out of them:
 
 # Week 4
 
-This week we started with the last bits of material. I felt like I did nod yet understand how the API's worked after this exercise, so I decided to try it with a different open-source API in my own code. This made me understand how it worked a lot better and 
+## Getting used to API's
+
+This week we started with the last bits of material. I felt like I did nod yet understand how the API's worked after this exercise, so I decided to try it with a different open-source API in my own code. This made me understand how it worked a lot better and made me a little more confident.  
+
+<img width="839" alt="harryPotterAPI" src="https://github.com/user-attachments/assets/f8c25158-20cf-4c1e-ad67-92a57dec4591" />
+
+
+
 
 
 
