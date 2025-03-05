@@ -86,6 +86,7 @@ Drawing inspiration from the job stories, we created a list of requirements. Thi
 ![requirementlist](https://github.com/user-attachments/assets/9c5346e7-3312-4e71-87f2-621410145706)
 
 
+
 # Creating a brand identity
 
 To gather inspiration, Lisa created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
@@ -108,6 +109,8 @@ To narrow things down, each of us chose our favourite color and a few fonts. We 
 
 ![finetuning](https://github.com/user-attachments/assets/dd05e56a-37bc-4646-b5d8-daaf12dfd9b8)
 
+
+
 # Feedback
 ## General feedback:
 * Target Audience → Support your reasoning, but don’t just justify it yourselves. Conduct research and validate your decisions. It doesn’t have to be extensive, but make sure you can back up your design choices with objective facts. Don’t stay in your own bubble and make assumptions without verifying them.
@@ -126,6 +129,8 @@ To narrow things down, each of us chose our favourite color and a few fonts. We 
 * Allow users to add tips, which can be approved by the community.
 * Two-way doors → If something doesn’t work, you can easily go back. Test things out.
 * Good topic to add a lot of features.
+
+
 
 # Validating 
 
@@ -160,13 +165,13 @@ A potential feature could allow you to find additional cocktails for a party. Yo
 ![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
 
 
-# Test results
+
+# User journey
 
 We went to the cocktailbar called NJOY, which our teacher recommended to us. It was very cozy and the people there were really nice! We We did some observations here about our target audience, asked some questions and of course tried out some cocktails.  
 
 <img width="550" alt="NJOY group picture" src="https://github.com/user-attachments/assets/705d8207-50e8-4110-af4e-f6fb8795e924" />
 <img width="250" alt="NJOY menu" src="https://github.com/user-attachments/assets/75ccfd5e-1918-4fe1-b219-12965b1d1de9" />
-
 
 ## Our target audience
 
@@ -176,7 +181,22 @@ When we went to the cocktailbar, we noticed a few things:
 - Presentation and aesthetics played a role, as many guests took photos of their drinks before sipping.
 - The patrons and staff were very easy to talk to, they recommended us a few drinks.
 
-## Answers to our questions
+## Test results
+
+### First impressions
+The people there very enthusiastic about our idea. Here are some of the important things they said:  
+- They found the idea very useful, since they sometimes struggled with finding easy recipes online with specific ingredients. 
+- Others that did not yet have made cocktails of their own would also like to try it sometimes, this app would lower the threshold for them to make that first step.
+- They wondered how the filtering would work. Could they **exclude** ingredients they don't like, or only search for drinks that **include** that specific ingredient?
+- They asked if the app would include virgin cocktails too.
+
+### Party feature
+The feature for cocktail party's sounded like an interesting feature to the patrons there. They said it would be a fun idea to be able to find cocktails which would fit the theme that they had for their party.  
+For the staff it wasn't often they actually hosted a cocktail party at home since it was already their job. 
+
+### Colorscheme
+
+
 
 
 # Wireframes
