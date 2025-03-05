@@ -146,18 +146,18 @@ A potential feature could allow you to find additional cocktails for a party. Yo
 * Think About It: What makes our website unique?
 
 ## Own feedback:
-*Add the concept phase to our wiki for better insight for the teachers.
-*Another team has the same theme → What makes our website unique? Stay in touch with the other group to ensure it doesn’t become identical. This doesn’t have to be a problem, just document the design process properly to avoid issues like plagiarism.
-*Unique aspect on top of the available data – what really sets us apart?
-*Alcohol-related aspects → Think about the health factor. Alcohol-free cocktails could also make us unique. Including this in the wiki could be useful.
+* Add the concept phase to our wiki for better insight for the teachers.
+* Another team has the same theme → What makes our website unique? Stay in touch with the other group to ensure it doesn’t become identical. This doesn’t have to be a problem, just document the design process properly to avoid issues like plagiarism.
+* Unique aspect on top of the available data – what really sets us apart?
+* Alcohol-related aspects → Think about the health factor. Alcohol-free cocktails could also make us unique. Including this in the wiki could be useful.
 
 ## Classmates’ Input:
-*Instead of alcohol, use something else for a kick → Ginger.
-*Alternatives for traditional cocktails.
-*Tip! Swap one ingredient for another (e.g., replace pineapple with orange in a randomizer button).
-*Allow users to add tips, which can be approved by the community.
-*Two-way doors → If something doesn’t work, you can easily go back. Test things out.
-*Good topic to add a lot of features.
+* Instead of alcohol, use something else for a kick → Ginger.
+* Alternatives for traditional cocktails.
+* Tip! Swap one ingredient for another (e.g., replace pineapple with orange in a randomizer button).
+* Allow users to add tips, which can be approved by the community.
+* Two-way doors → If something doesn’t work, you can easily go back. Test things out.
+* Good topic to add a lot of features.
 
 # test results
 
