@@ -52,6 +52,18 @@ To gather inspiration, Lisa created a Pinterest board with various designs that 
 
 We used this as a reference while developing our stylesheet. One design element we all liked was the **frosted glass effect**, so we plan to incorporate that into our design. Additionally, we found the cocktail-themed inspiration intresting. We will also use that as inspiration  
 
-### Next Steps  
+To see if we could make the frosted glass work we tried to code it:
+![frosted glass](https://github.com/user-attachments/assets/416e0539-b2d2-4e34-8704-7d46f98dbb3e)
 
-Up next, we 
+
+### Stylesheet
+
+Up next, we got started on creating our stylesheet using our moodboard for inspiration:
+
+![Stylesheet](https://github.com/user-attachments/assets/a4e0a034-bea4-4845-bab4-80a3aac0a1c3)
+
+To narrow things down, each of us chose our favourite color and a few fonts. We chose a definitive font together, and will use the color options in our user trip.
+
+![finetuning](https://github.com/user-attachments/assets/dd05e56a-37bc-4646-b5d8-daaf12dfd9b8)
+
+
