@@ -47,9 +47,37 @@ To make a choice between all the options, each of us created a top 3 of our favo
 ## job stories
 To refine our concept we made job stories:
 
-- Wanneer ik een gezellige avond met vrienden wil hebben,
-Wil ik cocktails voor mijn vrienden maken 
-Zodat ik mijn bar skills kan laten zien en een leuke sfeer wil creëren 
+ When I want to have a fun evening with friends,  
+  I want to make cocktails for my friends  
+  So that I can showcase my bartending skills and create a great atmosphere.  
+
+- When I’m hosting a fancy/formal dinner,  
+  I want to easily find a delicious cocktail recipe that fits the theme  
+  So that my guests can enjoy a well-matched experience.  
+
+- When I’m throwing a party or having people over for the weekend,  
+  I want to make sure I have tasty drinks that everyone can enjoy  
+  So that I can make people happy and have an easy way to get tipsy and enjoy my weekend with friends.  
+
+- When I’m looking for a cocktail recipe,  
+  I want to be able to choose the flavor (sweet, sour, bitter)  
+  So that I can find something that matches my taste preferences (I don’t like bitter drinks).  
+
+- When I’m hosting a cocktail party,  
+  I want a tool that helps me find multiple cocktail options with just a few ingredients  
+  So that I can save money on groceries and avoid being left with too many leftover ingredients.  
+
+- When I want to make a cocktail,  
+  I want to find a recipe using the ingredients I already have  
+  So that I can finally use up the vodka that’s been sitting in my cabinet for a year.  
+
+- When I want to make a cocktail,  
+  I want to quickly find a recipe that matches what I have at home  
+  So that I can experiment without needing extra ingredients.  
+
+## concept so far
+
+Our concept is to create an app that allows users to enter the ingredients they have at home and receive a selection of possible cocktail recipes. These recipes will also be filtered based on the user's preferences.
 
 # Creating a brand identity
 
