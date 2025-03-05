@@ -170,7 +170,13 @@ We went to the cocktailbar called NJOY, which our teacher recommended to us. It 
 
 ## Our target audience
 
-While we went to the cocktail bar called 
+When we went to the cocktailbar, we noticed a few things:  
+- The age range varied more than we expected, with both younger and older patrons enjoying cocktails.
+- Groups of friends made up the majority of guests, emphasising the social aspect of cocktails.
+- Presentation and aesthetics played a role, as many guests took photos of their drinks before sipping.
+- The patrons and staff were very easy to talk to, they recommended us a few drinks.
+
+## Answers to our questions
 
 
 # Wireframes
