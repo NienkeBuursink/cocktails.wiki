@@ -179,7 +179,7 @@ When we went to the cocktailbar, we noticed a few things:
 - The age range varied more than we expected, with both younger and older patrons enjoying cocktails.
 - Groups of friends made up the majority of guests, emphasising the social aspect of cocktails.
 - Presentation and aesthetics played a role, as many guests took photos of their drinks before sipping.
-- The patrons and staff were very easy to talk to, they recommended us a few drinks.
+- The patrons and staff were very easy to talk to, they recommended us a few drinks. This only confirms the social dynamic they have going on.
 
 ## Test results
 
