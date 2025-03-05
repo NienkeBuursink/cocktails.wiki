@@ -5,7 +5,7 @@ We will be documenting our progress here.
 
 The first step we took was brainstorming on the concept we wanted to create. We did this by sitting together and brainstorming on different ideas: 
 
-##Initial Ideas
+## Initial Ideas
 
 - Music -> already done last year
 - Clothing
