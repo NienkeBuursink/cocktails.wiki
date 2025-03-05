@@ -1,7 +1,7 @@
 Welcome to the cocktails wiki!
 We will be documenting our progress here.
 
-# Getting started
+# concept
 
 The first step we took was brainstorming on the concept we wanted to create. We did this by sitting together and brainstorming on different ideas: 
 
@@ -44,7 +44,14 @@ Next we also looked at aviable API's and came up with specific concepts based on
 
 To make a choice between all the options, each of us created a top 3 of our favorite ideas. When we compared them, we noticed that all of us had written down the cocktail concept—so we decided to go with that. We checked the API to ensure it was usable and then got to work.  
 
-## Creating a Signature Style
+## job stories
+To refine our concept we made job stories:
+
+- Wanneer ik een gezellige avond met vrienden wil hebben,
+Wil ik cocktails voor mijn vrienden maken 
+Zodat ik mijn bar skills kan laten zien en een leuke sfeer wil creëren 
+
+# Creating a brand identity
 
 To gather inspiration, Lisa created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
 
