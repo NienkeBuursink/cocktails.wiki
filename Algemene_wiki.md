@@ -79,6 +79,13 @@ To refine our concept we made job stories:
 
 Our concept is to create an app that allows users to enter the ingredients they have at home and receive a selection of possible cocktail recipes. These recipes will also be filtered based on the user's preferences.
 
+## requirementlist
+
+Drawing inspiration from the job stories, we created a list of requirements. This will help us refine our concept and guide the development of features in our wireframes.
+
+![requirementlist](https://github.com/user-attachments/assets/9c5346e7-3312-4e71-87f2-621410145706)
+
+
 # Creating a brand identity
 
 To gather inspiration, Lisa created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
@@ -101,4 +108,33 @@ To narrow things down, each of us chose our favourite color and a few fonts. We 
 
 ![finetuning](https://github.com/user-attachments/assets/dd05e56a-37bc-4646-b5d8-daaf12dfd9b8)
 
+# Validating 
+
+To ensure we are on the right track and keep users in mind from the start, we will be doing a user journey. We have formulated the following questions
+ 
+## Introduction  
+Hi, we are working on a school project. We are studying web design and have been given the assignment to create a website that uses a database and develop a concept for it.  
+
+We would like to conduct a short user survey to validate our ideas so far and potentially gain new inspiration. Would you be willing to help us by answering a few questions?  
+
+It is important that you share your first impressions with us. There are no right or wrong answers—every piece of input is valuable to us.  
+
+## Concept  
+We would like to present a concept to you to see if it interests you and whether it is something you would use.  
+
+**Concept:**  
+An app where you can find cocktail recipes. You can filter by ingredients, taste, type of alcohol, etc. Additionally, you can fill out a short questionnaire to receive a personalized recipe recommendation. Within the app, you can discover even more recipes in various ways (homepage, related recipes). Think of it as a cocktail version of the Allerhande app.  
+
+- What are your first reactions?  
+- What appeals to you?  
+- What raises questions for you?  
+
+## More Recipes  
+A potential feature could allow you to find additional cocktails for a party. You would specify how much extra money you are willing to spend, and the app would suggest recipes based on the ingredients you already have. This way, you can create a variety of cocktails without needing to buy too many extra ingredients.  
+
+## Color Themes  
+- Which three colors do you associate with cocktails?  
+- Which color palette best suits cocktails?  
+- Which color palette do you find the most professional?  
+- Would you use this feature?  
 
