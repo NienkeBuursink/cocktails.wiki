@@ -141,11 +141,11 @@ A potential feature could allow you to find additional cocktails for a party. Yo
 ![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
 
 # Feedback
-## Feedback from other teams:
-* Target Audience → Support your reasoning, but don’t just justify it. Conduct research and validate your decisions. It doesn’t have to be extensive, but make sure you can back up your design choices with objective facts. Don’t stay in your own bubble and make assumptions without verifying them.
-* Think About It: What makes our website unique?
+## General feedback:
+* Target Audience → Support your reasoning, but don’t just justify it yourselves. Conduct research and validate your decisions. It doesn’t have to be extensive, but make sure you can back up your design choices with objective facts. Don’t stay in your own bubble and make assumptions without verifying them.
+* Think About what makes our website unique?
 
-## Own feedback:
+## Specific feedback:
 * Add the concept phase to our wiki for better insight for the teachers.
 * Another team has the same theme → What makes our website unique? Stay in touch with the other group to ensure it doesn’t become identical. This doesn’t have to be a problem, just document the design process properly to avoid issues like plagiarism.
 * Unique aspect on top of the available data – what really sets us apart?
