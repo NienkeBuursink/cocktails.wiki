@@ -41,4 +41,4 @@ When we were at the cocktailbar, we really needed to observe the vibe and people
 We started with making different directions in our repository based on our wireframes. This way we have a good overview of things to do and make. We will expand these views further when we have a concrete plan of all options on the app.
 
 ## Competentie D. Evalueren
-This week I will focus on making sure bycripticjs works for our server. I would also want to make sure the basic backend work is complete. For example the use of mongoDB for our login form.
+For next time, I will focus on making sure bycripticjs works for our server. I would also want to make sure the basic backend work is complete. For example the use of mongoDB for our login form.
