@@ -3,6 +3,18 @@
 
 ## Wireframes
 
+<img width="336" alt="Scherm­afbeelding 2025-03-06 om 10 05 45" src="https://github.com/user-attachments/assets/3ffa7480-319d-44fb-bd92-472a64b43394" />
+adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
+
+
+<img width="295" alt="Scherm­afbeelding 2025-03-06 om 10 05 19" src="https://github.com/user-attachments/assets/4ede0069-1831-4ae2-85fd-c6217ee438f3" />
+
+<img width="650" alt="Scherm­afbeelding 2025-03-06 om 10 04 41" src="https://github.com/user-attachments/assets/d3f9c53c-3dad-4f2d-bb92-fccfb36ea2ea" />
+
+
+<img width="1011" alt="Scherm­afbeelding 2025-03-06 om 10 04 28" src="https://github.com/user-attachments/assets/7d37a2c8-5add-44e2-a634-cc9a20bdc413" />
+
+
 
 Dit --> 
 <img width="359" alt="Scherm­afbeelding 2025-03-05 om 15 11 16" src="https://github.com/user-attachments/assets/f75ab75c-4445-4342-9eda-56b1046493fc" />
