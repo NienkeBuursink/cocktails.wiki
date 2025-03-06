@@ -32,3 +32,4 @@ Dit -->
 <img width="237" alt="image" src="https://github.com/user-attachments/assets/0e00e26c-7062-4c0f-ba7f-d946b480b386" />
 
 
+<img width="646" alt="image" src="https://github.com/user-attachments/assets/b8ed9048-dc19-46fd-9aa8-8a34ad1a9c26" />
