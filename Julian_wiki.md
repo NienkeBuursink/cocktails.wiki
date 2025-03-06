@@ -28,4 +28,7 @@ Dit -->
 
 <img width="592" alt="Scherm­afbeelding 2025-03-06 om 11 00 35" src="https://github.com/user-attachments/assets/5dde37fe-7940-4978-9d66-234ad62391b6" />
 
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/8f89fd3c-ddf4-4dd9-a4c5-764dcd9aa6bb" />
+<img width="237" alt="image" src="https://github.com/user-attachments/assets/0e00e26c-7062-4c0f-ba7f-d946b480b386" />
+
 
