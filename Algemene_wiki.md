@@ -201,5 +201,6 @@ The staff thought this one felt more chique and exclusive with the dark red tone
 
 # Wireframes
 ![image](https://github.com/user-attachments/assets/4c904aa9-57e4-40b5-8033-59770bfa01ca)
+We created these wireframes by combining the different wireframes each team member made, and this is the final result we arrived at. It’s not completely finished yet, but we will start coding and make adjustments along the way.
 
 
