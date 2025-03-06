@@ -206,16 +206,7 @@ We created these wireframes by combining the different wireframes each team memb
 # Login priorities
 Which personal data do we need from a user:  
 
-- Email address *  
-- Username *  
-- Password * → hashed  
-- Date of birth *  
-- Allergens  
-- Saved recipes  
-
-When users create an account on our website, we collect certain information to ensure a personalized and secure experience. Here’s why we ask for these details:
-
-Email address: This is necessary for verifying the user’s account and sending important information like password recovery links or updates about saved recipes.
+Email address: This is necessary for verifying the user’s account and sending important information like password recovery links or updates about saved recipes. We chose email address because the email address allows us to verify the user and provide a secure way to reset their password if they forget it. This enhances the overall security of the account. Also we can send important information such as notifications about new recipes, updates, offers, or alerts about saved recipes. This also provides an easy way for users to recover their account if they forget their password or have trouble accessing their account. However some users may be reluctant to provide their email address due to concerns about privacy or fears of receiving unwanted emails (spam). And they may feel overwhelmed by promotional emails. This could discourage some people from signing up.
 
 Username: A unique username lets users create their own identity on the website, helping with personalized features like saving recipes and keeping track of preferences.
 
