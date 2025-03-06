@@ -24,7 +24,9 @@ We will use it to keep everything organized and straight to the point. If you as
 
 ### General
 
-**Comments**\
+**Viewwidth**\
+Phone: 1546 x 423 pixels
+
 Big components get a title. (block of three "slash-lines")
 Use smaller titles within these components (one "slash-line")
 Always describe what the code segment does <ins>above</ins> the codelines. (Do this often!)
