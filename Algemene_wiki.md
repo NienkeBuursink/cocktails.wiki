@@ -195,9 +195,9 @@ The feature for cocktail party's sounded like an interesting feature to the patr
 For the staff it wasn't often they actually hosted a cocktail party at home since it was already their job. 
 
 ### Colorscheme
-
-
-
+We asked for what color scheme they would find more appealing. From the four that we picked out, they chose the one displayed below here. 
+<img width="1017" alt="Scherm­afbeelding 2025-03-06 om 10 25 42" src="https://github.com/user-attachments/assets/745e9282-7c51-4020-89ce-048bab514f17" />
+The staff thought this one felt more chique and exclusive with the dark red tones. Funnily enough their own cocktail bar fell mostly under this color scheme.
 
 # Wireframes
 
