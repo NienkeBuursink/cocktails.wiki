@@ -22,3 +22,10 @@ Dit -->
 
 <img width="811" alt="Scherm­afbeelding 2025-03-05 om 15 16 03" src="https://github.com/user-attachments/assets/4dca51e7-3736-47a2-bb4e-1bb37f7230d3" />
 
+
+
+<img width="399" alt="image" src="https://github.com/user-attachments/assets/be1c0f64-524c-41ba-94a0-52e246705050" />
+
+<img width="592" alt="Scherm­afbeelding 2025-03-06 om 11 00 35" src="https://github.com/user-attachments/assets/5dde37fe-7940-4978-9d66-234ad62391b6" />
+
+
