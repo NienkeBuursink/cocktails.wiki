@@ -203,4 +203,30 @@ The staff thought this one felt more chique and exclusive with the dark red tone
 ![image](https://github.com/user-attachments/assets/4c904aa9-57e4-40b5-8033-59770bfa01ca)
 We created these wireframes by combining the different wireframes each team member made, and this is the final result we arrived at. It’s not completely finished yet, but we will start coding and make adjustments along the way.
 
+# Login priorities
+Which personal data do we need from a user:  
+
+- Email address *  
+- Username *  
+- Password * → hashed  
+- Date of birth *  
+- Allergens  
+- Saved recipes  
+
+Collecting this information when creating an account on my website is essential to providing a personalized and secure user experience. Here's why these details are important:
+
+1. Email address: This is necessary for verifying the user and providing important information, such as password recovery or notifications about saved recipes and updates.
+
+2. Username: This allows the user to create a unique identity on the website, enabling personal interactions like saving recipes and tracking preferences.
+
+3. Password (hashed): The password is a crucial part of account security. By hashing the password, we ensure that the user’s data is securely stored, helping prevent unauthorized access.
+
+4. Date of birth: This information is important for verifying that the user meets the minimum age requirements for access to certain content, such as alcoholic cocktail recipes, and to offer a personalized experience based on the user's age.
+
+5. Allergens: Collecting allergen information is essential so we can alert users to ingredients they might want to avoid, making the website safer and more relevant to their needs.
+
+6. Saved recipes: Saving favorite recipes allows users to track their personal preferences and easily access their favorite drinks without having to search again.
+
+We decided that step 5 and 6 aren't a must but we will implement it eventually.
+
 
