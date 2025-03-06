@@ -9,3 +9,32 @@ I helped with choosing the styling. Together with the team, I looked at and disc
 ## Wireframes
 Everyone created wireframes to give an idea of what we wanted to make. These are the wireframes I created as an example to use.
 ![image](https://github.com/user-attachments/assets/d8be0b05-c375-4373-919c-db4df1c46120)
+
+# Week 4
+## Competentie A. Oriënteren en begrijpen
+This week, we went deeper into the material, and the teacher explained List.js. To fully understand it, I completed the assignment on DLO, which gave me a better idea of how it works and what I can do with it. 
+![image](https://github.com/user-attachments/assets/4813f7fd-6676-45af-b731-9b2a617175b1)
+![image](https://github.com/user-attachments/assets/750ba1a6-4937-49e9-b5ea-b7c7c79f6be8)
+After doing this, I discussed with my team how we were going to use it and why it could be useful to implement it in our own website.
+
+## Competentie B. Verbeelden en conceptualiseren
+I wrote job stories together with my team, with each person writing one or two. After that, we discussed which ones fit best and which were ideal to work with.  
+
+Furthermore, we finalized our concept:  
+*"Our concept is to create an app where users can enter the ingredients they have at home and receive a list of possible cocktail recipes. These recipes will also be filtered based on user preferences."*  
+
+After this, we created a requirement list to determine what we would finalize and include in our website. We did this using MSCW.
+
+Furthermore me and my team looked at what we gathered in our stylesheet, and we discussed which font and color palette we would be using in our website.  
+
+Additionally, I made my screens hi-fi, but I was still missing images and icons. However, they contained the important information, and my team members were able to follow them.
+![Screenshot 2025-03-06 205848](https://github.com/user-attachments/assets/9c213885-632f-4314-a2f1-125a564ee475)
+
+In the end, a combination of everyone's sketches was used to create a different version of the hi-fi screens. These were not 100% finished because we wanted to start coding as soon as possible and make adjustments where needed.
+![Screenshot 2025-03-06 144014](https://github.com/user-attachments/assets/3a99cbf0-4aa8-4972-9674-7da43377e910)
+
+## Competentie C. Prototypen en uitwerken
+We started with making different directions in our repository based on our wireframes. This way we have a good overview of things to do and make. We will expand these views further when we have a concrete plan of all options on the app.
+
+## Competentie D. Evalueren
+I haven't received any feedback on my work yet because I haven't started coding. But  i will definitely ask before i push my work and make changes. And i will make sure the task which is assigned to me is finished. 
