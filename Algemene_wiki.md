@@ -213,19 +213,19 @@ Which personal data do we need from a user:
 - Allergens  
 - Saved recipes  
 
-Collecting this information when creating an account on my website is essential to providing a personalized and secure user experience. Here's why these details are important:
+When users create an account on our website, we collect certain information to ensure a personalized and secure experience. Here’s why we ask for these details:
 
-1. Email address: This is necessary for verifying the user and providing important information, such as password recovery or notifications about saved recipes and updates.
+Email address: This is necessary for verifying the user’s account and sending important information like password recovery links or updates about saved recipes.
 
-2. Username: This allows the user to create a unique identity on the website, enabling personal interactions like saving recipes and tracking preferences.
+Username: A unique username lets users create their own identity on the website, helping with personalized features like saving recipes and keeping track of preferences.
 
-3. Password (hashed): The password is a crucial part of account security. By hashing the password, we ensure that the user’s data is securely stored, helping prevent unauthorized access.
+Password (hashed): Security is a top priority, so we hash the password before storing it, ensuring that users’ data is kept safe and preventing unauthorized access.
 
-4. Date of birth: This information is important for verifying that the user meets the minimum age requirements for access to certain content, such as alcoholic cocktail recipes, and to offer a personalized experience based on the user's age.
+Date of birth: We ask for this to make sure users meet the minimum age requirements for certain content, like alcoholic cocktail recipes, and to offer a more tailored experience based on their age.
 
-5. Allergens: Collecting allergen information is essential so we can alert users to ingredients they might want to avoid, making the website safer and more relevant to their needs.
+Allergens: While not essential, asking about allergens would allow us to notify users of any ingredients they might want to avoid, making the website safer and more helpful.
 
-6. Saved recipes: Saving favorite recipes allows users to track their personal preferences and easily access their favorite drinks without having to search again.
+Saved recipes: Although optional, letting users save their favorite recipes would make it easy for them to access their top drinks without having to search again.
 
 We decided that step 5 and 6 aren't a must but we will implement it eventually.
 
