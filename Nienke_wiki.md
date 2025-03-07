@@ -38,7 +38,7 @@ This week we started with the last bits of material, with an amiibo API. I felt 
 When we were at the cocktailbar, we really needed to observe the vibe and people there. The choices we had already made about our stylesheet were validated there since all the comments were positive about the existing options and they could explain why they had a preference towards that choice. I also took note of the different opinions and questions about the concept. This way we can ensure that when we make the app, we know where to focus on.
 
 ## Competentie C. Prototypen en uitwerken
-We started with making different directions in our repository based on our wireframes. This way we have a good overview of things to do and make. We will expand these views further when we have a concrete plan of all options on the app.
+We started with making different directories in our repository based on our wireframes. This way we have a good overview of things to do and make. We will expand these views further when we have a concrete plan of all options on the app.
 
 ## Competentie D. Evalueren
 For next time, I will focus on making sure bycripticjs works for our server. I would also want to make sure the basic backend work is complete. For example the use of mongoDB for our login form.
