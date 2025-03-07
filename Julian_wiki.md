@@ -33,3 +33,10 @@ Dit -->
 
 
 <img width="646" alt="image" src="https://github.com/user-attachments/assets/b8ed9048-dc19-46fd-9aa8-8a34ad1a9c26" />
+
+<img width="578" alt="Scherm­afbeelding 2025-03-07 om 12 47 04" src="https://github.com/user-attachments/assets/4034d0f9-dbe0-4876-beb0-c265fc6804d4" />
+
+<img width="687" alt="image" src="https://github.com/user-attachments/assets/ca745c2f-6639-42e2-93e0-4b33f70bfbd5" />
+
+
+
