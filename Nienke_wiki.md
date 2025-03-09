@@ -42,3 +42,9 @@ We started with making different directories in our repository based on our wire
 
 ## Competentie D. Evalueren
 For next time, I will focus on making sure bycripticjs works for our server. I would also want to make sure the basic backend work is complete. For example the use of mongoDB for our login form.
+
+
+
+# Week 5
+I started this week with trying out bcrypt. I first watched a video from Sam Meech-Ward about what bcrypt was and how to use it:  
+[Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
