@@ -46,5 +46,5 @@ For next time, I will focus on making sure bycripticjs works for our server. I w
 
 
 # Week 5
-I started this week with trying out bcrypt. I first watched a video from Sam Meech-Ward about what bcrypt was and how to use it:  
-[Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
+I started this week with trying out bcrypt. I first watched a video from Sam Meech-Ward about what bcrypt was and how to use it: [Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
+He also mentioned why you should use bcrypt and not another hashing algorithm like MD5 and SHA1. bcrypt is much more secure for users.
