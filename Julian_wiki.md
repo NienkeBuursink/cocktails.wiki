@@ -38,5 +38,8 @@ Dit -->
 
 <img width="687" alt="image" src="https://github.com/user-attachments/assets/ca745c2f-6639-42e2-93e0-4b33f70bfbd5" />
 
+<img width="694" alt="image" src="https://github.com/user-attachments/assets/9ffb0fc1-71b3-4729-ae5b-6a5c182ee23d" />
+<img width="563" alt="image" src="https://github.com/user-attachments/assets/c441f1d8-7192-4ec3-a756-7e22d7d8e3dd" />
+
 
 
