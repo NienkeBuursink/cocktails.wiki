@@ -40,6 +40,8 @@ Dit -->
 
 <img width="694" alt="image" src="https://github.com/user-attachments/assets/9ffb0fc1-71b3-4729-ae5b-6a5c182ee23d" />
 <img width="563" alt="image" src="https://github.com/user-attachments/assets/c441f1d8-7192-4ec3-a756-7e22d7d8e3dd" />
+<img width="1051" alt="image" src="https://github.com/user-attachments/assets/38d9fa7e-e8b8-4903-8a91-d12a146db412" />
+
 
 
 
