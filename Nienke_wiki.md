@@ -50,6 +50,6 @@ I started this week with trying out bcrypt. I first watched a video from Sam Mee
 He also mentioned why you should use bcrypt and not another hashing algorithm like MD5 and SHA1: bcrypt is much more secure for users, because the hashed password is not easily reverted to the original input. That's why we are going to use bcrypt.  
 
 I had some errors with the coding. Most of them I fixed on my own, but one I could not figure out. It seemed like the bcrypt did not import properly. So I did some research and it turned out that there are different module syntaxes and you can not combine require and import in the same server. I chose to only use the require method, this is the default method and many packages are only allowed to be used with a require syntax.  
-[Require or import](https://medium.com/@interviewer.live/require-vs-import-in-node-js-understanding-the-difference-e45ae1d2e2d3)
-<img width="574" alt="bcrypt" src="https://github.com/user-attachments/assets/e973bc4f-c538-40ba-adaf-6acfa3df3370" />
+[Require or import](https://medium.com/@interviewer.live/require-vs-import-in-node-js-understanding-the-difference-e45ae1d2e2d3)  
+<img width="650" alt="bcrypt" src="https://github.com/user-attachments/assets/e973bc4f-c538-40ba-adaf-6acfa3df3370" />
 
