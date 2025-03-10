@@ -34,7 +34,7 @@ In the end, a combination of everyone's sketches was used to create a different 
 ![Screenshot 2025-03-06 144014](https://github.com/user-attachments/assets/3a99cbf0-4aa8-4972-9674-7da43377e910)
 
 ## Competentie C. Prototypen en uitwerken
-We started with making different directions in our repository based on our wireframes. This way we have a good overview of things to do and make. We will expand these views further when we have a concrete plan of all options on the app.
+-
 
 ## Competentie D. Evalueren
 I haven't received any feedback on my work yet because I haven't started coding. But  i will definitely ask before i push my work and make changes. And i will make sure the task which is assigned to me is finished. 
