@@ -51,9 +51,18 @@ For next time, I will focus on making sure bycripticjs works for our server. I w
 I started this week with trying out bcrypt. I first watched a video from Sam Meech-Ward about what bcrypt was and how to use it: [Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
 He also mentioned why you should use bcrypt and not another hashing algorithm like MD5 and SHA1: bcrypt is much more secure for users, because the hashed password is not easily reverted to the original input. That's why we are going to use bcrypt.  
 
-I had some errors with the coding. Most of them I fixed on my own, but one I could not figure out. It seemed like the bcrypt did not import properly. So I did some research and it turned out that there are different module syntaxes and you can not combine require and import in the same server. I chose to only use the require method, this is the default method and many packages are only allowed to be used with a require syntax.  
-[Require or import](https://medium.com/@interviewer.live/require-vs-import-in-node-js-understanding-the-difference-e45ae1d2e2d3)  
+I had some errors with the coding. Most of them I fixed on my own, but one I could not figure out. It seemed like the bcrypt did not import properly. So I did some research and it turned out that there are different module syntaxes and you can not combine require and import in the same server. I chose to only use the require method, this is the default method and many packages are only allowed to be used with a require syntax, so it felt more safe to use. [Require or import](https://medium.com/@interviewer.live/require-vs-import-in-node-js-understanding-the-difference-e45ae1d2e2d3)  
 <img width="750" alt="bcrypt" src="https://github.com/user-attachments/assets/e973bc4f-c538-40ba-adaf-6acfa3df3370" />
 
-## Cross-site scripting
+## Security
+I made the log in and sign up functions even more secure by preventing cross-site scripting with the xss add-on. This causes hackers to not be able to use scripts anywhere on the site, like the url or forms. If they do, the script gets turned into a not-dangerous string of text.  
+
+For some extra security and also user experience, I validated any input forms with [validator.js](https://github.com/validatorjs/validator.js/). This is a library that validates and sanitizes strings. I did have to modify my code for this, since grouping all the different inputs together was not ideal.  
+<img width="1221" alt="validateSignUP" src="https://github.com/user-attachments/assets/2c28364e-c437-408e-9c13-733ea85a9e97" />  
+
+When you have signed up, your info is sent to the mongodb collection. I wanted to make it so when you're logging in after having signed up already, you could log in with either your username or your email adress. This is how the updated version of the loggedIn function looks:  
+<img width="750" alt="nameOrMail" src="https://github.com/user-attachments/assets/ded475ec-9146-4188-907f-5042dd3aebc7" />  
+
+I am still debating on how to validate the password and what we should ask the users to do when making a password (symbols, numbers etc). I will ask my teammates and other people about this the next time I see them.
+
 
