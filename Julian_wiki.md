@@ -43,5 +43,11 @@ Dit -->
 <img width="1051" alt="image" src="https://github.com/user-attachments/assets/38d9fa7e-e8b8-4903-8a91-d12a146db412" />
 
 
+<img width="653" alt="image" src="https://github.com/user-attachments/assets/f3f73826-08d3-4d55-8a9b-9e1cfd3eaced" />
+
+<img width="384" alt="image" src="https://github.com/user-attachments/assets/1838eff3-f547-4128-91cb-5d2bdbd78349" />
+Are these required? ^
+
+
 
 
