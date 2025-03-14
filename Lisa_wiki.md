@@ -66,11 +66,56 @@ The feedback from the user trip will help us improve our design. We found out th
 
 </details>
 
+# Week 5
 
+This week, my focus was on finalizing our design style so I could begin coding.
 
+During our feedback session, we received some surprising input. Our teacher pointed out that the colorful, playful design we had developed might not be the best fit for the cocktail concept. He associated cocktails more with luxury, rather than the fun, vibrant style we had been working on. Initially, this feedback came as a shock, but we decided to test it further. I created two design styles: one more playful and tropical, and the other more elegant and chic.
 
+![Variations Stylesheets](https://github.com/user-attachments/assets/68dcf3aa-5d20-42bb-be9e-a8b43acf3c01)
 
-# week 5
+Based on these styles, I designed two homepages to clearly convey the look and feel of each concept.
 
-Following up on the feedback we have recieved, I made two iterations for the look and feel of our website. One was more tropical and playful and the other was chique and fancy. We asked the class which one they liked more, and they said they liked the fancier one the most. one of the reasonings was that we explained that one of the filter options we have is to find cocktails that are not too expensive. And overall most liked the playfull design.
+![Tropical](https://github.com/user-attachments/assets/6a738bb2-ca3f-4028-b141-1a0c33fcc8b9)  
+![Chic](https://github.com/user-attachments/assets/4e531f70-26cd-4cc1-a127-285a3656f0fa)
+
+Here are some iterations from my design process:
+
+![Iterations](https://github.com/user-attachments/assets/3f4c6036-93a1-436d-b9e7-d07f47a1c98f)
+
+To validate which style would resonate better with our target audience, I asked our class for feedback. I briefly explained our concept and asked them which design they thought would fit best.
+
+The majority preferred the tropical design. They explained that, since our concept is more DIY than a paid experience, they felt this design was a better match. We also mentioned a potential feature that would allow users to create a cocktail menu within a budget, which they felt aligned more with the tropical style.
+
+Other peers I spoke to gave similar feedback.
+
+With the validated design, I began refining our stylesheet.
+
+I also worked on logo iterations and asked my teammates for their preferences.
+
+![Logo Iterations](https://github.com/user-attachments/assets/5b4a350d-9568-4dd2-9cea-90b0a6c38a8b)
+
+Additionally, I researched text styles. The font sizes I had used in the design variants were too small, which was pointed out in feedback from peers.
+
+![Font Size Issue](https://github.com/user-attachments/assets/a386a5cf-a8e6-4e59-9db3-59f018a412d8)
+
+To improve consistency across the site, I tested different settings for images from our database. Since the images varied in style, it was important to make them cohesive to create a unified feel for the website.
+
+![Image Settings Test](https://github.com/user-attachments/assets/6f80fffd-502b-4661-ac83-1abcf9886e58)
+
+I used all of this feedback to refine the stylesheet:
+
+![Final Stylesheet](https://github.com/user-attachments/assets/a3c06d54-282e-4050-8b77-228d6f06cc43)
+
+I also made sure the colors had enough contrast for accessibility:
+
+![Contrast Check](https://github.com/user-attachments/assets/befed051-51f5-4b17-844e-bdbcc1b1e734)
+
+Finally, I organized our Figma workspace so that everyone could easily find what they needed.
+
+Before:  
+![Before Figma Organization](https://github.com/user-attachments/assets/c6995337-296a-4ab4-bc78-829966a720d5)
+
+After:  
+![After Figma Organization](https://github.com/user-attachments/assets/63d7f068-232b-4529-89f1-8959a1d76752)
 
