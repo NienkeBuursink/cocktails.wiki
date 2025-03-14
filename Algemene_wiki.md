@@ -2,7 +2,7 @@ Welcome to the cocktails wiki!
 We will be documenting our progress here.
 
 <details>
-  <summary>Click to expand</summary>
+  <summary># Click to expand</summary>
   This is the hidden content that will appear when you click the summary.
 </details>
 
