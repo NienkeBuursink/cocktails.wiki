@@ -34,6 +34,41 @@ To stay on the right track, we gathered feedback during feedback sessions. We sp
 
 </details>
 
+# Week 4  
+
+<details>  
+<summary><h2>What I Did This Week</h2></summary>  
+
+This week, my main focus was on developing a signature style for our website. We continued brainstorming different design directions and started making concrete choices.  
+
+![Stylesheet Brainstorm](https://github.com/user-attachments/assets/91a637ac-62c7-41cf-910a-a95555fda573)  
+
+To validate our design decisions, I created a document with targeted questions for our user trip. This will help us gather user insights and refine our approach.  
+
+![User Trip](https://github.com/user-attachments/assets/a16aa33d-c966-4604-8572-091ca7d64050)  
+
+</details>  
+
+<details>  
+<summary><h2>Competencies</h2></summary>  
+
+### A. Orientation and Understanding  
+This week, I primarily focused on refining the visual style. I organized and iterated on our brainstorming ideas to create multiple design variations.  
+
+### B. Visualization and Conceptualization  
+To ensure our design choices align with user expectations, I prepared a document with structured questions for our user trip.  
+
+### C. Prototyping and Development  
+To maintain a user-friendly approach, I formulated key questions that will guide our user trip and help us improve our design.  
+
+### D. Evaluation  
+Insights from our user trip highlighted areas for improvement in our design. We realized that our target audience spans a much wider age range than we initially thought. As a result, we aim to adjust our design to better accommodate a broader audience.  
+
+</details>  
+
+
+
+
 
 # week 5
 
