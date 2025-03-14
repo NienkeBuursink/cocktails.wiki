@@ -34,37 +34,37 @@ To stay on the right track, we gathered feedback during feedback sessions. We sp
 
 </details>
 
-# Week 4  
+# Week 4
 
-<details>  
-<summary><h2>What I Did This Week</h2></summary>  
+<details>
+<summary><h2>What I Did This Week</h2></summary>
 
-This week, my main focus was on developing a signature style for our website. We continued brainstorming different design directions and started making concrete choices.  
+This week I mainly focused on creating a signature style for our website. We did some more brainstorming about the styles and started making some actual choices.
 
-![Stylesheet Brainstorm](https://github.com/user-attachments/assets/91a637ac-62c7-41cf-910a-a95555fda573)  
+![Stylesheet Brainstorm](https://github.com/user-attachments/assets/91a637ac-62c7-41cf-910a-a95555fda573)
 
-To validate our design decisions, I created a document with targeted questions for our user trip. This will help us gather user insights and refine our approach.  
+To check if we're on the right track, I made a document with questions for our user trip. This way, we can get feedback from users and see if we’re doing the right thing.
 
-![User Trip](https://github.com/user-attachments/assets/a16aa33d-c966-4604-8572-091ca7d64050)  
+![User Trip](https://github.com/user-attachments/assets/a16aa33d-c966-4604-8572-091ca7d64050)
 
-</details>  
+</details>
 
-<details>  
-<summary><h2>Competencies</h2></summary>  
+<details>
+<summary><h2>Competencies</h2></summary>
 
 ### A. Orientation and Understanding  
-This week, I primarily focused on refining the visual style. I organized and iterated on our brainstorming ideas to create multiple design variations.  
+I spent most of my time focusing on the visual style. I took our brainstorming ideas and made a few different iterations to see what works best.
 
 ### B. Visualization and Conceptualization  
-To ensure our design choices align with user expectations, I prepared a document with structured questions for our user trip.  
+To make sure we’re on the right path, I created a document with questions for the user trip. This will help us gather opinions from actual users.
 
 ### C. Prototyping and Development  
-To maintain a user-friendly approach, I formulated key questions that will guide our user trip and help us improve our design.  
+I tried to think ahead about how we can make everything user-friendly. So, I came up with some questions we could use during the user trip to get useful feedback.
 
 ### D. Evaluation  
-Insights from our user trip highlighted areas for improvement in our design. We realized that our target audience spans a much wider age range than we initially thought. As a result, we aim to adjust our design to better accommodate a broader audience.  
+The feedback from the user trip will help us improve our design. We found out that our target audience is actually way broader in age than we initially thought, so we’ll make adjustments to fit a wider group of people.
 
-</details>  
+</details>
 
 
 
