@@ -1,6 +1,11 @@
 Welcome to the cocktails wiki!
 We will be documenting our progress here.
 
+<details>
+  <summary>Click to expand</summary>
+  This is the hidden content that will appear when you click the summary.
+</details>
+
 # concept
 
 The first step we took was brainstorming on the concept we wanted to create. We did this by sitting together and brainstorming on different ideas: 
