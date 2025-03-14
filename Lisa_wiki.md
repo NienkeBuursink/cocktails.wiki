@@ -68,6 +68,8 @@ The feedback from the user trip will help us improve our design. We found out th
 
 # Week 5
 
+<details>
+<summary><h2>What I did this week</h2></summary>
 This week, my focus was on finalizing our design style so I could begin coding.
 
 During our feedback session, we received some surprising input. Our teacher pointed out that the colorful, playful design we had developed might not be the best fit for the cocktail concept. He associated cocktails more with luxury, rather than the fun, vibrant style we had been working on. Initially, this feedback came as a shock, but we decided to test it further. I created two design styles: one more playful and tropical, and the other more elegant and chic.
@@ -118,4 +120,4 @@ Before:
 
 After:  
 ![After Figma Organization](https://github.com/user-attachments/assets/63d7f068-232b-4529-89f1-8959a1d76752)
-
+</details>
