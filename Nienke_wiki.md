@@ -65,4 +65,12 @@ When you have signed up, your info is sent to the mongodb collection. I wanted t
 
 I am still debating on how to validate the password and what we should ask the users to do when making a password (symbols, numbers etc). I will ask my teammates and other people about this the next time I see them.
 
+## Add to favorites
+We want our users to be able to add cocktails they've tried/made to their favorites. I did this by adding an "add to favorite" button to the ejs templating when the cocktails are shown. This is connected to a form action called /addFavorite which then is connected to the server:  
+<img width="731" alt="addFavorite" src="https://github.com/user-attachments/assets/3629b663-26a4-46a3-a5fd-aa9062c108e1" />  
+
+This adds the cocktail to the user database when the user is logged in. You can then, as a user view these favorites on your profile.  
+<img width="787" alt="getFavoriteDrinks" src="https://github.com/user-attachments/assets/75d91aae-03c6-407d-b4e7-347a9cc6d3f4" />  
+
+I do think that the button should be styled different though. Maybe something like a heart that gets red when favorited. This way it is more clear for the user to know if they already have it in their favorites and also makes it easier to un-favorite the cocktail. I will debate with my teammates and classmates on how we can incorporate this.
 
