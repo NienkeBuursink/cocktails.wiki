@@ -10,6 +10,7 @@ adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
 
 
 <img width="1011" alt="Scherm­afbeelding 2025-03-06 om 10 04 28" src="https://github.com/user-attachments/assets/7d37a2c8-5add-44e2-a634-cc9a20bdc413" />
+![image](https://github.com/user-attachments/assets/df791136-0c4b-4d95-a0ff-e5fcc41fffb9)
 
 Ive worked on making the setup for the requirement list. I've written down the first couple of requirement and discussed with the team on whether a requirement is a must, should or could have.
 
