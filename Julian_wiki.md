@@ -1,8 +1,16 @@
-# Welcome to the cocktails wiki!
+# Week 3
+A. Orientation and Understanding
 
+B. Visualization and Conceptualization
 
+C. Prototyping and Development
+
+D. Evaluation
+
+# Week 4
+
+# Week 5
 ## Wireframes
-
 <img width="336" alt="Scherm­afbeelding 2025-03-06 om 10 05 45" src="https://github.com/user-attachments/assets/3ffa7480-319d-44fb-bd92-472a64b43394" />
 adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
 
