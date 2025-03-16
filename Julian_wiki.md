@@ -1,16 +1,5 @@
 # Week 3
-A. Orientation and Understanding
 
-B. Visualization and Conceptualization
-
-C. Prototyping and Development
-
-D. Evaluation
-
-# Week 4
-
-# Week 5
-## Wireframes
 <img width="336" alt="Scherm­afbeelding 2025-03-06 om 10 05 45" src="https://github.com/user-attachments/assets/3ffa7480-319d-44fb-bd92-472a64b43394" />
 adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
 
@@ -31,6 +20,17 @@ Dit -->
 <img width="811" alt="Scherm­afbeelding 2025-03-05 om 15 16 03" src="https://github.com/user-attachments/assets/4dca51e7-3736-47a2-bb4e-1bb37f7230d3" />
 
 
+A. Orientation and Understanding
+
+B. Visualization and Conceptualization
+
+C. Prototyping and Development
+
+D. Evaluation
+
+# Week 4
+
+
 
 <img width="399" alt="image" src="https://github.com/user-attachments/assets/be1c0f64-524c-41ba-94a0-52e246705050" />
 
@@ -49,6 +49,27 @@ Dit -->
 <img width="694" alt="image" src="https://github.com/user-attachments/assets/9ffb0fc1-71b3-4729-ae5b-6a5c182ee23d" />
 <img width="563" alt="image" src="https://github.com/user-attachments/assets/c441f1d8-7192-4ec3-a756-7e22d7d8e3dd" />
 <img width="1051" alt="image" src="https://github.com/user-attachments/assets/38d9fa7e-e8b8-4903-8a91-d12a146db412" />
+
+A. Orientation and Understanding
+
+B. Visualization and Conceptualization
+
+C. Prototyping and Development
+
+D. Evaluation
+
+# Week 5
+
+A. Orientation and Understanding
+
+B. Visualization and Conceptualization
+
+C. Prototyping and Development
+
+D. Evaluation
+## Wireframes
+
+
 
 
 <img width="653" alt="image" src="https://github.com/user-attachments/assets/f3f73826-08d3-4d55-8a9b-9e1cfd3eaced" />
