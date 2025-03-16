@@ -77,6 +77,7 @@ D. Evaluation
 <img width="384" alt="image" src="https://github.com/user-attachments/assets/1838eff3-f547-4128-91cb-5d2bdbd78349" />
 Are these required? ^
 
+<img width="672" alt="image" src="https://github.com/user-attachments/assets/fb2114cf-afa3-4728-bb53-2576621aac7a" />
 
 
 
