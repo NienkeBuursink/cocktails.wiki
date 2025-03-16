@@ -113,11 +113,46 @@ I also made sure the colors had enough contrast for accessibility:
 
 ![Contrast Check](https://github.com/user-attachments/assets/befed051-51f5-4b17-844e-bdbcc1b1e734)
 
-Finally, I organized our Figma workspace so that everyone could easily find what they needed.
+I organized our Figma workspace so that everyone could easily find what they needed.
 
 Before:  
 ![Before Figma Organization](https://github.com/user-attachments/assets/c6995337-296a-4ab4-bc78-829966a720d5)
 
 After:  
 ![After Figma Organization](https://github.com/user-attachments/assets/63d7f068-232b-4529-89f1-8959a1d76752)
+
+Next I finally got started on coding:
+I set up the root of the project and did some basic styling for elements, so that my teammate (who’s our other frontender) could get started as well. I still want to refine some of the designs further, but I’ll be doing that while working on the index page.
+
+![Project Root Setup](https://github.com/user-attachments/assets/f3adb4f6-4715-48ad-8397-609bb6c2255c)  
+![Basic Styling](https://github.com/user-attachments/assets/5f47f24d-0584-4759-860a-cc7b0e9dde72)
+
+---
+
+I also attempted to code the image filter I designed in Figma. This turned out to be a bit more complicated than I expected. I tried translating the Figma settings into CSS using ChatGPT, but the results weren’t quite what I had in mind.
+
+Here’s a look at my Figma filter settings and the first attempt in code:
+
+![Figma Filter Settings](https://github.com/user-attachments/assets/306ae6d0-18c3-4611-9190-98b884c3ecf3)  
+![Code Attempt](https://github.com/user-attachments/assets/bffcdd14-5a08-4d53-9948-90ce0f42b60f)
+
+Since this feature isn’t the highest priority right now, I’m going to focus on more essential tasks first—but I definitely want to revisit this challenge later on. 
+
 </details>
+
+<details>
+<summary><h2>Competencies</h2></summary>
+
+### A. Orientation and Understanding  
+This week I mainly focused on the visual side and also made a small start with the tech part. I created multiple design iterations to make sure the final product lives up to our standards.
+
+### B. Visualization and Conceptualization  
+I kept the user in mind by critically evaluating our design choices. I made an alternative version and tested which one fit our concept and target audience better. I wasn’t afraid to "kill our darlings" make sure the design fit the best.
+
+### C. Prototyping and Development  
+I didn’t get to write as much code as I had hoped, but I made a start on our stylesheet and plan to continue working on the index page this coming week.
+
+### D. Evaluation  
+In the next iteration, I want to make sure we keep those tropical vibes, while also making the design feel trustworthy and professional. At the same time, the treshhold should stay low enough so users feel comfortable trying out one of our cocktail recipes.
+</details>
+
