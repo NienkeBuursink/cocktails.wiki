@@ -11,7 +11,7 @@ adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
 
 <img width="1011" alt="Scherm­afbeelding 2025-03-06 om 10 04 28" src="https://github.com/user-attachments/assets/7d37a2c8-5add-44e2-a634-cc9a20bdc413" />
 
-
+Ive worked on making the setup for the requirement list. I've written down the first couple of requirement and discussed with the team on whether a requirement is a must, should or could have.
 
 Dit --> 
 <img width="359" alt="Scherm­afbeelding 2025-03-05 om 15 11 16" src="https://github.com/user-attachments/assets/f75ab75c-4445-4342-9eda-56b1046493fc" />
@@ -69,6 +69,7 @@ C. Prototyping and Development
 D. Evaluation
 ## Wireframes
 
+This week i've also implemented the session keys into the server.
 
 
 
@@ -79,5 +80,7 @@ Are these required? ^
 
 <img width="672" alt="image" src="https://github.com/user-attachments/assets/fb2114cf-afa3-4728-bb53-2576621aac7a" />
 
+Now when you log into your account on the server side it will check if your password matches with the password in the database and when it matches a session will be made and you'll be redirected to your own account page.
+When you are not logged in and are trying to go to the account page you'll be redirected to the log in page. 
 
-
+Also the account page is hyperlink secured meaning simply typing in /account in the hyperlink wont allow you to go to the account page.
