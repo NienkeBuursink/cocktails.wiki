@@ -12,7 +12,7 @@ Also asking for feedback on this and thinking about how we want to use colours i
 <img width="1011" alt="Scherm­afbeelding 2025-03-06 om 10 04 28" src="https://github.com/user-attachments/assets/7d37a2c8-5add-44e2-a634-cc9a20bdc413" />
 <img width="293" alt="image" src="https://github.com/user-attachments/assets/79e86be7-701c-45b8-9315-17dc7b8aab07" />
 
-Ive worked on making the setup for the requirement list. I've written down the first couple of requirement and discussed with the team on whether a requirement is a must, should or could have.
+Ive worked on making the setup for the requirement list. I've written down the first 9 of the requirements and discussed with the team on whether a requirement is a must, should or could have. This way we could work out which features we must add to the app.
 
 <img width="359" alt="Scherm­afbeelding 2025-03-05 om 15 11 16" src="https://github.com/user-attachments/assets/f75ab75c-4445-4342-9eda-56b1046493fc" />
 
@@ -22,15 +22,30 @@ Ive worked on making the setup for the requirement list. I've written down the f
 
 A. Orientation and Understanding
 
+I've thought about what functions and features an app like ours would have by thinking about what a user from our target audience would want to achieve. By doing this I've figured out that having to log into an account to access the app would discourage poeple from quickly using the app to search for recipies. Having as little clicks as possible to acces the content is key to a good flow. Having this be an optional feature is therefore a must.
+
 
 B. Visualization and Conceptualization
+Having sketched the wireframes first, i could compare my sketches to the rest of the team and from that combine our idea's into wireframes, 
+Using figma it makes the process faster and easier to change or add on to. 
+
+Welke belangen van de eindgebruiker heb je verwerkt in het concept?
+Hoe heb je ze gevalideerd?
+Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
 
 C. Prototyping and Development
+Hoe heb je de gekozen oplossingen verwerkt in het prototype? Welke code heb je daarvoor geschreven? Welk onderzoek heb je daarvoor gedaan?
+Welke teamafspraken, technieken, methoden en activiteiten (best-practices) heb je hierbij toegepast?
+Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te verbeteren?
+Welke methoden en technologieën heb je gebruikt om de kwaliteit van de code te verbeteren? 
 
 D. Evaluation
+Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie)
+Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
+Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
+
 
 # Week 4
-
 
 
 <img width="399" alt="image" src="https://github.com/user-attachments/assets/be1c0f64-524c-41ba-94a0-52e246705050" />
