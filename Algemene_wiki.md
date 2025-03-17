@@ -223,6 +223,6 @@ We decided that step 5 and 6 aren't a must but we will implement it eventually.
 
 ## Session keys
 
-## 
+## Image source and use
 
 
