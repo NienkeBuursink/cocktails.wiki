@@ -55,7 +55,7 @@ I also made a detailPage.ejs file so the detail page can be shown and linked eve
 ![image](https://github.com/user-attachments/assets/303c4c0b-db06-45fc-8be0-dc747a7f14f8)
 This is how it looks now.
 
-
+## Styling
 After doing this is did a bit of styles (css), but in the coming week i will finish the page with all the styles.
 
 Furthermore, i also helped with the login priorities, to think about what we need and why.
@@ -63,3 +63,9 @@ Furthermore, i also helped with the login priorities, to think about what we nee
 
 Additionally i helped lisa with the stylehseet in figma, i did this by scraping all the feedback and we got from the earliest versions and making a start with the stylehseet, eventually lisa finished it.
 ![image](https://github.com/user-attachments/assets/0a5fca62-d198-4f14-8e3c-0c9452faed06)
+
+## Loader
+i started looking at the loaders for our website, i was browsing to look for examples and this is one of the loaders i have found;
+![image](https://github.com/user-attachments/assets/a7f2004e-1113-4621-90de-5d23a64dde0b)
+
+I've also looked at differnt loaders on other websites but this is the best one, so i will ask my team for feedback if we can use this or make something similar.
