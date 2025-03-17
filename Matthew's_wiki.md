@@ -47,6 +47,14 @@ I haven't received any feedback on my work yet because I haven't started coding.
 This week i helped with the templating part of the website ( detailPage ). I was a bit stuck with this so i asked the teacher what i can do, and after that i went to look at different websites how to do the templating with the API, eventually i got the answers that i wanted and i made the templating work. I also used ai to help me with the code.
 
 ![image](https://github.com/user-attachments/assets/39a46cde-ce9f-4213-9576-517dbc924e0d)
+With this code the page gets the info from the API, and its waiting for the API to load. After that it puts the document in a json file so our website can easily use the information within.
+
+![image](https://github.com/user-attachments/assets/9c0f8a46-cdb1-4de6-9036-6c47c6255c2c)
+I also made a detailPage.ejs file so the detail page can be shown and linked eventually. In this code i did only the basics of the tmeplating. i will add the list items and ingredients still in.
+
+![image](https://github.com/user-attachments/assets/303c4c0b-db06-45fc-8be0-dc747a7f14f8)
+This is how it looks now.
+
 
 After doing this is did a bit of styles (css), but in the coming week i will finish the page with all the styles.
 
