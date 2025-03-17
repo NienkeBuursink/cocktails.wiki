@@ -50,4 +50,8 @@ This week i helped with the templating part of the website ( detailPage ). I was
 
 After doing this is did a bit of styles (css), but in the coming week i will finish the page with all the styles.
 
-Furthermore, i also helped with the 
+Furthermore, i also helped with the login priorities, to think about what we need and why.
+![image](https://github.com/user-attachments/assets/e12245fb-40c8-48ca-ac02-c9988dcad457)
+
+Additionally i helped lisa with the stylehseet in figma, i did this by scraping all the feedback and we got from the earliest versions and making a start with the stylehseet, eventually lisa finished it.
+![image](https://github.com/user-attachments/assets/0a5fca62-d198-4f14-8e3c-0c9452faed06)
