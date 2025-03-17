@@ -156,3 +156,10 @@ I didn’t get to write as much code as I had hoped, but I made a start on our s
 In the next iteration, I want to make sure we keep those tropical vibes, while also making the design feel trustworthy and professional. At the same time, the treshhold should stay low enough so users feel comfortable trying out one of our cocktail recipes.
 </details>
 
+<details>
+<summary><h2>Feedback questions</h2></summary>
+- Div in the header, is there a better way to achieve this?
+- Images (from api? if so do we fetch or in image file?
+- 
+</details>
+
