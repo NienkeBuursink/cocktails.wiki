@@ -88,6 +88,6 @@ With a lot of searching I finally found that the problem was not on the server-s
 So i quickly changed that to the right code.  
 <img width="549" alt="toggleFavEJSProblemSolved" src="https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a" />  
   
-So now the toggle to favorite function works! this is the code I have written:  
+So now the toggle to favorite function works! This is the code I have written:  
 <img width="1221" alt="toggleFavoriteServerJs" src="https://github.com/user-attachments/assets/dafe4801-05cd-4371-b2f0-484397627b47" />
 
