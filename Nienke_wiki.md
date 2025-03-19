@@ -72,5 +72,16 @@ We want our users to be able to add cocktails they've tried/made to their favori
 This adds the cocktail to the user database when the user is logged in. You can then, as a user view these favorites on your profile.  
 <img width="787" alt="getFavoriteDrinks" src="https://github.com/user-attachments/assets/75d91aae-03c6-407d-b4e7-347a9cc6d3f4" />  
 
-I do think that the button should be styled different though. Maybe something like a heart that gets red when favorited. This way it is more clear for the user to know if they already have it in their favorites and also makes it easier to un-favorite the cocktail. I will debate with my teammates and classmates on how we can incorporate this.
+I do think that the button should be styled different though. Maybe something like a heart that gets red when favorited. This way it is more clear for the user to know if they already have it in their favorites and also makes it easier to un-favorite the cocktail with a toggle. I will debate with my teammates and classmates on how we can incorporate this.
 
+
+
+# Week 6
+
+## Toggle favorites
+In the first lesson of this week, I asked my teammates about what they thought of the button. They all said that a toggle would indeed be better for our site. I have now coded the backend part of this button (so not the heart that gets red). I had some struggles, since I did not get a really specific error, but a very broad one:  
+<img width="738" alt="idDrinkError" src="https://github.com/user-attachments/assets/8bb454e6-2bb7-4f10-b33f-d265ef20aaa3" />  
+With a lot of searching I finally found that the problem was not on the server-side of our site, but in the EJS button I made.  
+<img width="557" alt="toggleFavEJSProblem" src="https://github.com/user-attachments/assets/16f6bf8c-9ac4-45ab-9397-2de74b49905a" />
+So i quickly changed that to the right code.  
+<img width="549" alt="toggleFavEJSProblemSolved" src="https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a" />
