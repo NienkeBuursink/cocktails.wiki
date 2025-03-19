@@ -86,4 +86,8 @@ In the first lesson of this week, I asked my teammates about what they thought o
 With a lot of searching I finally found that the problem was not on the server-side of our site, but in the EJS button I made:  
 <img width="557" alt="toggleFavEJSProblem" src="https://github.com/user-attachments/assets/16f6bf8c-9ac4-45ab-9397-2de74b49905a" />  
 So i quickly changed that to the right code.  
-<img width="549" alt="toggleFavEJSProblemSolved" src="https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a" />
+<img width="549" alt="toggleFavEJSProblemSolved" src="https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a" />  
+  
+So now the toggle to favorite function works! this is the code I have written:  
+<img width="1221" alt="toggleFavoriteServerJs" src="https://github.com/user-attachments/assets/dafe4801-05cd-4371-b2f0-484397627b47" />
+
