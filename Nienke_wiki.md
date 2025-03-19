@@ -79,8 +79,10 @@ I do think that the button should be styled different though. Maybe something li
 # Week 6
 
 ## Toggle favorites
+
 In the first lesson of this week, I asked my teammates about what they thought of the button. They all said that a toggle would indeed be better for our site. I have now coded the backend part of this button (so not the heart that gets red). I had some struggles, since I did not get a really specific error, but a very broad one:  
 <img width="738" alt="idDrinkError" src="https://github.com/user-attachments/assets/8bb454e6-2bb7-4f10-b33f-d265ef20aaa3" />  
+  
 With a lot of searching I finally found that the problem was not on the server-side of our site, but in the EJS button I made:  
 <img width="557" alt="toggleFavEJSProblem" src="https://github.com/user-attachments/assets/16f6bf8c-9ac4-45ab-9397-2de74b49905a" />  
 So i quickly changed that to the right code.  
