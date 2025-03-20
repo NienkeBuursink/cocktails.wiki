@@ -89,5 +89,12 @@ So i quickly changed that to the right code.
 <img width="549" alt="toggleFavEJSProblemSolved" src="https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a" />  
   
 So now the toggle to favorite function works! This is the code I have written:  
-<img width="1221" alt="toggleFavoriteServerJs" src="https://github.com/user-attachments/assets/dafe4801-05cd-4371-b2f0-484397627b47" />
+<img width="1221" alt="toggleFavoriteServerJs" src="https://github.com/user-attachments/assets/dafe4801-05cd-4371-b2f0-484397627b47" />  
 
+
+## Other user favorites
+
+After being done with the toggle to favorite function. I started with being able to show these cocktails on the detail page. I want to be able to show the users what other people have favorited as well as the cocktail the user is currently looking at the page of. I made this code for that:  
+<img width="1221" alt="detailPageServerFunction" src="https://github.com/user-attachments/assets/9273d62b-bb35-4124-a54b-4304251c7a40" />  
+
+The only problem that I could not figure out is that if you are looking at the detail page of a cocktail that does not have more than 5 different drinks that are also favorited, the server automatically puts other cocktails in their slots until there are 5 of them. I will ask about this in the next feedback session.
