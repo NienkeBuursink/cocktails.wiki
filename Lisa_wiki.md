@@ -226,3 +226,20 @@ https://codepen.io/fredericrous/pen/xxVXJYX
 ![Carousel Final Iteration](https://github.com/user-attachments/assets/968ceb1b-097b-4004-9b86-985d9f6cc355)
 
 </details>
+
+<details>
+<summary><h2>Competencies</h2></summary>
+
+### A. Orientation and Understanding  
+This week I looked into how to properly structure the `<nav>` element and improve nesting, based on feedback. I also dived into CSS Grid, since I didn’t have much experience with it yet, and it was needed for building our index page. I followed some tutorials and examples to get the hang of it. After testing different ways of handling images from our API, I explored which method worked best for consistent design. I think using images directly from the API and editing them via code gives us more flexibility, and that’s why we went for that.
+
+### B. Visualization and Conceptualization  
+We had to rethink our homepage design due to feedback on our concept. I discussed with my teammates what content would be most useful on the homepage for the user (e.g., popular cocktails, recently added, etc.). Instead of locking in the content right away, we decided to first make the carousel work and add content later. This way we stay flexible and user-focused. I also made sure the grid layout worked well for users by testing it on different screen sizes.
+
+### C. Prototyping and Development  
+I coded the hamburger menu and made it functional, then improved the HTML structure based on feedback. I also built the grid for our homepage and ran into some issues at first, but figured it out after some trial and error. I researched CSS Grid techniques to help with this. For code quality, I set up Stylelint, which helps us stick to consistent code and catch small errors. I also started building a working carousel, using a CodePen example as inspiration. This helped get the basic functionality in place before styling it.
+
+### D. Evaluation  
+The elements I worked on now meet the standards we had set. The nav structure and grid layout were improved based on feedback, and I tested whether everything looked good and worked well. The code is cleaner thanks to Stylelint, and I’ll keep using it going forward. For the next iteration, I want to refine the carousel more and make it smoother for the user, and also focus on accessibility and responsiveness of the homepage layout.
+
+</details>
