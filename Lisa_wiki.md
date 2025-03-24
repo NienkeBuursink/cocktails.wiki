@@ -243,3 +243,11 @@ I coded the hamburger menu and made it functional, then improved the HTML struct
 The elements I worked on now meet the standards we had set. The nav structure and grid layout were improved based on feedback, and I tested whether everything looked good and worked well. The code is cleaner thanks to Stylelint, and I’ll keep using it going forward. For the next iteration, I want to refine the carousel more and make it smoother for the user, and also focus on accessibility and responsiveness of the homepage layout.
 
 </details>
+
+<details>
+<summary><h2>Feedback questions</h2></summary>
+- carousel groter maken?
+- achtergrond en tekstopmaak
+
+ 
+</details>
