@@ -105,5 +105,9 @@ One thing I am not sure about though, is that when you favorite a cocktail no-on
 ## Feedback session
 
 In this weeks feedback session, I showed the favorites under the detail page. This is where I got some important feedback:  
+  
 The way the functions work now, is that the server adds an array with favorites to the user when they favorite a cocktail, and then filter through all users to find their favorites when located on a detail page. This will make the page really slow when there are a lot of users to loop through.  
-To change this long loading time, it would be better to swap where the array is now made. I will make the cocktails an array with users, which adds users when they favorite the cocktail.
+  
+To change this long loading time, it would be better to swap where the array is now made. I will make the cocktails an array with users, which adds users when they favorite the cocktail.  
+  
+This does, however, make the loading time for fetching their own favorite cocktails, but considering users are on their own account less than on a detail page of a cocktail, I should change the function.
