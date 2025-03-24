@@ -77,3 +77,7 @@ Thisweek i've added the auotomatic ul in my detailpage, so when a user wants to 
 furthermore, i haven't been able to continue my work in the weekends because i had a merging conflict in my own github when i tried to pull it from the server (internte). and i cant merge it myself so i had to wait for my teammates to resolve it together.
 ![image](https://github.com/user-attachments/assets/d5143a4e-bb46-4888-9e44-3712c88d7b04)
 
+lastly, i've made some variations for the detailpage screens.
+![image](https://github.com/user-attachments/assets/52323c74-2503-47f1-900d-122f2aa5b85c)
+
+i asked my teammates which one is the best and its a combination of a few, but at the end they said to start coding so we can see the result better and get the job done.
