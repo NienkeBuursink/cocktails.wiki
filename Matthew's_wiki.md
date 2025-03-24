@@ -69,3 +69,11 @@ i started looking at the loaders for our website, i was browsing to look for exa
 ![image](https://github.com/user-attachments/assets/a7f2004e-1113-4621-90de-5d23a64dde0b)
 
 I've also looked at differnt loaders on other websites but this is the best one, so i will ask my team for feedback if we can use this or make something similar.
+
+## week 6
+Thisweek i've added the auotomatic ul in my detailpage, so when a user wants to see the detail of a cocktail the system will then pull all of the ingredients and the measurments so it'll be aivailable for viewing.
+![image](https://github.com/user-attachments/assets/dd728e16-0208-4bd6-b593-c1dbb18b377d)
+
+furthermore, i haven't been able to continue my work in the weekends because i had a merging conflict in my own github when i tried to pull it from the server (internte). and i cant merge it myself so i had to wait for my teammates to resolve it together.
+![image](https://github.com/user-attachments/assets/d5143a4e-bb46-4888-9e44-3712c88d7b04)
+
