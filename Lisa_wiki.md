@@ -105,7 +105,11 @@ To improve consistency across the site, I tested different settings for images f
 
 ![Image Settings Test](https://github.com/user-attachments/assets/6f80fffd-502b-4661-ac83-1abcf9886e58)
 
-I used all of this feedback to refine the stylesheet:
+I used all of this feedback to refine the stylesheet Matthew had made a start on.
+
+![StylesheetMatthew](https://github.com/user-attachments/assets/41bddda8-c786-4ff0-92f5-40e056eccbeb)
+
+This is the final stylesheet:
 
 ![Final Stylesheet](https://github.com/user-attachments/assets/a3c06d54-282e-4050-8b77-228d6f06cc43)
 
