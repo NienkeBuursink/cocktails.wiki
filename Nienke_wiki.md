@@ -98,3 +98,12 @@ After being done with the toggle to favorite function. I started with being able
 <img width="1221" alt="detailPageServerFunction" src="https://github.com/user-attachments/assets/9273d62b-bb35-4124-a54b-4304251c7a40" />  
 
 One thing I am not sure about though, is that when you favorite a cocktail no-one else has favorited yet, other cocktails that you have favorited will be seen on the page. I do not know if I should keep it that way, or not incorporate the own users favorites and show no results at all. I will ask my teammates about this and in the next feedback session. 
+
+
+# Week 7
+
+## Feedback session
+
+In this weeks feedback session, I showed the favorites under the detail page. This is where I got some important feedback:  
+The way the functions work now, is that the server adds an array with favorites to the user when they favorite a cocktail, and then filter through all users to find their favorites when located on a detail page. This will make the page really slow when there are a lot of users to loop through.  
+To change this long loading time, it would be better to swap where the array is now made. I will make the cocktails an array with users, which adds users when they favorite the cocktail.
