@@ -167,3 +167,62 @@ In the next iteration, I want to make sure we keep those tropical vibes, while a
 - 
 </details>
 
+# Week 6
+
+<details>
+<summary><h2>What I did this week</h2></summary>
+
+I started this week by making a working hamburger menu:
+
+![Hamburger Menu Working](https://github.com/user-attachments/assets/2f0d9da2-0a65-4eb9-8dc3-48df123a7b2a)
+
+We got some feedback on our matching concept and realized we had to do things a little different. Because of this the homepage design would look different. I brainstormed with my teammates on what it would look like now. We were not sure on what kind of carousels we wanted to have with different cocktails to showcase on our homepage: popular, recently added, cocktails from movies, etc. So we settled on just making a working carousel first and filling it in later with the content.
+
+I improved the nesting we had done for the menu because I asked if this was the correct way and the feedback we got said that it was better to place everything in the `<nav>`:
+
+**Before:**
+![Menu Structure Before Fix](https://github.com/user-attachments/assets/cbc47373-603c-4c57-bc6c-8517a4b5ec77)
+
+**After:**
+![Menu Structure After Fix](https://github.com/user-attachments/assets/cc2aba04-6930-4afd-9818-7c5ec047dbe8)
+
+Next I took a look at coding the index page from the wireframes. I realized I needed to do this with grid but had not much experience so I checked out some tutorials:
+
+- https://www.youtube.com/watch?v=EiNiSFIPIQE
+- https://css-tricks.com/difference-explicit-implicit-grids/
+- https://codepen.io/shooft/pen/eYwyXLv?editors=1100 
+
+We had decided that all the images we would use would come from our API database, so I made some iterations to see which one we would want:
+
+![API Image Iterations](https://github.com/user-attachments/assets/5fe90b81-a4b7-4a25-a7bd-4ec039a396f5)
+
+I then got started on making the grid. I had some problems at first:
+
+![Grid Layout Issue](https://github.com/user-attachments/assets/ff9ed77e-ac04-46dc-9253-053be40d98de)
+
+But after some trying I figured it out:
+
+![Grid Layout Working](https://github.com/user-attachments/assets/52804f93-2322-47d2-8a9b-8ca58c7f09a9)
+
+I spent some time configuring Stylelint so we could ensure our code would be optimal. It took some figuring out but in the end it worked.
+
+![Stylelint Config Complete](https://github.com/user-attachments/assets/34d81727-fc99-4b91-98f8-2a26c24e0aa1)
+
+![Stylelint Settings](https://github.com/user-attachments/assets/7ac6b0c0-302c-41a5-a7e9-17099e827fa5)
+
+![Stylelint Verified](https://github.com/user-attachments/assets/da998c33-8f84-4f1a-b57d-1050dcb75833)
+
+I then moved on to working on the carousel. I used an example on CodePen as inspiration:
+https://codepen.io/fredericrous/pen/xxVXJYX
+
+![Carousel Code Snippet](https://github.com/user-attachments/assets/1b3ca96e-08c1-41bd-9d5c-607487914fc3)
+
+![Carousel Styling Progress](https://github.com/user-attachments/assets/ab18d116-e8c2-4910-82e1-73839e8628fe)
+
+![Carousel Layout Test](https://github.com/user-attachments/assets/9ab6b2c6-9899-4a48-bcb0-c43d81b09077)
+
+![Carousel Working Example](https://github.com/user-attachments/assets/f361eafb-3779-4a17-a46b-f3a945de2e04)
+
+![Carousel Final Iteration](https://github.com/user-attachments/assets/968ceb1b-097b-4004-9b86-985d9f6cc355)
+
+</details>
