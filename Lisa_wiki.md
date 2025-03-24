@@ -248,6 +248,17 @@ The elements I worked on now meet the standards we had set. The nav structure an
 <summary><h2>Feedback questions</h2></summary>
 - carousel groter maken?
 - achtergrond en tekstopmaak
+</details>
 
- 
+# Week 7
+
+<details>
+<summary><h2>What I did this week</h2></summary>
+
+Feedback from last week:
+- Making the first item of the carousel bigger -> Fun challenge but park it for now
+- Background -> my idea to do it with css styling but it is better to do it with an before
+- additional feedback -> rethink the font as it is not readable.
+
+
 </details>
