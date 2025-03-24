@@ -100,3 +100,16 @@ Now when you log into your account on the server side it will check if your pass
 When you are not logged in and are trying to go to the account page you'll be redirected to the log in page. 
 
 Also the account page is hyperlink secured meaning simply typing in /account in the hyperlink wont allow you to go to the account page.
+
+## Week 6
+
+<img width="753" alt="image" src="https://github.com/user-attachments/assets/5320efe7-a816-4290-8883-bc85fb2c59c6" />
+I've added a birthday checker for when your logged in. 
+So now when you log in the server checks you date of birth and compares it to todays date to check if your above 18. If your above 18 you get shown all cocktail choices. If you below 18 you only get shown the mocktails and drinks without alcohol. 
+
+
+To acomplise this I've reworked the CocktailAPI javascript. So now when you not logged in and load the homepage, You'll only get shown the mocktails. This was easy enough to add by checking the string.alcoholic for each drink and filtering these out. 
+
+Something that was a little harder to rework was the search option. Because the cocktailAPI have a search query for just alcoholic drinks I've had to add this myself. 
+So now the search bar works by first loading all the drinks that match the users input, and then from these results filtering out the alcoholic drinks. 
+
