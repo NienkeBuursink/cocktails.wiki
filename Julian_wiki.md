@@ -124,3 +124,8 @@ questions i have for class on the 27th of march.
 What would be an optimal way to load the cocktails on the main page.
 right now im thinking of putting all of them in 1 function, So the showCocktailsOnLoad() would load all the carosels and add all the html.
 But what i think would be more optimal is to have 1 function for each carosel so that if 1 carosel function doesnt load or work, the rest still can. And problems will be quicker to find and fix. 
+
+
+<img width="608" alt="image" src="https://github.com/user-attachments/assets/3046c09c-8280-43be-a16c-c4ecf147d4fd" />
+
+I've reworked the fetching of the cocktails from the API so now the function is a lot smaller and i can add more filter options with ease.
