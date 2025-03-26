@@ -118,3 +118,9 @@ Adding a current drinks to a carosel on the home page will be quite easy, or so 
 I've made a new fucntion that should load the drinks when the page loads. this function should add the filtered drinks to the first carosel in the same why that we've done it with the search bar.
 Now we will have multiple carosels on the main page for different categorie's. Like populair drinks. Most of these categories are already part of the API so it shouldnt be to much work to add them to the page.
 So i should work like this. We load the drinks in by the API URL with "popular.php". Then we drag this array through the alcoholic_non_alcoholic filter. And then we have a function add this to an unorderdlist.
+
+questions i have for class on the 27th of march.
+
+What would be an optimal way to load the cocktails on the main page.
+right now im thinking of putting all of them in 1 function, So the showCocktailsOnLoad() would load all the carosels and add all the html.
+But what i think would be more optimal is to have 1 function for each carosel so that if 1 carosel function doesnt load or work, the rest still can. And problems will be quicker to find and fix. 
