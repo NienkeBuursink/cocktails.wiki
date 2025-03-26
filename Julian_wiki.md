@@ -113,3 +113,8 @@ To acomplise this I've reworked the CocktailAPI javascript. So now when you not 
 Something that was a little harder to rework was the search option. Because the cocktailAPI have a search query for just alcoholic drinks I've had to add this myself. 
 So now the search bar works by first loading all the drinks that match the users input, and then from these results filtering out the alcoholic drinks. 
 
+Adding a current drinks to a carosel on the home page will be quite easy, or so i thought.
+<img width="651" alt="image" src="https://github.com/user-attachments/assets/4bd86082-e864-448b-87f1-d27e5d2833a0" />
+I've made a new fucntion that should load the drinks when the page loads. this function should add the filtered drinks to the first carosel in the same why that we've done it with the search bar.
+Now we will have multiple carosels on the main page for different categorie's. Like populair drinks. Most of these categories are already part of the API so it shouldnt be to much work to add them to the page.
+So i should work like this. We load the drinks in by the API URL with "popular.php". Then we drag this array through the alcoholic_non_alcoholic filter. And then we have a function add this to an unorderdlist.
