@@ -97,7 +97,7 @@ So now the toggle to favorite function works! This is the code I have written:
 After being done with the toggle to favorite function. I started with being able to show these cocktails on the detail page. I want to be able to show the users what other people have favorited as well as the cocktail the user is currently looking at the page of. I made this code for that:  
 <img width="1221" alt="detailPageServerFunction" src="https://github.com/user-attachments/assets/9273d62b-bb35-4124-a54b-4304251c7a40" />  
 
-One thing I am not sure about though, is that when you favorite a cocktail no-one else has favorited yet, other cocktails that you have favorited will be seen on the page. I do not know if I should keep it that way, or not incorporate the own users favorites and show no results at all. I will ask my teammates about this and in the next feedback session. 
+One thing I am not sure about though, is that when you favorite a cocktail no-one else has favorited yet, other cocktails that you have favorited will be seen on the page. I do not know if I should keep it that way, or not incorporate the own users favorites and show no results at all. I will ask my teammates about this the next time I see them. 
 
 
 # Week 7
@@ -110,4 +110,10 @@ The way the functions work now, is that the server adds an array with favorites 
   
 To change this long loading time, it would be better to swap where the array is now made. I will make the cocktails an array with users, which adds users when they favorite the cocktail.  
   
-This does, however, make the loading time for fetching their own favorite cocktails, but considering users are on their own account less than on a detail page of a cocktail, I should change the function.
+This does, however, make the loading time for fetching their own favorite cocktails, but considering users are on their own account less than on a detail page of a cocktail, I should change the function.  
+
+This is the new set of functions I made:  
+<img width="1221" alt="changeProfileFavorites" src="https://github.com/user-attachments/assets/9bbe4ebd-4512-4728-9405-183cdcf2acb1" />
+<img width="1221" alt="changeFavoriteFunctions" src="https://github.com/user-attachments/assets/b742ed9c-14f6-415d-8f2c-135572f93211" />  
+This works fine as it is, but I still now need to loop twice through the cocktail collection in MongoDB to get the results I want. I feel like this can be more efficient, but I do not know how. I will ask this in the next lesson.
+
