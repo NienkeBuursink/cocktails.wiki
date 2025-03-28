@@ -129,3 +129,20 @@ But what i think would be more optimal is to have 1 function for each carosel so
 <img width="608" alt="image" src="https://github.com/user-attachments/assets/3046c09c-8280-43be-a16c-c4ecf147d4fd" />
 
 I've reworked the fetching of the cocktails from the API so now the function is a lot smaller and i can add more filter options with ease.
+
+
+I'm working on making the search page. So right now the searching function is on the index page and in the cocktailAPI javascript. I have to move these to different files and still have them work.
+<img width="774" alt="image" src="https://github.com/user-attachments/assets/82b1469e-8f0c-4269-b92b-2a08821e1d9e" />
+I went to figma to make a basic wireframe for what this page was going to look like. 
+after that i carried over some code from the index file to a new ejs file.
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/341e37f2-b563-4d78-9e12-6d4dc3326d25" />
+
+and I've done the same for the javascript
+<img width="560" alt="image" src="https://github.com/user-attachments/assets/4e8cb99f-3f05-4e2f-a5e4-4bb7cc1ea80a" />
+
+The reason why i need two different javascript files is because on the search page, i dont need to the code to load in the carosels and populair cocktails. This will make the page load faster. 
+
+I've carried over the search inputs and added filter and sort buttons. After styling these a bit i will add the fucntionality to the javascript.
+
+<img width="282" alt="image" src="https://github.com/user-attachments/assets/e9c0f4c3-39b9-4871-bf42-7398d085cc38" />
+
