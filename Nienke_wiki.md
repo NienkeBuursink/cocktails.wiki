@@ -115,5 +115,12 @@ This does, however, make the loading time for fetching their own favorite cockta
 This is the new set of functions I made:  
 <img width="1221" alt="changeProfileFavorites" src="https://github.com/user-attachments/assets/9bbe4ebd-4512-4728-9405-183cdcf2acb1" />
 <img width="1221" alt="changeFavoriteFunctions" src="https://github.com/user-attachments/assets/b742ed9c-14f6-415d-8f2c-135572f93211" />  
-This works fine as it is, but I still now need to loop twice through the cocktail collection in MongoDB to get the results I want. I feel like this can be more efficient, but I do not know how. I will ask this in the next lesson.
+This works fine as it is, but I still now need to loop twice through the cocktail collection in MongoDB to get the results I want. I feel like this can be more efficient, but I do not know how. I will ask this in the next lesson.  
+  
+The next lesson, I asked my teacher if this could be more efficient. The answer was yes, in theory it could, but it was a lot of work and would not do a lot to the actual loading time, and considering the time we have left. I have decided I should focus on something else and turn back to this if there is time.  
+
+
+## AJAX requests
+The next thing I am focusing on is trying to make the add to favorite button more user friendly by instead of the user having to go back and refresh the page, they can add something to their favorites without having to reload. I will do this with AJAX requests.
+
 
