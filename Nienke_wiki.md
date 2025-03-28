@@ -123,6 +123,6 @@ The next lesson, I asked my teacher if this could be more efficient. The answer 
 ## AJAX requests
 The next thing I am focusing on is trying to make the add to favorite button more user friendly by instead of the user having to go back and refresh the page, they can add something to their favorites without having to reload. I will do this with AJAX requests. I will research how this works first, these are the sources of my research:  
 - [W3Schools](https://www.w3schools.com/xml/ajax_intro.asp)
-- [NPM](https://www.npmjs.com/package/ajax-request)
+- [MDN](https://developer.mozilla.org/en-US/docs/Glossary/AJAX)
 
 
