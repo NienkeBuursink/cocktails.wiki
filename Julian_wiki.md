@@ -166,7 +166,9 @@ After trying this the problem I've run into is that the checkbox and the details
 
 <img width="399" alt="image" src="https://github.com/user-attachments/assets/84ccc575-236d-439d-b822-497b4cdf9d69" />
 
-So now that I've tried this I will have to resort back to using position absolute for the sorting options.
+So now that I've tried this I will have to find another way to make this work.
+<img width="1241" alt="image" src="https://github.com/user-attachments/assets/4fcc17a3-7c65-414d-a03a-06ccf5c66b1b" />
+This video above showed me it is possible to put a transition on details. 
 
 
 
