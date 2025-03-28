@@ -146,3 +146,30 @@ I've carried over the search inputs and added filter and sort buttons. After sty
 
 <img width="282" alt="image" src="https://github.com/user-attachments/assets/e9c0f4c3-39b9-4871-bf42-7398d085cc38" />
 
+What i want to use to display the sorting and filtering options are <details> This option would be an easy way to open and close a small window without having to use javascript. Doing this in javascript would take more time and might cause issues if we want to make the site responsive.
+
+A problem I've run into is that when i open the details, the list with search result gets pushed down.
+
+<img width="421" alt="image" src="https://github.com/user-attachments/assets/fa6027a6-7835-447c-ade9-a9d467abae7b" />
+<img width="428" alt="image" src="https://github.com/user-attachments/assets/22abbda7-61fa-499b-bbb3-c55572ea05a5" />
+
+There are multiple ways I can fix this, as the optimal outcome would the the sort options appear over the top of the search results.
+I can use position absolute to overlay them. A downside would be that responsiveness would be harder to implement later. 
+I can give the details/summary/search results a transition so that i would look more smooth. This is the easiest option.
+But after trying to give them a transistion I figured out that a transition doesnt work on details.
+Another option i tried is having the text and symbol in the summary be a label for a checkbox input.
+<img width="423" alt="image" src="https://github.com/user-attachments/assets/6ef7bdd5-a4f8-4aa7-9a76-6faec4defe8c" /> 
+This input would have a value and when the checkbox is checked, in the CSS the search results would translate some about down so it would make room for the sorting options or filter options. On this translate i could give a transition so that it would look smooth.
+<img width="386" alt="image" src="https://github.com/user-attachments/assets/3401cce8-5131-474a-98a5-1ef756084703" />
+
+After trying this the problem I've run into is that the checkbox and the details can't be activated on the same click. The label takes priority over the details. So the search result move down, but the details dont open. 
+
+<img width="399" alt="image" src="https://github.com/user-attachments/assets/84ccc575-236d-439d-b822-497b4cdf9d69" />
+
+So now that I've tried this I will have to resort back to using position absolute for the sorting options.
+
+
+
+
+
+
