@@ -126,6 +126,11 @@ The next thing I am focusing on is trying to make the add to favorite button mor
 - [MDN](https://developer.mozilla.org/en-US/docs/Glossary/AJAX)
 - ChatGPT & Perplexity to explain anything I did not understand
 
-W3Schools works with an XMLHttpRequest. This is not the most modern solution anymore according to MDN. So I used fetching instead.
+W3Schools works with an XMLHttpRequest. This is not the most modern solution anymore according to MDN. So I used fetching instead. This is the code:  
+<img width="1221" alt="ajaxFunction" src="https://github.com/user-attachments/assets/d0b8d7f2-930e-4060-bdb6-095944f65929" />  
+  
+For the popup, I asked Lisa for what she thought about the styling. She thought that a frosted glass look would look nice. So I made that in CSS. Only problem: since we're still waiting on Matthews layout of the detail page, there is lots of white space. Frosted glass does not look good on this. Here is how it looks right now:  
+<img width="674" alt="popupWhiteBackground" src="https://github.com/user-attachments/assets/525787ce-8522-4d10-b9a8-b97ec5789f41" />
+<img width="671" alt="popupImageBackground" src="https://github.com/user-attachments/assets/c979c081-b9ec-47f5-9ba0-01141cec6757" />
 
 
