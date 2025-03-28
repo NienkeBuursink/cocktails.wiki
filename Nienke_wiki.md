@@ -125,4 +125,6 @@ The next thing I am focusing on is trying to make the add to favorite button mor
 - [W3Schools](https://www.w3schools.com/xml/ajax_intro.asp)
 - [MDN](https://developer.mozilla.org/en-US/docs/Glossary/AJAX)
 
+W3Schools works with an XMLHttpRequest. This is not the most modern solution anymore according to MDN. So I used fetching instead.
+
 
