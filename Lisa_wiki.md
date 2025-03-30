@@ -260,5 +260,31 @@ Feedback from last week:
 - Background -> my idea to do it with css styling but it is better to do it with an before
 - additional feedback -> rethink the font as it is not readable.
 
+Next i got working on the like/favourite button
+![image 78](https://github.com/user-attachments/assets/da4361b2-7e3b-4cf5-8bd0-3721caed8b29)
+
+
+I made a simple icon in illustrator so i could export it as a svg
+I added it to the button but had some trouble styling it: colorwise and sizewise.
+I had first added it as an .svg file but after doing some research knew it was better to do it as an inline path. However it would not show up on the button this way.
+![image 81](https://github.com/user-attachments/assets/08b75e30-f8ce-4167-aefc-8193cab68fd4)
+![image 82](https://github.com/user-attachments/assets/a6fda2f3-2377-4fed-a520-eec16580891e)
+It did show up if i did not place it inside a button so i had some trouble figuring out why this happened. 
+
+I first got started on fixing the sizing and color
+
+![image 84](https://github.com/user-attachments/assets/938d7068-0e72-4596-90c5-9d307c08dc11)
+![image 83](https://github.com/user-attachments/assets/9300398c-cc5b-439f-9650-609302d0b7ea)
+![image 85](https://github.com/user-attachments/assets/9e59195a-3d4c-4104-8c7f-23addd05b5c5)
+
+I ended up removing all the inline styling and doing everything in css only setting the viewbox in html
+
+![image 86](https://github.com/user-attachments/assets/e48156bd-5fae-457e-86d3-d9475d440ead)
+
+![image 87]
+![image 88](https://github.com/user-attachments/assets/705fddd6-4f2f-4dcf-b8b5-36f12193732c)
+![image 90](https://github.com/user-attachments/assets/5caf7465-53f4-4a8a-a85b-2b1d65a01d6e)
+
 
 </details>
+
