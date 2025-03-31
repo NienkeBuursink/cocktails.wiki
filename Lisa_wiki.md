@@ -273,13 +273,15 @@ I worked on implementing the like/favorite button.
 - **Next step**: Merging the front-end with the back-end functionality with a teammate.  
 
 ![Favorite button - initial](https://github.com/user-attachments/assets/da4361b2-7e3b-4cf5-8bd0-3721caed8b29)  
-*Favorite button - Initial design*  
+*Favorite button - svg styling trouble*  
 
 ![Favorite button - fixes](https://github.com/user-attachments/assets/938d7068-0e72-4596-90c5-9d307c08dc11)  
 *Fixing size and color issues of the button*  
 
 ![Favorite button - final version](https://github.com/user-attachments/assets/aa2912df-9bf9-4629-93ab-3a000a826b85)  
-*Final version of the favorite button with animation*  
+*Final version of the favorite button with animation*
+
+  
 
 ---
 
