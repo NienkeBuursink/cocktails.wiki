@@ -136,6 +136,7 @@ For the popup, I asked Lisa for what she thought about the styling. She thought 
 ## Signup and login forms
 I helped some more with the frontend part of the website as well, I added CSS to the signup and login pages:  
 <img width="420" alt="loginCSS" src="https://github.com/user-attachments/assets/a99854fd-b2fe-40c0-bb3c-57dd3c32554f" />
-<img width="420" alt="signupCSS" src="https://github.com/user-attachments/assets/60353d8d-a467-498a-9539-1d6cd4c35536" />
+<img width="420" alt="signupCSS" src="https://github.com/user-attachments/assets/60353d8d-a467-498a-9539-1d6cd4c35536" />  
 
+With the styling done, I also added the popups to the forms.
 
