@@ -91,7 +91,7 @@ I searched it up online how i could put a go back function, so the user can navi
 ![image](https://github.com/user-attachments/assets/e32155a1-fffc-4755-bca8-85ace69b9c24)
 
 
-i also finished the styling for the detailpage. 
+i also finished the styling for the detailpage. This took longer than it should have, because i was first trying to fix it with background image but that didn't workout so i chose to do it with a img and put it on position absolute with the parent on relative.
 ![image](https://github.com/user-attachments/assets/ccea2b0e-bcb2-4a32-913f-d242850821bf)
 
 what im going to do next is to make the loading animation and help a bit with the styling where it's neccesarry.
