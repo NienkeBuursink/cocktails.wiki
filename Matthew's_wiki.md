@@ -81,3 +81,17 @@ lastly, i've made some variations for the detailpage screens.
 ![image](https://github.com/user-attachments/assets/52323c74-2503-47f1-900d-122f2aa5b85c)
 
 i asked my teammates which one is the best and its a combination of a few, but at the end they said to start coding so we can see the result better and get the job done.
+
+## week 7
+
+this week i helped with the navigation, i added a go back button on the left side of the nav, so users can easily go back when they are on the signup age for example.
+![image](https://github.com/user-attachments/assets/49d787cc-194b-4968-b290-f1d8b5e7ea17)
+
+I searched it up online how i could put a go back function, so the user can navigate to the previous screen they were on, and this is the code i used for it;
+![image](https://github.com/user-attachments/assets/e32155a1-fffc-4755-bca8-85ace69b9c24)
+
+
+i also finished the styling for the detailpage. 
+![image](https://github.com/user-attachments/assets/ccea2b0e-bcb2-4a32-913f-d242850821bf)
+
+what im going to do next is to make the loading animation and help a bit with the styling where it's neccesarry.
