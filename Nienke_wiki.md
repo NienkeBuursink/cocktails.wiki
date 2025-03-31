@@ -140,8 +140,8 @@ I helped some more with the frontend part of the website as well, I added CSS to
 
 With the styling done, I also added the popups to the forms just like I did for the togglefavorites.  
 <img width="373" alt="jsonResponseLogin" src="https://github.com/user-attachments/assets/e6d5673f-a504-4404-87f1-b028fa6ac59e" /> Before  
-<img width="411" alt="popupResponseLogin" src="https://github.com/user-attachments/assets/c6de0d85-f939-4ba7-a060-ec7656a86ac7" /> After  
-To do this I did need to add a lot of extra script, I do not know if this is necessary or not. But for now it does work. If I have the time I will try to optimalize it.
+<img width="373" alt="popupResponseLogin" src="https://github.com/user-attachments/assets/c6de0d85-f939-4ba7-a060-ec7656a86ac7" /> After  
+To do this I did need to add a lot of extra script, I do not know if this is necessary or not. But for now it does work. If I have the time I will try to optimise it.
 
 
 
