@@ -189,5 +189,13 @@ First the filteredNameData gets overridden, so everytime the checkbox is checked
 Second, 
 
 
+await Fetch cocktail()
+await Fetch user()
 
+checkbox.addeventlistener("change", ()  async =>{
+await CheckFilters()
+await LoadList()
+}
+
+At the moment each time you search the entire API gets callde, so now i will take that part opf the function out, so that i can add another function.
 
