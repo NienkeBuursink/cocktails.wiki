@@ -255,36 +255,75 @@ The elements I worked on now meet the standards we had set. The nav structure an
 <details>
 <summary><h2>What I did this week</h2></summary>
 
-Feedback from last week:
-- Making the first item of the carousel bigger -> Fun challenge but park it for now
-- Background -> my idea to do it with css styling but it is better to do it with an before
-- additional feedback -> rethink the font as it is not readable.
+### Feedback from last week:
+- **Making the first item of the carousel bigger** → Fun challenge but parked for now.
+- **Background styling** → Initially planned to do it with CSS, but it's better to use `::before`.
+- **Font readability** → Needs to be rethought as it is not clear enough.
 
-Next i got working on the like/favourite button
-![image 78](https://github.com/user-attachments/assets/da4361b2-7e3b-4cf5-8bd0-3721caed8b29)
+---
 
+### Like/Favorite Button  
+I worked on implementing the like/favorite button.  
 
-I made a simple icon in illustrator so i could export it as a svg
-I added it to the button but had some trouble styling it: colorwise and sizewise.
-I had first added it as an .svg file but after doing some research knew it was better to do it as an inline path. However it would not show up on the button this way.
-![image 81](https://github.com/user-attachments/assets/08b75e30-f8ce-4167-aefc-8193cab68fd4)
-![image 82](https://github.com/user-attachments/assets/a6fda2f3-2377-4fed-a520-eec16580891e)
-It did show up if i did not place it inside a button so i had some trouble figuring out why this happened. 
+- **Designed a simple icon in Illustrator** and exported it as an SVG.  
+- **Encountered styling issues** related to size and color. Initially, I added it as an external SVG file, but after researching, I switched to an inline SVG path. However, it wouldn't display inside the button element.  
+- **Fixed sizing and color issues** before continuing.  
+- Eventually, **removed inline styling and moved everything to CSS**, only setting the `viewBox` in HTML.  
+- **Finalized the button by layering it on top of an image** and added an animation.  
+- **Next step**: Merging the front-end with the back-end functionality with a teammate.  
 
-I first got started on fixing the sizing and color
+![Favorite button - initial](https://github.com/user-attachments/assets/da4361b2-7e3b-4cf5-8bd0-3721caed8b29)  
+![Favorite button - fixes](https://github.com/user-attachments/assets/938d7068-0e72-4596-90c5-9d307c08dc11)  
+![Favorite button - final version](https://github.com/user-attachments/assets/aa2912df-9bf9-4629-93ab-3a000a826b85)  
 
-![image 84](https://github.com/user-attachments/assets/938d7068-0e72-4596-90c5-9d307c08dc11)
-![image 83](https://github.com/user-attachments/assets/9300398c-cc5b-439f-9650-609302d0b7ea)
-![image 85](https://github.com/user-attachments/assets/9e59195a-3d4c-4104-8c7f-23addd05b5c5)
+---
 
-I ended up removing all the inline styling and doing everything in css only setting the viewbox in html
+### Quick Fixes for User Testing  
+Since we had a **user test session** coming up, I did quick styling adjustments to improve the test results:  
 
-![image 86](https://github.com/user-attachments/assets/e48156bd-5fae-457e-86d3-d9475d440ead)
+- **Styled the form and submit button**, as the form didn't have the right selectors in the CSS.  
+- **Fixed link styling** to work with a class.  
+- **Adjusted the menu** to be fully responsive.  
 
-![image 87]
-![image 88](https://github.com/user-attachments/assets/705fddd6-4f2f-4dcf-b8b5-36f12193732c)
-![image 90](https://github.com/user-attachments/assets/5caf7465-53f4-4a8a-a85b-2b1d65a01d6e)
+![Form styling](https://github.com/user-attachments/assets/3495f3a2-9190-449c-af2f-276443741ee4)  
+![Submit button fix](https://github.com/user-attachments/assets/b2501440-643e-410f-a574-4809e3676e7f)  
+![Menu fix](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
 
+---
+
+### Carousel Fixes & Integration  
+- **Updated the carousel structure** as the styling was difficult due to links inside the grid layout.  
+- **Added the new favorite button** to the carousel.  
+- **Solved a grid issue** by using `display: contents;` to make non-direct children work inside the layout.  
+
+![Carousel fixes](https://github.com/user-attachments/assets/136c6a78-fae0-48c6-9410-d372e90ad967)  
+![Carousel grid fix](https://github.com/user-attachments/assets/ac8daa10-fd2a-4716-aa3e-07e2ffdf211f)  
+
+---
+
+### Merge Issues & Styling Cleanup  
+After a merge, the **entire site’s styling broke** because a stylesheet for the detail page was applied globally. I investigated and fixed it by moving it to the correct place.  
+
+- **Reorganized CSS to improve structure**.  
+- **Fixed heading sizes**, as `<h1>` was smaller than `<h2>` on some pages.  
+- **Checked page structures** to ensure consistency across the site.  
+- **Started cleaning all CSS** but encountered issues with the root styles.  
+
+![Root before cleanup](https://github.com/user-attachments/assets/e5523b3e-7fd1-48f7-b67d-fa8b0cd795be)  
+![Root after cleanup](https://github.com/user-attachments/assets/cf840bda-b53a-4fd6-a30a-4d7ec562da9a)  
+
+---
+
+### Stylelint & Final Fixes  
+Once most fixes were done, I tried to **run Stylelint** to check for errors. However, **there were too many issues**, so I had to clean up the code first before proceeding.  
+
+![Stylelint issues](https://github.com/user-attachments/assets/1d6cce92-000e-4ea5-9032-3f4daab13757)  
+![Stylelint fixes](https://github.com/user-attachments/assets/fcf7980d-cbf1-41d1-8503-dffd4c67818f)  
+
+Next steps:  
+- Solve text-wrapping issue in the carousel.  
+- Finalize styling fixes across all pages.  
+- Merge frontend and backend favorite button functionality.  
 
 </details>
 
