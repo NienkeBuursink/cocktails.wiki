@@ -281,6 +281,10 @@ I worked on implementing the like/favorite button.
 ![Favorite button - final version](https://github.com/user-attachments/assets/aa2912df-9bf9-4629-93ab-3a000a826b85)  
 *Final version of the favorite button with animation*
 
+![Menu fix](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
+*javascript for favourite button*  
+
+
   
 
 ---
@@ -296,10 +300,8 @@ Since we had a **user test session** coming up, I did quick styling adjustments 
 *Styled the form for user testing*  
 
 ![Submit button fix](https://github.com/user-attachments/assets/b2501440-643e-410f-a574-4809e3676e7f)  
-*Fixed submit button styling*  
+*Problems with the links in the menu*  
 
-![Menu fix](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
-*Adjusted menu styling to be fully responsive*  
 
 ---
 
@@ -309,10 +311,10 @@ Since we had a **user test session** coming up, I did quick styling adjustments 
 - **Solved a grid issue** by using `display: contents;` to make non-direct children work inside the layout.  
 
 ![Carousel fixes](https://github.com/user-attachments/assets/136c6a78-fae0-48c6-9410-d372e90ad967)  
-*Fixed carousel structure and grid issues*  
+*Adding link to make carousel items clickable*  
 
 ![Carousel grid fix](https://github.com/user-attachments/assets/ac8daa10-fd2a-4716-aa3e-07e2ffdf211f)  
-*Solved grid issue using `display: contents`*  
+*Adding right classlists*  
 
 ---
 
@@ -336,10 +338,9 @@ After a merge, the **entire site’s styling broke** because a stylesheet for th
 Once most fixes were done, I tried to **run Stylelint** to check for errors. However, **there were too many issues**, so I had to clean up the code first before proceeding.  
 
 ![Stylelint issues](https://github.com/user-attachments/assets/1d6cce92-000e-4ea5-9032-3f4daab13757)  
-*Initial Stylelint errors*  
+*Code needs to be cleaned up a little more before using styleling*  
 
 ![Stylelint fixes](https://github.com/user-attachments/assets/fcf7980d-cbf1-41d1-8503-dffd4c67818f)  
-*Fixing Stylelint errors*  
 
 ---
 
