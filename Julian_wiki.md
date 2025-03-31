@@ -171,6 +171,11 @@ So now that I've tried this I will have to find another way to make this work.
 This video above showed me it is possible to put a transition on details. 
 
 
+##week 6
+<img width="743" alt="image" src="https://github.com/user-attachments/assets/95cbb24d-06a5-4c5e-acc0-a5c40450446d" />
+I've added sorting options and filtering. Also next to the filter option it shows the amount of drinks found. It looks like this now
+<img width="416" alt="image" src="https://github.com/user-attachments/assets/f2004316-6257-4911-845b-17c1a2232f1c" />
+
 
 
 
