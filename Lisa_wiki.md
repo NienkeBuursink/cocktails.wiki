@@ -273,8 +273,13 @@ I worked on implementing the like/favorite button.
 - **Next step**: Merging the front-end with the back-end functionality with a teammate.  
 
 ![Favorite button - initial](https://github.com/user-attachments/assets/da4361b2-7e3b-4cf5-8bd0-3721caed8b29)  
+*Favorite button - Initial design*  
+
 ![Favorite button - fixes](https://github.com/user-attachments/assets/938d7068-0e72-4596-90c5-9d307c08dc11)  
+*Fixing size and color issues of the button*  
+
 ![Favorite button - final version](https://github.com/user-attachments/assets/aa2912df-9bf9-4629-93ab-3a000a826b85)  
+*Final version of the favorite button with animation*  
 
 ---
 
@@ -286,8 +291,13 @@ Since we had a **user test session** coming up, I did quick styling adjustments 
 - **Adjusted the menu** to be fully responsive.  
 
 ![Form styling](https://github.com/user-attachments/assets/3495f3a2-9190-449c-af2f-276443741ee4)  
+*Styled the form for user testing*  
+
 ![Submit button fix](https://github.com/user-attachments/assets/b2501440-643e-410f-a574-4809e3676e7f)  
+*Fixed submit button styling*  
+
 ![Menu fix](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
+*Adjusted menu styling to be fully responsive*  
 
 ---
 
@@ -297,7 +307,10 @@ Since we had a **user test session** coming up, I did quick styling adjustments 
 - **Solved a grid issue** by using `display: contents;` to make non-direct children work inside the layout.  
 
 ![Carousel fixes](https://github.com/user-attachments/assets/136c6a78-fae0-48c6-9410-d372e90ad967)  
+*Fixed carousel structure and grid issues*  
+
 ![Carousel grid fix](https://github.com/user-attachments/assets/ac8daa10-fd2a-4716-aa3e-07e2ffdf211f)  
+*Solved grid issue using `display: contents`*  
 
 ---
 
@@ -310,7 +323,10 @@ After a merge, the **entire site’s styling broke** because a stylesheet for th
 - **Started cleaning all CSS** but encountered issues with the root styles.  
 
 ![Root before cleanup](https://github.com/user-attachments/assets/e5523b3e-7fd1-48f7-b67d-fa8b0cd795be)  
+*Root styles before cleanup*  
+
 ![Root after cleanup](https://github.com/user-attachments/assets/cf840bda-b53a-4fd6-a30a-4d7ec562da9a)  
+*Root styles after cleanup*  
 
 ---
 
@@ -318,9 +334,14 @@ After a merge, the **entire site’s styling broke** because a stylesheet for th
 Once most fixes were done, I tried to **run Stylelint** to check for errors. However, **there were too many issues**, so I had to clean up the code first before proceeding.  
 
 ![Stylelint issues](https://github.com/user-attachments/assets/1d6cce92-000e-4ea5-9032-3f4daab13757)  
-![Stylelint fixes](https://github.com/user-attachments/assets/fcf7980d-cbf1-41d1-8503-dffd4c67818f)  
+*Initial Stylelint errors*  
 
-Next steps:  
+![Stylelint fixes](https://github.com/user-attachments/assets/fcf7980d-cbf1-41d1-8503-dffd4c67818f)  
+*Fixing Stylelint errors*  
+
+---
+
+### Next Steps  
 - Solve text-wrapping issue in the carousel.  
 - Finalize styling fixes across all pages.  
 - Merge frontend and backend favorite button functionality.  
