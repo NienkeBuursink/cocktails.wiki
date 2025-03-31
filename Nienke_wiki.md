@@ -143,7 +143,7 @@ With the styling done, I also added the popups to the forms just like I did for 
 <img width="373" alt="popupResponseLogin" src="https://github.com/user-attachments/assets/c6de0d85-f939-4ba7-a060-ec7656a86ac7" /> After  
 To do this I did need to add a lot of extra script, I do not know if this is necessary or not. But for now it does work. If I have the time I will try to optimise it.  
 
-The only page the popups do not yet work on is the index, since the carousels are loaded in dynamically after the DOM is loaded.
+The only page the popups do not yet work on is the index, I asked perplexity.ai what the problem was. And the answer they gave me was that since the carousels are loaded in dynamically after the DOM is loaded, the addeventlisteners won't work. They also came with a solution for this, called event delegation. I will use this to work out a solution.
 
 
 
