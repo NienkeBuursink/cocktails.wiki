@@ -177,6 +177,17 @@ I've added sorting options and filtering. Also next to the filter option it show
 <img width="416" alt="image" src="https://github.com/user-attachments/assets/f2004316-6257-4911-845b-17c1a2232f1c" />
 
 
+<img width="620" alt="image" src="https://github.com/user-attachments/assets/196beed2-eccc-41eb-8658-169be189dfae" />
+I've tried adding filters and applying them to the given array using this method above. 
+Here it checks each checkbox in the filter menu for a change. When a change appears this buttons id will be put through the filter. Each input as an id that correlates with their filter option. 
+
+<img width="543" alt="image" src="https://github.com/user-attachments/assets/39912827-ff2e-4724-a158-34a4df26efc8" />
+
+So in this case the id Non alcoholic will be applied in the filter part in the javascript. 
+But after applying this, i've run into a few problems. 
+First the filteredNameData gets overridden, so everytime the checkbox is checked or unchecked the filter can't be unapplied. 
+Second, 
+
 
 
 
