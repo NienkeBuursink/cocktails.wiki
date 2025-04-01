@@ -199,3 +199,11 @@ await LoadList()
 
 At the moment each time you search the entire API gets callde, so now i will take that part opf the function out, so that i can add another function.
 
+
+After getting all the filters and sort options working, I've added some nice styling to the search page.
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/3ff3c7b1-de9e-4c5c-a940-e79b747d7247" />
+
+
+I've also added an intersectionObserver so that everytime you scroll down, it plays a nice transition.
+<img width="628" alt="Scherm­afbeelding 2025-04-01 om 13 18 09" src="https://github.com/user-attachments/assets/4c57779f-4bea-4301-be5c-4735b2376f9d" />
+
