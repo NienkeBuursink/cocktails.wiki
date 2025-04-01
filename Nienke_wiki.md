@@ -146,5 +146,13 @@ To do this I did need to add a lot of extra script, I do not know if this is nec
 The only page the popups do not yet work on is the index, I asked perplexity.ai what the problem was. And the answer they gave me was that since the carousels are loaded in dynamically after the DOM is loaded, the addeventlisteners won't work. They also came with a solution for this, called event delegation. I will use this to work out a solution. What event delegation does is that it attaches a listener to a **static** parent element. This way the content does not have to be loaded in immediately. This is how the code turned out:  
 <img width="1221" alt="ajaxJsFullPage" src="https://github.com/user-attachments/assets/b1518ee8-815d-4caa-b762-cce9d5ebc209" />
 
+## Greyed out carousel
+Since we did not have any mocktails in the popular carousel on the index page. I made it so that the cocktails containing alcohol are there, but not clickable and greyed out. I also added this for when there is no user logged in yet. Then it is a call to action to login. This is the code I made and the result:  
+<img width="511" alt="greyedoutJS" src="https://github.com/user-attachments/assets/0bc817d8-724b-411b-b911-883409a55252" />
+<img width="370" alt="greyedoutCSS" src="https://github.com/user-attachments/assets/fb71a792-bc99-454e-b3d4-a3e05208fccf" />
+<img width="516" alt="greyedoutResult" src="https://github.com/user-attachments/assets/dbb2617b-23a4-426d-8d1f-9f545f546e00" />
+
+
+
 
 
