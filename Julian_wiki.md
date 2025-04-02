@@ -267,6 +267,10 @@ I've also added some more carousels to the index page to give this page more con
 I've done this the same as the other carousels with displaying. In the filter function i've adding this code.
 <img width="823" alt="image" src="https://github.com/user-attachments/assets/6865ee9b-3ce6-4959-b5e3-d836b2bc48f4" />
 
+Due to the ajax beeing added, the favorite animation stopped working. I've fixed this by adding a new const in the ajax file searching for the nearest button, and if your logged in, it will toggle the animation class to the button. 
+<img width="566" alt="image" src="https://github.com/user-attachments/assets/cb2b0a7f-ecf9-4781-9426-5d2d1b111123" />
+
+
 
 
 
