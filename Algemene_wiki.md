@@ -221,8 +221,17 @@ Saved recipes: This is optional, but letting users save their favorite recipes w
 
 We decided that step 5 and 6 aren't a must but we will implement it eventually.
 
-## Session keys
-
+## Session keys - Julian
+- 
 ## Image source and use
 
+## Carousels
+
+## Favorite drinks
+
+## Favorited by others
+
+## Searching, sorting and filtering - Julian
+
+## logging in and signing up
 
