@@ -152,6 +152,10 @@ Since we did not have any mocktails in the popular carousel on the index page. I
 <img width="370" alt="greyedoutCSS" src="https://github.com/user-attachments/assets/fb71a792-bc99-454e-b3d4-a3e05208fccf" />
 <img width="516" alt="greyedoutResult" src="https://github.com/user-attachments/assets/dbb2617b-23a4-426d-8d1f-9f545f546e00" />
 
+## Designed account page
+I also designed and coded the account page. This is how that turned out:  
+![accountPageResult](https://github.com/user-attachments/assets/8663822a-0a55-4670-97a6-9699e86af84b)
+<img width="363" alt="accountCSS" src="https://github.com/user-attachments/assets/36fa59fd-7e38-41c1-a936-7df5c6301b7f" />
 
 
 
