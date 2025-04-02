@@ -154,7 +154,7 @@ Since we did not have any mocktails in the popular carousel on the index page. I
 
 ## Designed account page
 I also designed and coded the account page. This is how that turned out:  
-![accountPageResult](https://github.com/user-attachments/assets/8663822a-0a55-4670-97a6-9699e86af84b)
+<img width="363" alt="accountPageResult" src="https://github.com/user-attachments/assets/8663822a-0a55-4670-97a6-9699e86af84b" />
 <img width="363" alt="accountCSS" src="https://github.com/user-attachments/assets/36fa59fd-7e38-41c1-a936-7df5c6301b7f" />
 
 
