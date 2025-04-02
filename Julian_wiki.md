@@ -121,32 +121,48 @@ So i should work like this. We load the drinks in by the API URL with "popular.p
 
 questions i have for class on the 27th of march.
 
-What would be an optimal way to load the cocktails on the main page.
-right now im thinking of putting all of them in 1 function, So the showCocktailsOnLoad() would load all the carosels and add all the html.
-But what i think would be more optimal is to have 1 function for each carosel so that if 1 carosel function doesnt load or work, the rest still can. And problems will be quicker to find and fix. 
+1. What would be an optimal way to load the cocktails on the main page.
+2. right now im thinking of putting all of them in 1 function, So the showCocktailsOnLoad() would load all the carousels and add all the html.
+But what i think would be more optimal is to have 1 function for each carousel so that if 1 carousel function doesnt load or work, the rest still can. And problems will be quicker to find and fix. 
+
+Answers:
+The only way for them to load according to the API is by having different functions for each of the steps. So fetching user status, filtering alcoholic and non alcoholic, and rendering each list seperately. This way if one function breaks, Its easier to find where the error is located. This also allows for easier adding onto the carousels so you wont have to rework the entire function if you want to change 1 small thing. This also answers my second question. 
 
 
 <img width="608" alt="image" src="https://github.com/user-attachments/assets/3046c09c-8280-43be-a16c-c4ecf147d4fd" />
 
-I've reworked the fetching of the cocktails from the API so now the function is a lot smaller and i can add more filter options with ease.
+According to the feedback i've reworked the fetching of the cocktails from the API so now the function is a lot smaller and i can add more filter options from the API with ease if needed. I can just add it to the array and make a new variable. 
+
+I've also made a seperate function to check if a user is logged in and above the age of 18.
+<img width="889" alt="image" src="https://github.com/user-attachments/assets/f2c80fd1-3aa9-454a-aeb9-974b02a6049f" />
+The only problem this function gives is that from the populair drinks and latest drinks there are no non alcoholic drinks. This would cause the carousels the be empty. This is a problem il discuss and fix later on.
+
+Next inline is the function of making the carousels
+<img width="726" alt="image" src="https://github.com/user-attachments/assets/b54e545a-257f-4307-95b0-3887fc1a32fc" />
+This function add the populair filtered drinks to the unorderd list in the index.ejs file. I've also added a function to display the amount of drinks in each carousel. this gives some feedforward to the user. I've done this by adding a span in the html next to the name of a carousel.
 
 
 I'm working on making the search page. So right now the searching function is on the index page and in the cocktailAPI javascript. I have to move these to different files and still have them work.
+
 <img width="774" alt="image" src="https://github.com/user-attachments/assets/82b1469e-8f0c-4269-b92b-2a08821e1d9e" />
+
 I went to figma to make a basic wireframe for what this page was going to look like. 
 after that i carried over some code from the index file to a new ejs file.
+
 <img width="514" alt="image" src="https://github.com/user-attachments/assets/341e37f2-b563-4d78-9e12-6d4dc3326d25" />
 
 and I've done the same for the javascript
+
 <img width="560" alt="image" src="https://github.com/user-attachments/assets/4e8cb99f-3f05-4e2f-a5e4-4bb7cc1ea80a" />
 
-The reason why i need two different javascript files is because on the search page, i dont need to the code to load in the carosels and populair cocktails. This will make the page load faster. 
+The reason why i need two different javascript files is because on the search page, i dont need to the code to load in the carousels and populair cocktails. This will make the page load faster. 
 
 I've carried over the search inputs and added filter and sort buttons. After styling these a bit i will add the fucntionality to the javascript.
 
 <img width="282" alt="image" src="https://github.com/user-attachments/assets/e9c0f4c3-39b9-4871-bf42-7398d085cc38" />
 
 What i want to use to display the sorting and filtering options are <details> This option would be an easy way to open and close a small window without having to use javascript. Doing this in javascript would take more time and might cause issues if we want to make the site responsive.
+</details>
 
 A problem I've run into is that when i open the details, the list with search result gets pushed down.
 
@@ -158,8 +174,11 @@ I can use position absolute to overlay them. A downside would be that responsive
 I can give the details/summary/search results a transition so that i would look more smooth. This is the easiest option.
 But after trying to give them a transistion I figured out that a transition doesnt work on details.
 Another option i tried is having the text and symbol in the summary be a label for a checkbox input.
+
 <img width="423" alt="image" src="https://github.com/user-attachments/assets/6ef7bdd5-a4f8-4aa7-9a76-6faec4defe8c" /> 
+
 This input would have a value and when the checkbox is checked, in the CSS the search results would translate some about down so it would make room for the sorting options or filter options. On this translate i could give a transition so that it would look smooth.
+
 <img width="386" alt="image" src="https://github.com/user-attachments/assets/3401cce8-5131-474a-98a5-1ef756084703" />
 
 After trying this the problem I've run into is that the checkbox and the details can't be activated on the same click. The label takes priority over the details. So the search result move down, but the details dont open. 
@@ -169,11 +188,15 @@ After trying this the problem I've run into is that the checkbox and the details
 So now that I've tried this I will have to find another way to make this work.
 <img width="1241" alt="image" src="https://github.com/user-attachments/assets/4fcc17a3-7c65-414d-a03a-06ccf5c66b1b" />
 This video above showed me it is possible to put a transition on details. 
+I've tried using the code that was used in this video, and also using perplexity to help me out with error, But in the end i couldn't get the transition to work. So due to time constraints i've decided to prioritize functionality over form.
 
 
 ##week 6
+I've added a function to sort the given array according to the text content of the summary. this text content changes when clicked on one of the items in the list. For now i've only added the name and latest sort functions as these are the easiest to make with the API that we have. 
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/95cbb24d-06a5-4c5e-acc0-a5c40450446d" />
+
 I've added sorting options and filtering. Also next to the filter option it shows the amount of drinks found. It looks like this now
+
 <img width="416" alt="image" src="https://github.com/user-attachments/assets/f2004316-6257-4911-845b-17c1a2232f1c" />
 
 
@@ -187,15 +210,25 @@ So in this case the id Non alcoholic will be applied in the filter part in the j
 But after applying this, i've run into a few problems. 
 First the filteredNameData gets overridden, so everytime the checkbox is checked or unchecked the filter can't be unapplied. 
 Second, 
+I have the sorting and filtering all in 1 function, so im running into the same problems as on the index page. So to fix this I will have to put the fetchinguserstatus, filtering alcoholic and non alcoholic, sorting, filtering, loading the search results each in a different function.
+So before i add the filtering option. Will have to rework the entire code for this page.
+I've reworked the fetching of the drinks from the API
+<img width="569" alt="image" src="https://github.com/user-attachments/assets/e09ce3db-31c0-4839-a402-3cc1ca4b4ef6" />
+Now I removed the populair and latest drinks from the fetching, because the API only has a very limited amount of results. Instead of sorting, it would filter away the drinks that arent latest or populair. 
+in the json of each drinks it does say what date it has last been modified, so for the sorting by latest i can just compare each date and sort this way, this is what i've used for the sorting earlier.
+But for the json doesnt have any info on populairity, so i can't compare populair drinks in the api so sorting for this wont be possible.
 
+After reworking all the functions, this is the order in which they are run:
 
-await Fetch cocktail()
-await Fetch user()
+<img width="443" alt="image" src="https://github.com/user-attachments/assets/078b4930-d9fb-4840-899d-71e1c81005cd" />
 
-checkbox.addeventlistener("change", ()  async =>{
-await CheckFilters()
-await LoadList()
-}
+1. User status is picked up.
+2. Cocktails are fetched from the API.
+3. Cocktails are fitlered between alcoholic and non alcholic based on userstatus.
+4. Filtered cocktails are sorted based on the current selected sort type (Name by default).
+5. Now the sorted cocktails are filtered according to the applied filters by the user.
+6. Finally the filteredcocktails array is displayed in the list.
+
 
 At the moment each time you search the entire API gets callde, so now i will take that part opf the function out, so that i can add another function.
 
