@@ -245,6 +245,10 @@ I've done this by adding an event listener to each checkbox and label.
 <img width="575" alt="image" src="https://github.com/user-attachments/assets/f77e68f9-94de-4594-832e-ec946818be55" />
 Right now its not yet optimised but it works.
 
+This code below should optimise everying a bit more. 
+<img width="605" alt="image" src="https://github.com/user-attachments/assets/12d57f93-c229-49ad-a872-47387c05c4e4" />
+
+
 
 After getting all the filters and sort options working, I've added some nice styling to the search page.
 <img width="514" alt="image" src="https://github.com/user-attachments/assets/3ff3c7b1-de9e-4c5c-a940-e79b747d7247" />
