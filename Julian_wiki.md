@@ -257,3 +257,7 @@ After getting all the filters and sort options working, I've added some nice sty
 I've also added an intersectionObserver so that everytime you scroll down, it plays a nice transition.
 <img width="628" alt="Scherm­afbeelding 2025-04-01 om 13 18 09" src="https://github.com/user-attachments/assets/4c57779f-4bea-4301-be5c-4735b2376f9d" />
 
+Final styling for the page done. Made the buttons more coherent with the rest of the site
+<img width="428" alt="image" src="https://github.com/user-attachments/assets/caa8b522-898d-4e4f-ac2b-e853d85b2790" />
+
+
