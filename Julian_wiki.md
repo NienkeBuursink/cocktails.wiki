@@ -261,3 +261,12 @@ Final styling for the page done. Made the buttons more coherent with the rest of
 <img width="428" alt="image" src="https://github.com/user-attachments/assets/caa8b522-898d-4e4f-ac2b-e853d85b2790" />
 
 
+I've also added some more carousels to the index page to give this page more content. 
+<img width="432" alt="image" src="https://github.com/user-attachments/assets/27b9cbe6-d4eb-48f0-9aec-9b3395ce3e50" />
+
+I've done this the same as the other carousels with displaying. In the filter function i've adding this code.
+<img width="823" alt="image" src="https://github.com/user-attachments/assets/6865ee9b-3ce6-4959-b5e3-d836b2bc48f4" />
+
+
+
+
