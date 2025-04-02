@@ -229,8 +229,21 @@ After reworking all the functions, this is the order in which they are run:
 5. Now the sorted cocktails are filtered according to the applied filters by the user.
 6. Finally the filteredcocktails array is displayed in the list.
 
+Now i still have to workout the appliedfilter function.
+The way i've done it to make it easier is by using .include
+<img width="755" alt="image" src="https://github.com/user-attachments/assets/9e00c091-8d67-4e13-a4dd-6b00037e0d7b" />
 
-At the moment each time you search the entire API gets callde, so now i will take that part opf the function out, so that i can add another function.
+So in this case i have three different filter types, alcoholic, glasstype and catergory. For each if these i have a checkbox in my filter menu. -->
+<img width="564" alt="image" src="https://github.com/user-attachments/assets/2e2b3d63-61c6-47e6-9a98-6dfa1aae6b77" />
+Each time a checkbox is ticked, the ID of the checkbox will be put into the "selected...types" for each filter option so the .include will check for these in the array and return this to filteredCocktails.
+
+
+
+Now, a feature i want added to this page is that each time you check a filter or sort, the page gets immediately updated, instead of having a button that you have to click to apply filters, This makes everything feel a little quicker and removes an extra button click for the user. 
+I've done this by adding an event listener to each checkbox and label.
+
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/f77e68f9-94de-4594-832e-ec946818be55" />
+Right now its not yet optimised but it works.
 
 
 After getting all the filters and sort options working, I've added some nice styling to the search page.
