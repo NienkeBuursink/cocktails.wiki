@@ -270,6 +270,14 @@ I've done this the same as the other carousels with displaying. In the filter fu
 Due to the ajax beeing added, the favorite animation stopped working. I've fixed this by adding a new const in the ajax file searching for the nearest button, and if your logged in, it will toggle the animation class to the button. 
 <img width="566" alt="image" src="https://github.com/user-attachments/assets/cb2b0a7f-ecf9-4781-9426-5d2d1b111123" />
 
+Another problem that was accuring with the favorited drinks is that when you are logged in and go to the homepage, drinks that you have favorited, are not toggled with the favorite button. To fix this I need to send the drinks that the current user has favorited, to the user side javascript, so I write a function there that checks the page for drinks that have been favorited, and adds the class to the favorite button. 
+This is what I've done to acomplish this:
+<img width="348" alt="image" src="https://github.com/user-attachments/assets/0c59db95-f9da-4497-b7a7-531ae2ab7c48" />
+I already have a json file that sends the user status to the user side javascript, so i added a function that checks if the user is logged in, and if they are logged in they sent over an additional json file with the favorited drinks of the current user. 
+on the client side javascript I've made a function that:
+<img width="576" alt="image" src="https://github.com/user-attachments/assets/ebf51120-b2b2-4341-8a65-11eedbb13da5" />
+Thsi function selects each list and checks the name of the drink and compares it to the userstatus.favoritedDrinks array. If it includes one of them, it adds the favourited class to the nearest button. 
+
 
 
 
