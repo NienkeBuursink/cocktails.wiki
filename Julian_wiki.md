@@ -283,6 +283,8 @@ did some bug fixing as well
 Changed the logout function so now it destroys the session instead of just setting userloggedin to false. 
 Now if you log in and then log out, you wont be able to add favorite drinks and cant look for alcoholic drinks. 
 
+Also fixed the detail page heartbutton, so now if you logged in the heart is already active. To do this I've made a javascript file for the detailpage. Using the same code as for the homepage and search page.
+<img width="422" alt="image" src="https://github.com/user-attachments/assets/3e6fb32e-9f63-49c5-8258-f032af30536d" />
 
 
 
