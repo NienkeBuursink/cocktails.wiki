@@ -95,11 +95,8 @@ B. Visualization and Conceptualization
 C. Prototyping and Development
 
 D. Evaluation
-## Wireframes
 
 This week i've also implemented the session keys into the server.
-
-
 
 <img width="653" alt="image" src="https://github.com/user-attachments/assets/f3f73826-08d3-4d55-8a9b-9e1cfd3eaced" />
 
@@ -113,7 +110,7 @@ When you are not logged in and are trying to go to the account page you'll be re
 
 Also the account page is hyperlink secured meaning simply typing in /account in the hyperlink wont allow you to go to the account page.
 
-## Week 6
+# Week 6
 
 <img width="753" alt="image" src="https://github.com/user-attachments/assets/5320efe7-a816-4290-8883-bc85fb2c59c6" />
 I've added a birthday checker for when your logged in. 
