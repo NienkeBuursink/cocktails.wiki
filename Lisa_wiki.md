@@ -34,6 +34,43 @@ To stay on the right track, we gathered feedback during feedback sessions. We sp
 
 </details>
 
+# Week 3
+
+<details>
+<summary><h2>What I did this week</h2></summary>
+  
+This week, after brainstorming various topics for our matching site, I created a Pinterest board with designs that stood out to me. This board served as inspiration for shaping our concept. I also included a dedicated section for cocktails, which we used as a starting point for developing our stylesheet.
+
+👉 [Pinterest Board](https://pin.it/2n88TX6DG)
+
+In addition, I contributed to refining our concept by helping create the job stories and requirements list.
+
+We also made progress on our wireframes: each team member sketched a quick design based on our ideas, and we used those sketches as a starting point for the actual wireframes. This exercise helped us ensure we were all aligned on the concept.
+
+![Wireframe sketch](https://github.com/user-attachments/assets/b2222f9e-aa48-475d-98a1-5d269904e69d)  
+*Description: A quick wireframe sketch created by the team to visualize our concept. These sketches served as a foundation for our final wireframes.*
+
+Lastly, I documented our entire process in the general wiki to keep everything organized.  
+
+</details>
+
+<details>
+<summary><h2>Competencies</h2></summary>
+
+### A. Orientation and Understanding  
+This week was primarily focused on researching design styles, understanding technical aspects, and refining the visual and interaction aspects of our project. I explored various design styles and gathered inspiration from my Pinterest board, which helped us establish a clear direction for the visual design. I also contributed to defining the essential product features through job stories. The research conducted this week helped set the foundation for our future design decisions. Additionally, I worked on identifying the most suitable solutions for the project by evaluating potential design elements and interactions.
+
+### B. Visualization and Conceptualization  
+I focused on aligning our team’s concept with the user’s needs by creating and refining job stories. This helped us ensure that the design and functionality would meet the expectations of our target audience. Next week, we plan to validate these job stories further through user testing to make sure our design choices are still relevant and aligned with user expectations. I made conscious decisions on how to represent visual elements that would resonate with users, contributing to a functional and user-friendly concept.
+
+### C. Prototyping and Development  
+While we haven’t yet started prototyping, I laid the groundwork for future prototyping and development. I documented our coding standards and design guidelines in the wiki to ensure consistency across the team once development begins. The wireframe sketches that we created serve as an initial starting point, which will guide the actual prototype development. I ensured the team understood the importance of following best practices, including adhering to accessibility and responsiveness standards when we start coding.
+
+### D. Evaluation  
+We have not conducted formal user testing yet, but I participated in an internal evaluation by gathering feedback during our team discussions. Specifically, we focused on reviewing our documentation and wireframes, ensuring that they were clear and actionable. I documented the feedback we received and worked on integrating this into the wiki to ensure better clarity in future iterations. This initial evaluation allowed us to identify potential areas for improvement before we move on to further validation and user testing in the coming weeks.
+
+</details>
+
 # Week 4
 
 <details>
