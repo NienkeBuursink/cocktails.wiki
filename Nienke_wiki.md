@@ -119,6 +119,30 @@ This works fine as it is, but I still now need to loop twice through the cocktai
   
 The next lesson, I asked my teacher if this could be more efficient. The answer was yes, in theory it could, but it was a lot of work and would not do a lot to the actual loading time, and considering the time we have left. I have decided I should focus on something else and turn back to this if there is time.  
 
+# Week 8 
+
+## Feedback session with another group
+I did a test with other groups in my class. the idea was that they were going to give us feedback about our work. Test with group 3 feedback results;  
+
+- Make the background menu different compared to the home section for variety.
+- Increase the text size of menu items because thumbs can easily click on the wrong thing.
+- I like that the home screen refreshes by itself (cocktails).
+- Ask about the cocktail of the day if it’s useful: work out a few things. Add a button to see more about - the cocktail.
+- Look at the white space on the home screen.
+- The load time is too long when creating an account (signup page)***.
+- They like our gimmick but suggest saying where the cocktails are or require login first to view them. So show a message.
+- Make the session last longer; otherwise, it logs out quickly.
+- It's technically nice that when logged in, we can show the cocktail recipes.
+- Make the search bar more attractive. Show recently visited below it. A bit distracting from other websites.
+- Pay attention to the hierarchy on the homepage.
+- Refer to the main function earlier, guiding people to like things so you can lead them to your gimmick.
+- Search on another page.
+- Maybe place the search function/bar above.
+- Bring the logo to the home.
+- For the font, set the body text a bit differently.
+- The header font is nice.
+- Use a different font for the navigation.
+- Remove the underline from the link text.
 
 ## AJAX requests
 The next thing I am focusing on is trying to make the add to favorite button more user friendly by instead of the user having to go back and refresh the page, they can add something to their favorites without having to reload. I will do this with AJAX requests. I will research how this works first, these are the sources of my research:  
