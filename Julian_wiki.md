@@ -27,6 +27,10 @@ This is the jobstory I've created for our concept
 
 <img width="811" alt="Scherm­afbeelding 2025-03-05 om 15 16 03" src="https://github.com/user-attachments/assets/4dca51e7-3736-47a2-bb4e-1bb37f7230d3" />
 
+A quick idea I had for a logo that I can use in the wireframes
+![image](https://github.com/user-attachments/assets/dc7ea595-8326-46e4-b9e8-642cfb6322be)
+
+
 
 A. Orientation and Understanding
 
