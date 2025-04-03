@@ -94,4 +94,87 @@ I searched it up online how i could put a go back function, so the user can navi
 i also finished the styling for the detailpage. This took longer than it should have, because i was first trying to fix it with background image but that didn't workout so i chose to do it with a img and put it on position absolute with the parent on relative.
 ![image](https://github.com/user-attachments/assets/ccea2b0e-bcb2-4a32-913f-d242850821bf)
 
-what im going to do next is to make the loading animation and help a bit with the styling where it's neccesarry.
+what i'm going to do next is to make the loading animation and help a bit with the styling where it's neccesarry.
+
+## week 8
+This week i have been busy with the back button. i first tried to fix it with javascript, so the idea was that when you're on the home screen, you could only see the logo, name and menu. and when you're on another page you could see the back button. So i tried to fix it by searching for the best way possible, i asked AI but got results that were too difficult. so i tried searching online and fount this piece of code:     <a href="javascript:history.back()"><</a>
+with this code the user can go to the previous screen. i found it on this website: [here](https://stackoverflow.com/questions/8067510/onclick-javascript-to-make-browser-go-back-to-previous-page). After that i implemented the code in my website. 
+
+Furthermore, i worked on the footer. I made a simple footer. Firstly, i went to search for inspiration online; these are the results i found;
+![image](https://github.com/user-attachments/assets/a2310ebd-0caa-42bb-81b5-e86d9159a853)
+ 
+![image](https://github.com/user-attachments/assets/90ed1898-e30e-4e91-82ed-a75836cd7fac)
+
+![image](https://github.com/user-attachments/assets/111b8965-2ed8-4cb9-90d8-fc2c482708b8)
+
+Sadly i couldn't put a lot of content in the footer. After i was done the first time , i asked my teammates if it's good enough and what i could change, they told me that it was good and that i can only put the text centered. I took the feedback and implemented it in my footer. This was the end result of the footer;
+![image](https://github.com/user-attachments/assets/cb0f3ae0-9a8f-4496-8a88-a87ac0d3f095)
+
+I also worked on some parts of the detailpage, because it needed some touchups. The content of " what others also liked" on the page was not in a carousel yet. so i took the code from the homepage carousel and implemented in mine, but i edited a bit. My page was a bit different so i added some code;
+![image](https://github.com/user-attachments/assets/6c0ba265-f6db-42d9-9989-eec7fa67e7dc)
+
+This was the result of it;
+![image](https://github.com/user-attachments/assets/b7564ab3-7928-47f6-95cb-c1d72add5b54)
+
+After that i noticed that the page was slightly scrollable to the left. i checked where the error was and it was the background image. so i fixed it.
+
+This week i also worked on;
+* linking the check it out button to home
+* Making the logo clickable so you can go to 'home'
+* edit the menu so you have "Home, account and search"
+
+Furthermore, i worked on the errorpage. I started by asking ai the best way to do it. This was the result;
+* first install express ejs
+* make a errorpage ejs
+* add this code;
+// 404 Middleware
+app.use((req, res, next) => {
+    res.status(404).render("error", { errorMessage: "Pagina niet gevonden." });
+});
+
+// Algemene foutafhandeling
+app.use((err, req, res, next) => {
+    console.error(err.stack);
+    res.status(500).render("error", { errorMessage: "Interne serverfout." });
+});
+* lastly start the server.
+
+Befofe i implemented the code, i searched it up and checked how it worked. After that i placed it in my code and it didnt work. After that i tried doing it myself by adding res.render("pages/errorPage") on this page;
+![image](https://github.com/user-attachments/assets/0b7e3ca1-cd8c-4a3f-ab03-9b67f46b2dde)
+that should be working if i placed an invalid id in the url. Sadly, it didn't work. So i checked if the errorPage was linking good, so i put this code;
+![image](https://github.com/user-attachments/assets/39ee7313-6939-438e-9aed-9222f29dc708)
+
+I put in my url http://localhost:8000/errorPage. But i got the error 
+![image](https://github.com/user-attachments/assets/45a21b51-d37b-45c3-be66-a90d920c1b05)
+
+So i went to chatgpt and asked what the error could be and he said to check if everything is connected and check if i used the good names etc. I did everything but it still didnt work.
+AFter that i asked my teammates to check it for me, they told me what i could do or check but it still didnt work. So now i will ask my teacher what the problem is and how it can be solved.
+
+After that i made a separate vs code folder and put the basic things in there so i can still style the errorpage, with the thought that if the problem is fixed i can just put the code in my main code. So i started with the page by looking for inspiration, these are the ones i found;
+![image](https://github.com/user-attachments/assets/cbf2a8b5-4256-4088-a26a-c0a7cfc55c07)
+
+After that i got the idea of putting a gif as background image so its a fun way of showing a error. SO i went to look for broken glas gif or cocktail gif, and i found these;
+* [lemonade motion](https://www.pinterest.com/pin/lemonade-motion--646548090237294489/)
+* [cocktailglas shaking](https://giphy.com/stickers/naranja-jugo-juguito-qYXwV5tntZlpJQOhxi)
+* [Drink cocktail glas filling up](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgiphy.com%2Fstickers%2Ftransparent-nZmvW8LHk6f0ccnAED&psig=AOvVaw3m3S6PZJexYtCfgDlS-1jE&ust=1743755078044000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCJj2oIG4u4wDFQAAAAAdAAAAABAE)
+* [Glas pouring over](https://nl.pinterest.com/pin/19914423347302895/)
+* [Cat spilling drink](https://media1.giphy.com/media/xT9DPm0fgLPWuAqHaU/200w.gif?cid=6c09b952z7y3ruvz5tnnvno9l380uk5yju0wiybxic7zn2yf&ep=v1_gifs_search&rid=200w.gif&ct=g)
+
+After that i chose this one; 
+![image](https://github.com/user-attachments/assets/c0f8d2ab-251a-4480-b4d6-164dc8807e7d)
+
+So i added that in my website and put some styling. Eventually this was the end result.
+![image](https://github.com/user-attachments/assets/e00f8ddf-764e-4f26-bc46-47849e6fa43b)
+
+Additionally, i went to look for inspiration for our Readme and found these website;
+* [express ](https://github.com/expressjs/express?tab=readme-ov-file#readme)
+* [Next ejs](https://github.com/vercel/next.js?tab=readme-ov-file#readme)
+* [Code camp](https://github.com/freeCodeCamp/freeCodeCamp?tab=readme-ov-file#readme)
+
+After that i asked chatgpt about what i can put in there and gave me some tips, such as add;
+* Project Name
+* About this project
+* Features
+* Teammates
+
+After that i made a start with the readme and pushed it to the devmain.
