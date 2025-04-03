@@ -513,3 +513,17 @@ We added **filter** and **sort** buttons to the search page using the `<details>
 - We tried different approaches but decided to prioritize **functionality over form** for now, as it’s crucial that the features work before we focus on finer details of the UI.
 </details>
 
+
+## Like/Favorite Button  
+We worked on implementing the like/favorite button: 
+![Favorite button - final version](https://github.com/user-attachments/assets/aa2912df-9bf9-4629-93ab-3a000a826b85)
+
+We added some quick fixes to be ready for the user test
+
+Ahead of our **user test session**, I made quick styling adjustments to improve usability:  
+
+- **Styled the form and submit button**, as the form didn't have the right selectors in the CSS.  
+- **Fixed link styling** to work with a class so not all links were styled this way as this caused some problems.  
+- **Adjusted the menu** to be fully responsive.  
+
+
