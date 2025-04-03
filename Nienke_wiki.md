@@ -25,18 +25,17 @@ These are the wireframes I've made and the notes I got out of them:
 <img width="200" alt="wireframe notes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
 ## User Journey
-# Validating 
 
 To ensure we are on the right track and keep users in mind from the start, we will be doing a user journey. We have formulated the following questions
  
-## Introduction  
+### Introduction  
 Hi, we are working on a school project. We are studying web design and have been given the assignment to create a website that uses a database and develop a concept for it.  
 
 We would like to conduct a short user survey to validate our ideas so far and potentially gain new inspiration. Would you be willing to help us by answering a few questions?  
 
 It is important that you share your first impressions with us. There are no right or wrong answers—every piece of input is valuable to us.  
 
-## Concept  
+### Concept  
 We would like to present a concept to you to see if it interests you and whether it is something you would use.  
 
 **Concept:**  
@@ -46,11 +45,11 @@ An app where you can find cocktail recipes. You can filter by ingredients, taste
 - What appeals to you?  
 - What raises questions for you?  
 
-## More Recipes  
+### More Recipes  
 A potential feature could allow you to find additional cocktails for a party. You would specify how much extra money you are willing to spend, and the app would suggest recipes based on the ingredients you already have. This way, you can create a variety of cocktails without needing to buy too many extra ingredients.  
 - Would you use this feature?  
 
-## Color Themes  
+### Color Themes  
 - Which three colors do you associate with cocktails?  
 - Which color palette best suits cocktails?  
 - Which color palette do you find the most professional?  
@@ -58,15 +57,7 @@ A potential feature could allow you to find additional cocktails for a party. Yo
 ![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
 
 
-
-# User journey
-
-We went to the cocktailbar called NJOY, which our teacher recommended to us. It was very cozy and the people there were really nice! We We did some observations here about our target audience, asked some questions and of course tried out some cocktails.  
-
-<img width="550" alt="NJOY group picture" src="https://github.com/user-attachments/assets/705d8207-50e8-4110-af4e-f6fb8795e924" />
-<img width="250" alt="NJOY menu" src="https://github.com/user-attachments/assets/75ccfd5e-1918-4fe1-b219-12965b1d1de9" />
-
-## Our target audience
+## Results
 
 When we went to the cocktailbar, we noticed a few things:  
 - The age range varied more than we expected, with both younger and older patrons enjoying cocktails.
