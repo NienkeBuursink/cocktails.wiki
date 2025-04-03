@@ -110,6 +110,28 @@ Furthermore, i worked on the footer. I made a simple footer. Firstly, i went to 
 Sadly i couldn't put a lot of content in the footer. After i was done the first time , i asked my teammates if it's good enough and what i could change, they told me that it was good and that i can only put the text centered. I took the feedback and implemented it in my footer. This was the end result of the footer;
 ![image](https://github.com/user-attachments/assets/cb0f3ae0-9a8f-4496-8a88-a87ac0d3f095)
 
+I also did a test with other groups in my class. the idea was that they were going to give us feedback about our work.
+Test with group 3 feedback results;
+- Make the background menu different compared to the home section for variety.
+- Increase the text size of menu items because thumbs can easily click on the wrong thing.
+- I like that the home screen refreshes by itself (cocktails).
+- Ask about the cocktail of the day if it’s useful: work out a few things. Add a button to see more about the cocktail.
+- Look at the white space on the home screen.
+- The load time is too long when creating an account (signup page)***.
+- They like our gimmick but suggest saying where the cocktails are or require login first to view them. So show a message.
+- Make the session last longer; otherwise, it logs out quickly.
+- It's technically nice that when logged in, we can show the cocktail recipes.
+- Make the search bar more attractive. Show recently visited below it. A bit distracting from other websites.
+- Pay attention to the hierarchy on the homepage.
+- Refer to the main function earlier, guiding people to like things so you can lead them to your gimmick.
+- Search on another page.
+- Maybe place the search function/bar above.
+- Bring the logo to the home.
+- For the font, set the body text a bit differently.
+- The header font is nice.
+- Use a different font for the navigation.
+- Remove the underline from the link text.
+
 I also worked on some parts of the detailpage, because it needed some touchups. The content of " what others also liked" on the page was not in a carousel yet. so i took the code from the homepage carousel and implemented in mine, but i edited a bit. My page was a bit different so i added some code;
 ![image](https://github.com/user-attachments/assets/6c0ba265-f6db-42d9-9989-eec7fa67e7dc)
 
