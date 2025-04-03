@@ -128,6 +128,7 @@ I've made a new fucntion that should load the drinks when the page loads. this f
 Now we will have multiple carosels on the main page for different categorie's. Like populair drinks. Most of these categories are already part of the API so it shouldnt be to much work to add them to the page.
 So i should work like this. We load the drinks in by the API URL with "popular.php". Then we drag this array through the alcoholic_non_alcoholic filter. And then we have a function add this to an unorderdlist.
 
+# Week 7
 questions i have for class on the 27th of march.
 
 1. What would be an optimal way to load the cocktails on the main page.
