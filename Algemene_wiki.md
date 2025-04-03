@@ -299,10 +299,8 @@ We also set up the project root and basic styling.
 <details>  
 <summary>Hashing Passwords</summary>  
 
-We started this week by implementing bcrypt for password hashing. To understand how it works, we watched a video by Sam Meech-Ward:  
-[Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
-
-### Why bcrypt?  
+We started this week by implementing bcrypt for password hashing. 
+### Why did we use bcrypt?  
 - It is more secure than MD5 or SHA1 because hashed passwords cannot be easily reversed.  
 - It provides built-in salting, making brute force attacks much harder.  
 
