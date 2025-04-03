@@ -269,7 +269,9 @@ We reorganized our Figma workspace to improve collaboration.
 <details>  
 <summary>Project Setup</summary>  
 
-We set up the project root and basic styling.
+We created a repository in github and started on creating the right file structure and added routing for the basic pages.
+
+We also set up the project root and basic styling.
 
 **Project Root Setup:**  
 ![Project Root Setup](https://github.com/user-attachments/assets/f3adb4f6-4715-48ad-8397-609bb6c2255c)  
