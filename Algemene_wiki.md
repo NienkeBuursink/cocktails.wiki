@@ -294,6 +294,134 @@ We also set up the project root and basic styling.
 
 </details>  
 
+## Security and Authentication  
+
+<details>  
+<summary>Hashing Passwords</summary>  
+
+We started this week by implementing bcrypt for password hashing. To understand how it works, we watched a video by Sam Meech-Ward:  
+[Hashing Passwords in Node and Express using bcrypt](https://youtu.be/AzA_LTDoFqY?si=aRObV_mfOiELW8oq)  
+
+### Why bcrypt?  
+- It is more secure than MD5 or SHA1 because hashed passwords cannot be easily reversed.  
+- It provides built-in salting, making brute force attacks much harder.  
+
+While implementing bcrypt, we encountered some errors. Most of them we solved ourselves, but one issue was that bcrypt did not import properly. After research, we discovered that **require()** and **import** cannot be mixed in the same server. We decided to use **require()** exclusively because it is the default method and widely compatible.  
+[Require or import](https://medium.com/@interviewer.live/require-vs-import-in-node-js-understanding-the-difference-e45ae1d2e2d3)  
+
+![bcrypt implementation](https://github.com/user-attachments/assets/e973bc4f-c538-40ba-adaf-6acfa3df3370)  
+
+</details>  
+
+<details>  
+<summary>Security Enhancements</summary>  
+
+To enhance security, we implemented the following measures:  
+
+1. **Preventing Cross-Site Scripting (XSS)**  
+   - We used the **xss** package to sanitize inputs.  
+   - This prevents attackers from injecting scripts into URLs or forms by converting them into harmless text.  
+
+2. **Form Validation with Validator.js**  
+   - We used [validator.js](https://github.com/validatorjs/validator.js/) to validate and sanitize form inputs.  
+   - We had to refactor our code since grouping inputs together caused issues.  
+
+   ![validateSignUp](https://github.com/user-attachments/assets/2c28364e-c437-408e-9c13-733ea85a9e97)  
+
+3. **Improved Login Functionality**  
+   - Users can now log in using **either their email or username**.  
+   - This is how the updated `loggedIn` function looks:  
+
+   ![Login function](https://github.com/user-attachments/assets/ded475ec-9146-4188-907f-5042dd3aebc7)  
+
+### Next Steps  
+We are still debating how strict the password requirements should be (symbols, numbers, etc.). We will discuss this with our teammates.  
+
+</details>  
+
+---
+
+## User Features  
+
+<details>  
+<summary>Adding Favorites</summary>  
+
+We want users to be able to **favorite** cocktails they have tried.  
+
+- We added an **"Add to Favorites"** button in the EJS template.  
+- The button connects to the `/addFavorite` route on the server.  
+
+  ![Add to favorite button](https://github.com/user-attachments/assets/3629b663-26a4-46a3-a5fd-aa9062c108e1)  
+
+- When clicked, the cocktail is added to the user's database entry.  
+- Users can view their **favorites** on their profile page:  
+
+  ![Get favorite drinks](https://github.com/user-attachments/assets/75d91aae-03c6-407d-b4e7-347a9cc6d3f4)  
+
+### UI Improvements  
+We believe the button should be more visually intuitive, like:  
+- A **heart icon** that turns red when favorited.  
+- A **toggle feature** for adding/removing favorites easily.  
+
+We will discuss with our teammates how we can best implement this.  
+
+</details>  
+
+<details>  
+<summary>Toggle Favorite Function</summary>  
+
+### Backend Implementation  
+We asked our teammates about the button design, and they all agreed that a **toggle feature** is better than a basic button.  
+
+We coded the **backend functionality** for toggling favorites.  
+
+#### Debugging Issues  
+We faced a broad error that was difficult to track:  
+
+  ![idDrinkError](https://github.com/user-attachments/assets/8bb454e6-2bb7-4f10-b33f-d265ef20aaa3)  
+
+After debugging, we found the issue was in the **EJS button**, not the server code:  
+
+  **Incorrect EJS Code:**  
+  ![toggleFavEJSProblem](https://github.com/user-attachments/assets/16f6bf8c-9ac4-45ab-9397-2de74b49905a)  
+
+  **Fixed Version:**  
+  ![toggleFavEJSProblemSolved](https://github.com/user-attachments/assets/b6572e7e-b12b-442a-8453-5eb329aafb0a)  
+
+Now, the toggle function works!  
+
+  ![Toggle Favorite Server.js](https://github.com/user-attachments/assets/dafe4801-05cd-4371-b2f0-484397627b47)  
+
+### Next Steps  
+- Implement a **heart icon** that visually indicates favorite status.  
+- Allow users to remove favorites with the same button.  
+
+</details>  
+
+---
+
+## Exploring Other Users' Favorites  
+
+<details>  
+<summary>Displaying Related Favorites</summary>  
+
+Once the toggle function was working, we started **showing other users’ favorite cocktails** on the cocktail detail page.  
+
+We wrote the following function to display **similar favorited drinks**:  
+
+  ![detailPageServerFunction](https://github.com/user-attachments/assets/9273d62b-bb35-4124-a54b-4304251c7a40)  
+
+### Open Question  
+Currently, if a user favorites a cocktail that no one else has favorited yet, their **own** favorites appear as suggestions.  
+
+We are unsure whether:  
+1. We should keep this behavior.  
+2. We should **only** show favorites from other users (which might result in an empty section).  
+
+We will ask our teammates for feedback on this.  
+
+</details>  
+
 ## Session keys - Julian
 - 
 ## Image source and use
