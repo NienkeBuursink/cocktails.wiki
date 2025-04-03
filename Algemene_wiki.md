@@ -363,13 +363,8 @@ We believe the button should be more visually intuitive, like:
 
 We will discuss with our teammates how we can best implement this.  
 
-</details>  
-
-<details>  
-<summary>Toggle Favorite Function</summary>  
-
 ### Backend Implementation  
-We asked our teammates about the button design, and they all agreed that a **toggle feature** is better than a basic button.  
+We debated with our teammates about the button design, and we all agreed that a **toggle feature** is better than a basic button.  
 
 We coded the **backend functionality** for toggling favorites.  
 
@@ -395,10 +390,6 @@ Now, the toggle function works!
 - Allow users to remove favorites with the same button.  
 
 </details>  
-
----
-
-## Exploring Other Users' Favorites  
 
 <details>  
 <summary>Displaying Related Favorites</summary>  
