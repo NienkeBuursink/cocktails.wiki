@@ -286,6 +286,10 @@ Now if you log in and then log out, you wont be able to add favorite drinks and 
 Also fixed the detail page heartbutton, so now if you logged in the heart is already active. To do this I've made a javascript file for the detailpage. Using the same code as for the homepage and search page.
 <img width="422" alt="image" src="https://github.com/user-attachments/assets/3e6fb32e-9f63-49c5-8258-f032af30536d" />
 
+fixed this for the account page as well. for the account page i didnt need to add an extra javascript file. This is because the drinks shown in your account page are drinks you've already liked, so i can just add the favourited class to the html file.
+<img width="506" alt="image" src="https://github.com/user-attachments/assets/c59d794c-a962-44dc-8a08-dee6345fafb8" />
+<img width="425" alt="image" src="https://github.com/user-attachments/assets/8f6e65c8-5ce6-4b2a-8082-2b59d26d4663" />
+
 
 
 
