@@ -181,6 +181,7 @@ During the research, we discovered that our target audience was broader in age t
 <details>
 <summary>wireframes</summary>
 We created some me-fi wireframes to get a feel for how are website would look and the different pages we would need to work on.
+
 ![Wireframes](https://github.com/user-attachments/assets/4c904aa9-57e4-40b5-8033-59770bfa01ca)  
 </details>
 
