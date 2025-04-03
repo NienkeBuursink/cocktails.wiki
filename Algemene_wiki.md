@@ -411,6 +411,128 @@ We will ask our teammates for feedback on this.
 
 </details>  
 
+## Session Keys & Login Flow
+
+<details>
+<summary>Session Keys & Login Flow</summary>
+
+We implemented **session keys** into the server to handle user login and redirection based on session validation.
+
+- **Password Validation**: When a user logs in, their password is checked against the database. If it matches, a session is created, and they are redirected to their account page.
+- **Login Requirement**: If a user tries to access the account page without logging in, they are redirected to the login page.
+- **Hyperlink Security**: The account page is secured by hyperlink restrictions, meaning simply typing `/account` in the URL will not allow access without being logged in.
+</details>
+
+---
+
+## Birthday Checker & Content Filtering
+
+<details>
+<summary>Birthday Checker & Content Filtering</summary>
+
+We added a **birthday checker** to ensure users over 18 can see all cocktail choices, while users under 18 can only see mocktails or non-alcoholic drinks.
+
+### Implementation:
+- **User Age Check**: Upon logging in, the server checks the user's date of birth against today’s date. If the user is over 18, all drinks are shown; otherwise, only mocktails are displayed.
+- **CocktailAPI Adjustment**: The **CocktailAPI** was modified to show only mocktails when the user is logged out.
+- **Search Functionality Update**: We added custom filtering to the search function, excluding alcoholic drinks for non-logged-in users.
+</details>
+
+---
+
+## Home Page Carousel & Categories
+
+<details>
+<summary>Home Page Carousel & Categories</summary>
+
+We began implementing a **carousel** to display **current drinks** on the homepage, but ran into challenges along the way.
+
+### Approach:
+- **Loading Drinks**: We used the API with the URL `"popular.php"` to load popular drinks, filtered them by alcohol content, and added them to an unordered list.
+- **Multiple Carousels**: We plan to add multiple carousels for different categories like "popular drinks." Most of these categories are already available in the API.
+
+### Question:
+1. **Single vs Multiple Functions**: We questioned whether to have one large function to load all carousels (`showCocktailsOnLoad()`) or to have separate functions for each carousel.
+
+### Feedback:
+- The feedback suggested using **different functions for each carousel** step. This approach would help in debugging, as issues can be isolated more easily, and it allows for easier expansion of carousels without reworking the entire function.
+</details>
+
+---
+
+## Cocktail Fetching & User Authentication
+
+<details>
+<summary>Cocktail Fetching & User Authentication</summary>
+
+We optimized the **cocktail-fetching function** to make it smaller and more manageable. Now, it's easier to add new filter options if needed.
+
+### Changes:
+- **User Authentication**: We created a separate function to check if a user is logged in and if they are above 18.
+- **Filter Adjustment**: We discovered that categories like "popular" and "latest" drinks don't include non-alcoholic drinks, which results in empty carousels for these categories. We’ll address this issue later.
+</details>
+
+---
+
+## Carousel Function & Drink Count Display
+
+<details>
+<summary>Carousel Function & Drink Count Display</summary>
+
+We implemented a **carousel function** to load filtered drinks into the homepage carousel and added a feature to display the number of drinks in each category.
+
+- **Drink Count**: Each carousel now shows the number of drinks available, which provides users with better feedback.
+</details>
+
+---
+
+## Search Page Development
+
+<details>
+<summary>Search Page Development</summary>
+
+We started working on the **search page**, which is separated from the index page to improve load time and organize code.
+
+### Steps Taken:
+- **Wireframe**: A basic wireframe was created in **Figma** to plan the layout of the search page.
+- **Code Separation**: We moved the relevant code from the index page into a new EJS file and created a separate JavaScript file for the search functionality.
+
+### Reason for Separation:
+- **Page Load Speed**: The search page doesn’t require carousels or popular drinks, so separating the logic into different files helps improve performance.
+</details>
+
+---
+
+## Sorting & Filtering Options for Search
+
+<details>
+<summary>Sorting & Filtering Options for Search</summary>
+
+We added **filter** and **sort** buttons to the search page using the `<details>` HTML element for a smooth user experience without requiring JavaScript.
+
+### Issue:
+- When the **details** element was opened, the search results were pushed down, disrupting the layout.
+
+### Solutions Considered:
+- **Position Absolute**: We considered overlaying the details over the search results using `position: absolute`. However, this may cause issues with responsiveness later.
+- **Transition on Details**: We also tried adding a transition effect to smooth the opening of the details, but transitions do not work on the `<details>` element.
+- **Checkbox Solution**: We experimented with using a checkbox to show/hide the sorting options, but encountered an issue where the checkbox and details couldn't be activated simultaneously.
+
+### Final Outcome:
+- We tried different approaches but decided to prioritize **functionality over form** for now, as it’s crucial that the features work before we focus on finer details of the UI.
+</details>
+
+---
+
+## Final Thoughts
+
+<details>
+<summary>Final Thoughts</summary>
+
+We’ve encountered several challenges, especially with the search and filter functionalities, but are confident that we can resolve them with more tweaking. We’ve decided to prioritize **functionality** over **form** for now, as the goal is to make sure everything works before focusing on fine-tuning the UI.
+
+</details>
+
 ## Session keys - Julian
 - 
 ## Image source and use
