@@ -290,6 +290,15 @@ fixed this for the account page as well. for the account page i didnt need to ad
 <img width="506" alt="image" src="https://github.com/user-attachments/assets/c59d794c-a962-44dc-8a08-dee6345fafb8" />
 <img width="425" alt="image" src="https://github.com/user-attachments/assets/8f6e65c8-5ce6-4b2a-8082-2b59d26d4663" />
 
+On the homepage, the text en heartbutton would look pretty weird when the name of the drink is too long. I fixed this by editing the grid area of the name to be the full width of the grid, and adding onto the styling of the text to have it cut off the name with dots.
+<img width="412" alt="image" src="https://github.com/user-attachments/assets/9876bcea-2caa-4647-84b1-e977885d6c4e" />
+<img width="352" alt="image" src="https://github.com/user-attachments/assets/cf93d8ca-3726-4a57-9279-1e2fd5d5c9ef" />
+
+The end result looks like this -->
+
+<img width="382" alt="image" src="https://github.com/user-attachments/assets/52ed7f93-2b1a-42f4-b32f-a1a1cd28a17f" />
+
+
 
 
 
