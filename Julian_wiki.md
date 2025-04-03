@@ -1,4 +1,8 @@
 # Week 3
+
+
+![image](https://github.com/user-attachments/assets/33b93d9c-82a8-4360-a7d9-dc03331f54c4)
+
 In this week I worked on brainstorming for a name for our concept and helping with picking out colours for our stylesheet.
 <img width="336" alt="Scherm­afbeelding 2025-03-06 om 10 05 45" src="https://github.com/user-attachments/assets/3ffa7480-319d-44fb-bd92-472a64b43394" />
 adobe colour pickewr gebruikt om uit de moodboard color palletes te halen.
