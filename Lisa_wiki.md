@@ -357,12 +357,34 @@ Once most fixes were done, I tried to **run Stylelint** to check for errors. How
 <summary><h2>What I did this week</h2></summary>
 
 Cleaned up all css
+
+added comments to detailpage
+
+![Screenshot 2025-04-03 185002](https://github.com/user-attachments/assets/a2bcb43b-eda5-4016-ac7d-72c6da5a8cb4)
+
+Added comments and structure to general styling
+
 ![image 146](https://github.com/user-attachments/assets/0fa27830-a126-4199-ae7b-25dc2e1f1cb3)
 
+Added same nesting structure to all code
 
-# add data
+![Screenshot 2025-04-03 185309](https://github.com/user-attachments/assets/07fc665d-947e-4f4d-8d2b-2dc1d1e5a620)
 
-Fixed the menu button to an icon as "menu" was confusing and reminded people of restaurants, pointed out in usertest. Als added a little animation:
+Before:
+![image](https://github.com/user-attachments/assets/fc4ec56f-f415-4ba0-92c1-2ec84423d121)
+
+After
+
+![Screenshot 2025-04-03 185656](https://github.com/user-attachments/assets/4345324a-dee1-4679-ba44-02a427073816)
+
+![Screenshot 2025-04-03 185703](https://github.com/user-attachments/assets/0e01e757-45cd-4fac-95fc-1c74663f0efd)
+
+
+![Screenshot 2025-04-03 185819](https://github.com/user-attachments/assets/b6ff3472-511a-4806-a5ea-4c0c17100ec5)
+
+
+
+Fixed the menu button to an icon as "menu" was confusing and reminded people of restaurants, pointed out in usertest. Also added a little animation:
 
 
 ![image 147](https://github.com/user-attachments/assets/66e0d0ab-09b3-4445-9b86-ed3c11231b9b)
@@ -389,7 +411,33 @@ wrong grid layout on index:
 wrong styling on login page
 ![image 154](https://github.com/user-attachments/assets/25e4fb39-c810-4d46-aed0-b1de32a62c35)
 
-choose best background
+Somehow in the merge after the organizing merge had not pulled from dev-main correctly which resulted in the wrong code being uploaded. After a lot of trying i ended up merging the branch with the backup again. This fixed it.
+
+I tried to make the header sticky but this would not work. I did a lot of research on the internet in blogs and mdm but could not figure out why it did not work:
+![image 165](https://github.com/user-attachments/assets/cec7dc34-c764-46f3-95eb-32459abd9f5b)
+
+![image 168](https://github.com/user-attachments/assets/2ee4de68-d748-4da3-9509-85a9a9bf11a5)
+
+I asked perplexity and tried all the methods that were suggested but could not figure out why it would not work.
+
+
+![image 169](https://github.com/user-attachments/assets/9b8931b5-1710-46e8-a3c2-9c753cbf980a)
+![image 170](https://github.com/user-attachments/assets/0109b94d-a472-43b9-ba89-3db1930a57b7)
+
+I tried adding it to a different element which worked
+![image 172](https://github.com/user-attachments/assets/cfe81196-4a5a-40a5-954c-6b64856a1801)
+
+![image 171](https://github.com/user-attachments/assets/c978fdc1-0459-463a-8375-5b725f704efe)
+
+However no matter what i did the header would not be sticky.
+
+I wanted to make it sticky to better our navigation, we also had added a back-button, i did not know how to style this since I wanted to make it sticky together with the header. 
+
+This is what i ended up with:
+
+![Uploading Screenshot 2025-04-03 190647.png…]()
+
+I then made some iteration to choose best background for our search page.
 
 
 ![IMG-20250403-WA0014](https://github.com/user-attachments/assets/f81c8fcb-c2e6-4882-adfa-7e05618fc980)
