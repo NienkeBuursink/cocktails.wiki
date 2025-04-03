@@ -7,7 +7,8 @@ We will be documenting our progress here.
 ## Concept  
 
 <details>
-<summary>Initial Ideas</summary>
+<summary>Initial Idea Brainstorm</summary>
+We did a little brainstorm on what topic we would create our website.
 
 - Music -> already done last year  
 - Clothing  
@@ -35,8 +36,9 @@ We will be documenting our progress here.
 
 <details>
 <summary>API Based Concepts</summary>
+We also took a look at some api's to see if there was a cood one we wanted to use.
 
-- Pinterest  
+- Pinterest API
 - Museums/Art API: [Europeana API](https://pro.europeana.eu/discover-the-data/apis)  
 - Harry Potter, something with spells? API: [PotterAPI](https://github.com/fedeperin/potterapi)  
 - D&D characters API: [D&D 5e API](https://www.dnd5eapi.co/)  
@@ -88,7 +90,7 @@ We created a list of requirements inspired by our job stories to guide developme
 <details>
 <summary>Moodboard</summary>
 
-To gather inspiration, Lisa created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
+To gather inspiration, We created a Pinterest board with various designs that resonated with her or could be useful for our concept.  
 
 ![Moodboard](https://github.com/user-attachments/assets/ec1a161a-b540-4166-8cbb-19470beabe69)  
 
@@ -97,7 +99,8 @@ To gather inspiration, Lisa created a Pinterest board with various designs that 
 <details>
 <summary>Frosted Glass Effect</summary>
 
-We liked the **frosted glass effect** and wanted to incorporate it into our design.  
+We liked the **frosted glass effect** from the moodboard and wanted to incorporate it into our design. 
+So we tested it out: 
 
 ![Frosted Glass](https://github.com/user-attachments/assets/416e0539-b2d2-4e34-8704-7d46f98dbb3e)  
 
@@ -121,25 +124,19 @@ We fine-tuned it by selecting a final color scheme and typography:
 ## Feedback  
 
 <details>
-<summary>General Feedback</summary>
+<summary>Feedback from feedbacksession</summary>
 
+## General feedback (pther classmates)
 - Target Audience → Conduct research to validate assumptions.  
 - What makes our website unique?  
 
-</details>
 
-<details>
-<summary>Specific Feedback</summary>
-
+## Specific feedback for our concept
 - Add the concept phase to the wiki.  
 - Another team has the same theme—stay in touch to differentiate.  
 - Alcohol-free cocktails could make us unique.  
 
-</details>
-
-<details>
-<summary>Classmates’ Input</summary>
-
+## Classmates’ Input
 - Swap ingredients for alternatives (e.g., ginger instead of alcohol).  
 - Allow users to add tips, which can be approved by the community.  
 
@@ -152,7 +149,7 @@ We fine-tuned it by selecting a final color scheme and typography:
 <details>
 <summary>Visiting NJOY Cocktail Bar</summary>
 
-We visited **NJOY**, a recommended cocktail bar, to observe our target audience, ask questions, and test our ideas.  
+We visited **NJOY**, a recommended cocktail bar by our teacher, to observe our target audience, ask questions, and test our ideas.  
 
 ![NJOY Group Picture](https://github.com/user-attachments/assets/705d8207-50e8-4110-af4e-f6fb8795e924)  
 ![NJOY Menu](https://github.com/user-attachments/assets/75ccfd5e-1918-4fe1-b219-12965b1d1de9)  
@@ -181,8 +178,11 @@ We visited **NJOY**, a recommended cocktail bar, to observe our target audience,
 
 ## Wireframes  
 
+<details>
+<summary>wireframes</summary>
+We created some me-fi wireframes to get a feel for how are website would look and the different pages we would need to work on.
 ![Wireframes](https://github.com/user-attachments/assets/4c904aa9-57e4-40b5-8033-59770bfa01ca)  
-
+</details>
 ---
 
 ## Login Priorities  
