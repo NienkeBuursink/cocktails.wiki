@@ -64,9 +64,15 @@ I tried to think ahead about how we can make everything user-friendly. So, I cam
 ### D. Evaluation  
 The feedback from the user trip will help us improve our design. We found out that our target audience is actually way broader in age than we initially thought, so we’ll make adjustments to fit a wider group of people.
 
+The notes i made from the feedback session:
+![Screenshot 2025-04-03 190932](https://github.com/user-attachments/assets/457e4e01-d8ee-49ac-a9b4-97b377862fba)
+
 </details>
 
 # Week 5
+I made some notes in class for me and my teammates:
+![Screenshot 2025-04-03 191038](https://github.com/user-attachments/assets/6a7a8af5-d20f-458e-b3dc-56e4e97cf873)
+
 
 <details>
 <summary><h2>What I did this week</h2></summary>
@@ -142,6 +148,7 @@ Here’s a look at my Figma filter settings and the first attempt in code:
 
 Since this feature isn’t the highest priority right now, I’m going to focus on more essential tasks first—but I definitely want to revisit this challenge later on. 
 
+Finally I updated our general wiki to contain all mine and my teammates work
 </details>
 
 <details>
@@ -164,7 +171,11 @@ In the next iteration, I want to make sure we keep those tropical vibes, while a
 <summary><h2>Feedback questions</h2></summary>
 - Div in the header, is there a better way to achieve this?
 - Images (from api? if so do we fetch or in image file?
-- 
+
+
+Notes i made for the feedback session:
+![Screenshot 2025-04-03 191224](https://github.com/user-attachments/assets/c33c55d1-3f87-4d49-b3b0-baae304338b8)
+
 </details>
 
 # Week 6
@@ -225,6 +236,7 @@ https://codepen.io/fredericrous/pen/xxVXJYX
 
 ![Carousel Final Iteration](https://github.com/user-attachments/assets/968ceb1b-097b-4004-9b86-985d9f6cc355)
 
+Finally I updated our general wiki to contain all mine and my teammates work
 </details>
 
 <details>
@@ -284,6 +296,10 @@ I worked on implementing the like/favorite button.
 ![Menu fix](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
 *javascript for favourite button*  
 
+![image](https://github.com/user-attachments/assets/1e013033-57a9-4ddb-a602-45dfaa5287dd)
+
+![Screenshot 2025-04-03 191925](https://github.com/user-attachments/assets/7d4957bd-4f27-4d29-b3e4-64d4af079628)
+
 
   
 
@@ -301,8 +317,11 @@ Since we had a **user test session** coming up, I did quick styling adjustments 
 
 ![Submit button fix](https://github.com/user-attachments/assets/b2501440-643e-410f-a574-4809e3676e7f)  
 *Problems with the links in the menu*  
+Notes I made during testing session:
 
 
+![Screenshot 2025-04-03 191323](https://github.com/user-attachments/assets/418495e3-fb0e-433a-b46f-7e2a2630e421)
+I tried to document clearly so all my teammates knew what had to happen since not everyone was there and they were testing someone elses website. I also formulated clear to do's so everyone knew what they could work on.
 ---
 
 ### Carousel Fixes & Integration  
