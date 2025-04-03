@@ -31,31 +31,10 @@ A quick idea I had for a logo that I can use in the wireframes
 ![image](https://github.com/user-attachments/assets/dc7ea595-8326-46e4-b9e8-642cfb6322be)
 
 
-
-A. Orientation and Understanding
-
 I've thought about what functions and features an app like ours would have by thinking about what a user from our target audience would want to achieve. By doing this I've figured out that having to log into an account to access the app would discourage poeple from quickly using the app to search for recipies. Having as little clicks as possible to acces the content is key to a good flow. Having this be an optional feature is therefore a must.
 
-
-B. Visualization and Conceptualization
 Having sketched the wireframes first, i could compare my sketches to the rest of the team and from that combine our idea's into wireframes, 
 Using figma it makes the process faster and easier to change or add on to. 
-
-Welke belangen van de eindgebruiker heb je verwerkt in het concept?
-Hoe heb je ze gevalideerd?
-Welke keuzes heb je gemaakt om het ontwerp functioneel en gebruiksvriendelijk te maken voor de doelgroep?
-
-C. Prototyping and Development
-Hoe heb je de gekozen oplossingen verwerkt in het prototype? Welke code heb je daarvoor geschreven? Welk onderzoek heb je daarvoor gedaan?
-Welke teamafspraken, technieken, methoden en activiteiten (best-practices) heb je hierbij toegepast?
-Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te verbeteren?
-Welke methoden en technologieën heb je gebruikt om de kwaliteit van de code te verbeteren? 
-
-D. Evaluation
-Voldoet je prototype aan de randvoorwaarden die zijn gesteld? (validatie)
-Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
-Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
-
 
 # Week 4
 
@@ -78,23 +57,8 @@ Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen
 <img width="563" alt="image" src="https://github.com/user-attachments/assets/c441f1d8-7192-4ec3-a756-7e22d7d8e3dd" />
 <img width="1051" alt="image" src="https://github.com/user-attachments/assets/38d9fa7e-e8b8-4903-8a91-d12a146db412" />
 
-A. Orientation and Understanding
-
-B. Visualization and Conceptualization
-
-C. Prototyping and Development
-
-D. Evaluation
 
 # Week 5
-
-A. Orientation and Understanding
-
-B. Visualization and Conceptualization
-
-C. Prototyping and Development
-
-D. Evaluation
 
 This week i've also implemented the session keys into the server.
 
