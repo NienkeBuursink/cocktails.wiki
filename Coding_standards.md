@@ -75,7 +75,13 @@ Use view-width, vw (no percentage %).
 
 ### JavaScript
 
-### ESLint
+**Use:**\
+- semicolons
+- double quotation marks (") at all times, (exceptions possible if necessary)
 
-
-
+**Order of server**\
+- Setup
+- Session
+- Routes
+- Basic functions
+- Bigger functions
