@@ -75,11 +75,11 @@ Use view-width, vw (no percentage %).
 
 ### JavaScript
 
-**Use:**\
+Use:  
 - semicolons
 - double quotation marks (") at all times, (exceptions possible if necessary)
 
-**Order of server**\
+Order of server  
 - Setup
 - Session
 - Routes
