@@ -444,15 +444,6 @@ I tried adding it to a different element which worked
 ![image 171](https://github.com/user-attachments/assets/c978fdc1-0459-463a-8375-5b725f704efe)
 
 However no matter what i did the header would not be sticky.
-
-
-
-![Header not sticking](https://github.com/user-attachments/assets/cec7dc34-c764-46f3-95eb-32459abd9f5b)  
-*Initial attempt*  
-
-![Final workaround](https://github.com/user-attachments/assets/c978fdc1-0459-463a-8375-5b725f704efe)  
-  
-
 ---
 
 ## Applying User Test Feedback  
