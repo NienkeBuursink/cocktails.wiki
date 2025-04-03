@@ -278,6 +278,11 @@ on the client side javascript I've made a function that:
 <img width="576" alt="image" src="https://github.com/user-attachments/assets/ebf51120-b2b2-4341-8a65-11eedbb13da5" />
 Thsi function selects each list and checks the name of the drink and compares it to the userstatus.favoritedDrinks array. If it includes one of them, it adds the favourited class to the nearest button. 
 
+did some bug fixing as well
+<img width="254" alt="image" src="https://github.com/user-attachments/assets/fabbb2bb-c53b-4fe8-9ede-0a5ce377e891" />
+Changed the logout function so now it destroys the session instead of just setting userloggedin to false. 
+Now if you log in and then log out, you wont be able to add favorite drinks and cant look for alcoholic drinks. 
+
 
 
 
