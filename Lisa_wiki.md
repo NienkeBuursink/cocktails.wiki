@@ -351,3 +351,17 @@ Once most fixes were done, I tried to **run Stylelint** to check for errors. How
 
 </details>
 
+# Week 8
+
+<details>
+<summary><h2>What I did this week</h2></summary>
+choose best background
+
+
+![IMG-20250403-WA0014](https://github.com/user-attachments/assets/f81c8fcb-c2e6-4882-adfa-7e05618fc980)
+![IMG-20250403-WA0013](https://github.com/user-attachments/assets/50b2d75a-2143-4591-8ecf-6e4fb195e2b1)
+![IMG-20250403-WA0012](https://github.com/user-attachments/assets/c3503161-689a-42df-bb55-24decc48874f)
+![IMG-20250403-WA0011](https://github.com/user-attachments/assets/e6bc9499-a2a4-4bd6-9007-5d5fa7fc7583)
+
+</details>
+
