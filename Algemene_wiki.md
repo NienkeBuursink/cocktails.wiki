@@ -513,21 +513,3 @@ We added **filter** and **sort** buttons to the search page using the `<details>
 - We tried different approaches but decided to prioritize **functionality over form** for now, as it’s crucial that the features work before we focus on finer details of the UI.
 </details>
 
-
-
-
-
-## Session keys - Julian
-- 
-## Image source and use
-
-## Carousels
-
-## Favorite drinks
-
-## Favorited by others
-
-## Searching, sorting and filtering - Julian
-
-## logging in and signing up
-
