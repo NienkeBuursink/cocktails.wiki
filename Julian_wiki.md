@@ -248,7 +248,7 @@ So in this case i have three different filter types, alcoholic, glasstype and ca
 Each time a checkbox is ticked, the ID of the checkbox will be put into the "selected...types" for each filter option so the .include will check for these in the array and return this to filteredCocktails.
 
 
-
+# Week 8
 Now, a feature i want added to this page is that each time you check a filter or sort, the page gets immediately updated, instead of having a button that you have to click to apply filters, This makes everything feel a little quicker and removes an extra button click for the user. 
 I've done this by adding an event listener to each checkbox and label.
 
