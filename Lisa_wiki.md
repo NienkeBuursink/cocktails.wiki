@@ -333,7 +333,7 @@ I worked on implementing the like/favorite button:
 *Final version with animation*  
 
 ![JS for favorite button](https://github.com/user-attachments/assets/fbfb23e1-ae00-4f1a-908c-3f66ae4a9b13)  
-*Javascript*
+
 ---
 
 ## Quick Fixes for User Testing  
@@ -368,13 +368,10 @@ My backend teammate merged my **carousel styling** with the backend code that lo
 - My team had also **Combined the frontend code of the favorite button with backend functionality** and applied I this correctly to carousel items.  
 - **Fixed layout issues** caused by non-direct child elements after adding links by using `display: contents;`.  
 
-### Before & After  
 
 ![Carousel fixes](https://github.com/user-attachments/assets/136c6a78-fae0-48c6-9410-d372e90ad967)  
-*Making carousel items clickable*  
 
 ![Carousel grid fix](https://github.com/user-attachments/assets/ac8daa10-fd2a-4716-aa3e-07e2ffdf211f)  
-*Adjusting grid layout for correct display*  
 
 ---
 
@@ -408,7 +405,7 @@ After:
 ---
 
 ## Merge Issues & Styling Cleanup  
-A recent merge **broke the site’s styling** partly because a detail page stylesheet was applied globally in a partial instead of the specific html page.  
+A recent merge **broke the site’s styling** partly because a detail page stylesheet was applied globally in a partial instead of the specific html page and the dev-main was not correctly pulled which ended up merging incorrect code.  
 So I:
 - **Investigated merge history** to identify the issue.  
 - **Created a backup branch** to avoid losing correct code.  
@@ -422,7 +419,7 @@ So I:
 ![Login page styling issue](https://github.com/user-attachments/assets/25e4fb39-c810-4d46-aed0-b1de32a62c35)  
 *Incorrect styles on login page*  
 
-After several attempts, I resolved the issue by merging the **backup branch**.  
+After several attempts, I resolved the issue by merging the **backup branch** twice.  
 
 ---
 
@@ -433,7 +430,22 @@ I attempted to make the header sticky for **better navigation**, but it didn’t
 - **Asked Perplexity AI** for help and tested different solutions, but nothing worked.  
 - **Tested sticky on another element**, which worked but did not help me figure out why the header did not.  
 
-### Debugging Attempts  
+I tried to make the header sticky but this would not work. I did a lot of research on the internet in blogs and mdm but could not figure out why it did not work:
+![image 165](https://github.com/user-attachments/assets/cec7dc34-c764-46f3-95eb-32459abd9f5b)
+
+![image 168](https://github.com/user-attachments/assets/2ee4de68-d748-4da3-9509-85a9a9bf11a5)
+
+![image 169](https://github.com/user-attachments/assets/9b8931b5-1710-46e8-a3c2-9c753cbf980a)
+![image 170](https://github.com/user-attachments/assets/0109b94d-a472-43b9-ba89-3db1930a57b7)
+
+I tried adding it to a different element which worked
+![image 172](https://github.com/user-attachments/assets/cfe81196-4a5a-40a5-954c-6b64856a1801)
+
+![image 171](https://github.com/user-attachments/assets/c978fdc1-0459-463a-8375-5b725f704efe)
+
+However no matter what i did the header would not be sticky.
+
+
 
 ![Header not sticking](https://github.com/user-attachments/assets/cec7dc34-c764-46f3-95eb-32459abd9f5b)  
 *Initial attempt*  
