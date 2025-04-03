@@ -200,3 +200,8 @@ After that i asked chatgpt about what i can put in there and gave me some tips, 
 * Teammates
 
 After that i made a start with the readme and pushed it to the devmain.
+
+I asked the teacher about the problem and he gave me this code to use;
+![image](https://github.com/user-attachments/assets/7d8f920d-81c4-49ff-9c52-37f07f0e59f3)
+
+I used the code but it was still not working, so i decided to restart my computer, and i entered "nodemon server.js" and it finally worked. So now i am not sure if the earlier things worked, but now it works so i put the styling to the error page and it's working fine.
