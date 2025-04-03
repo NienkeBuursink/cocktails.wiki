@@ -18,6 +18,10 @@ Also asking for feedback on this and thinking about how we want to use colours i
 
 Ive worked on making the setup for the requirement list. I've written down the first 9 of the requirements and discussed with the team on whether a requirement is a must, should or could have. This way we could work out which features we must add to the app.
 
+This is the jobstory I've created for our concept
+![image](https://github.com/user-attachments/assets/b8e74ef4-199e-4b6b-9bbf-e4cab5faaed9)
+
+
 <img width="359" alt="Scherm­afbeelding 2025-03-05 om 15 11 16" src="https://github.com/user-attachments/assets/f75ab75c-4445-4342-9eda-56b1046493fc" />
 
 
