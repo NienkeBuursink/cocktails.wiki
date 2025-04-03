@@ -126,7 +126,7 @@ We fine-tuned it by selecting a final color scheme and typography:
 <details>
 <summary>Feedback from feedbacksession</summary>
 
-## General feedback (pther classmates)
+## General feedback (other classmates)
 - Target Audience → Conduct research to validate assumptions.  
 - What makes our website unique?  
 
