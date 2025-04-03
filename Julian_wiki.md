@@ -298,6 +298,11 @@ The end result looks like this -->
 
 <img width="382" alt="image" src="https://github.com/user-attachments/assets/52ed7f93-2b1a-42f4-b32f-a1a1cd28a17f" />
 
+fixed a bug where if you make an account, you get redirected to the account page of another user. The problem was that in the signed up function in the server, when creating a session, it searches for a user in the database, but because the new user was not yet in the database, it would look for the first user in the data and display that account.
+
+<img width="453" alt="image" src="https://github.com/user-attachments/assets/9df4edae-b0c2-404f-bf09-81da44fb7e17" />
+To fix it I changed the req.session.username = User.username; to req.session.username = newUser.username; and all the places in the fucntion where user was defined.
+
 
 
 
