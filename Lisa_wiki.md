@@ -355,6 +355,40 @@ Once most fixes were done, I tried to **run Stylelint** to check for errors. How
 
 <details>
 <summary><h2>What I did this week</h2></summary>
+
+Cleaned up all css
+![image 146](https://github.com/user-attachments/assets/0fa27830-a126-4199-ae7b-25dc2e1f1cb3)
+
+
+# add data
+
+Fixed the menu button to an icon as "menu" was confusing and reminded people of restaurants, pointed out in usertest. Als added a little animation:
+
+
+![image 147](https://github.com/user-attachments/assets/66e0d0ab-09b3-4445-9b86-ed3c11231b9b)
+![image 148](https://github.com/user-attachments/assets/914c8783-2637-4b12-aefd-f15e88839854)
+![image 149](https://github.com/user-attachments/assets/ebdf8fa1-f570-4339-be5b-3d4e9878d9a8)
+![image 150](https://github.com/user-attachments/assets/3f10a99a-f7e9-448e-99b4-2e28eb52d913)
+
+After i had pushed the dev main to main, there were two other merges to dev main, one of them broke the code as suddenly the styling looked off. 
+I tried to push my branch to deb main again since it was the most recent branch that still had the right code.
+After the push of organize/styles. dev main still wasnt fixed and somehow the style.css had not updated eitehr
+
+I checked this in github as well to make sure but it was the same story here
+I made a new branch from dev main to fix this bug.
+
+I also checked organize styles. and it said i could sync changes. TO make sure we kept a copy of the most recent correct branch i made onther branch from
+organize/styles to preserve it.
+
+I then synced the changes, this removed all of the code i had updated and made it go back to dev main
+
+I tried to see which merge made all of this happen, i had luckily merged dev main to main right before this happened so i knew it was after this.
+
+wrong grid layout on index:
+![image 153](https://github.com/user-attachments/assets/ee537d61-5363-4774-a504-4548d1c352b7)
+wrong styling on login page
+![image 154](https://github.com/user-attachments/assets/25e4fb39-c810-4d46-aed0-b1de32a62c35)
+
 choose best background
 
 
