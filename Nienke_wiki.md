@@ -158,7 +158,7 @@ I also designed and coded the account page. This is how that turned out:
 <img width="363" alt="accountCSS" src="https://github.com/user-attachments/assets/36fa59fd-7e38-41c1-a936-7df5c6301b7f" />
 
 ## Related favorites problem
-There was still one problem: when you are on a detail page, you can still see other users favorites even when they contain alcohol. I tried to fix this by checking each drink if it contains alcohol. This is the code I tried:  
+There was still one problem: when you are on a detail page, you can still see other users favorites even when they contain alcohol. I tried to fix this by checking each drink if it contains alcohol, I moved the carousel from the ejs to the js. This is the code I tried:  
 <img width="1221" alt="relatedFavsProblem" src="https://github.com/user-attachments/assets/9fef945e-14e8-4dca-a221-03e800c4969c" />  
 This gave a lot of confusion, I tried console logging a lot of the variables but the console did not actually log them. Considering the time remaining, I ended up switching my approach to one I have used before; Greying out the entire carousel:  
 <img width="1221" alt="relatedFavsProblemFixed" src="https://github.com/user-attachments/assets/dbe1f93e-8b84-426f-9f8f-3afc126e9028" />
