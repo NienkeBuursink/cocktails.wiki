@@ -165,7 +165,6 @@ This video above showed me it is possible to put a transition on details.
 I've tried using the code that was used in this video, and also using perplexity to help me out with error, But in the end i couldn't get the transition to work. So due to time constraints i've decided to prioritize functionality over form.
 
 
-##week 6
 I've added a function to sort the given array according to the text content of the summary. this text content changes when clicked on one of the items in the list. For now i've only added the name and latest sort functions as these are the easiest to make with the API that we have. 
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/95cbb24d-06a5-4c5e-acc0-a5c40450446d" />
 
