@@ -199,6 +199,137 @@ We created some me-fi wireframes to get a feel for how are website would look an
 
 </details>
 
+## Creating a Brand Identity  
+
+<details>  
+<summary>Styles and Visual Identity</summary>  
+
+This week, we focused on defining the signature style for our website. We brainstormed different styles and made some concrete decisions.  
+
+![Stylesheet Brainstorm](https://github.com/user-attachments/assets/91a637ac-62c7-41cf-910a-a95555fda573)  
+
+To validate our direction, we created two design styles: one playful and tropical, and the other elegant and chic.  
+
+![Variations Stylesheets](https://github.com/user-attachments/assets/68dcf3aa-5d20-42bb-be9e-a8b43acf3c01)  
+
+To showcase each style, we designed two homepage variations:  
+
+**Tropical Design:**  
+![Tropical](https://github.com/user-attachments/assets/6a738bb2-ca3f-4028-b141-1a0c33fcc8b9)  
+
+**Chic Design:**  
+![Chic](https://github.com/user-attachments/assets/4e531f70-26cd-4cc1-a127-285a3656f0fa)  
+
+After testing with classmates, we found that the tropical design was preferred. Since our concept is more DIY than a luxury experience, they felt it aligned better with our target audience. We also introduced a feature that allows users to create a cocktail menu within a budget, which resonated with them.  
+
+We refined the stylesheet and made sure the colors had enough contrast for accessibility:  
+
+**Final Stylesheet:**  
+![Final Stylesheet](https://github.com/user-attachments/assets/a3c06d54-282e-4050-8b77-228d6f06cc43)  
+
+**Contrast Check:**  
+![Contrast Check](https://github.com/user-attachments/assets/befed051-51f5-4b17-844e-bdbcc1b1e734)  
+
+</details>  
+
+<details>  
+<summary>Logo and Typography</summary>  
+
+We worked on logo iterations and asked our teammates for their preferences:  
+
+![Logo Iterations](https://github.com/user-attachments/assets/5b4a350d-9568-4dd2-9cea-90b0a6c38a8b)  
+
+We also researched text styles, as feedback from peers suggested that our initial font sizes were too small:  
+
+![Font Size Issue](https://github.com/user-attachments/assets/a386a5cf-a8e6-4e59-9db3-59f018a412d8)  
+
+</details>  
+
+---
+
+## User Research  
+
+<details>  
+<summary>User Trip and Testing</summary>  
+
+To ensure our design choices align with our users, we prepared a document with questions for our user trip.  
+
+![User Trip](https://github.com/user-attachments/assets/a16aa33d-c966-4604-8572-091ca7d64050)  
+
+During the research, we discovered that our target audience was broader in age than expected. We will adjust our design to fit a wider range of users.  
+
+</details>  
+
+---
+
+## Development Process  
+
+<details>  
+<summary>Figma Organization</summary>  
+
+We reorganized our Figma workspace to improve collaboration.  
+
+**Before:**  
+![Before Figma Organization](https://github.com/user-attachments/assets/c6995337-296a-4ab4-bc78-829966a720d5)  
+
+**After:**  
+![After Figma Organization](https://github.com/user-attachments/assets/63d7f068-232b-4529-89f1-8959a1d76752)  
+
+</details>  
+
+<details>  
+<summary>Project Setup</summary>  
+
+We set up the project root and basic styling so our front-end teammate could start working as well.  
+
+**Project Root Setup:**  
+![Project Root Setup](https://github.com/user-attachments/assets/f3adb4f6-4715-48ad-8397-609bb6c2255c)  
+
+**Basic Styling:**  
+![Basic Styling](https://github.com/user-attachments/assets/5f47f24d-0584-4759-860a-cc7b0e9dde72)  
+
+</details>  
+
+<details>  
+<summary>Image Styling and Filters</summary>  
+
+We tested different settings for images from our database to ensure consistency in style across the website.  
+
+![Image Settings Test](https://github.com/user-attachments/assets/6f80fffd-502b-4661-ac83-1abcf9886e58)  
+
+We also attempted to code the image filter we designed in Figma. However, translating Figma’s settings into CSS was more complex than expected.  
+
+**Figma Filter Settings:**  
+![Figma Filter Settings](https://github.com/user-attachments/assets/306ae6d0-18c3-4611-9190-98b884c3ecf3)  
+
+**First Code Attempt:**  
+![Code Attempt](https://github.com/user-attachments/assets/bffcdd14-5a08-4d53-9948-90ce0f42b60f)  
+
+Since this is not a priority feature, we will revisit it later.  
+
+</details>  
+
+---
+
+## Feedback  
+
+<details>  
+<summary>Class Feedback</summary>  
+
+- The **tropical design** was preferred over the chic style.  
+- The **colorful approach** fits our DIY concept better than a luxury aesthetic.  
+- A **budget-based cocktail menu** was suggested as a great feature.  
+
+</details>  
+
+<details>  
+<summary>Technical Feedback & Questions</summary>  
+
+- **Header div:** Is there a better way to structure this?  
+- **Images from API:** Should we fetch them dynamically or store them locally?  
+
+</details>  
+
 ## Session keys - Julian
 - 
 ## Image source and use
