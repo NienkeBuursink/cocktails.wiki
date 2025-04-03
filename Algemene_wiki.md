@@ -337,6 +337,17 @@ We are still debating how strict the password requirements should be (symbols, n
 
 </details>  
 
+
+<details>
+<summary>Session Keys & Login Flow</summary>
+
+We implemented **session keys** into the server to handle user login and redirection based on session validation.
+
+- **Password Validation**: When a user logs in, their password is checked against the database. If it matches, a session is created, and they are redirected to their account page.
+- **Login Requirement**: If a user tries to access the account page without logging in, they are redirected to the login page.
+- **Hyperlink Security**: The account page is secured by hyperlink restrictions, meaning simply typing `/account` in the URL will not allow access without being logged in.
+</details>
+
 ---
 
 ## User Features  
@@ -411,18 +422,6 @@ We will ask our teammates for feedback on this.
 
 </details>  
 
-## Session Keys & Login Flow
-
-<details>
-<summary>Session Keys & Login Flow</summary>
-
-We implemented **session keys** into the server to handle user login and redirection based on session validation.
-
-- **Password Validation**: When a user logs in, their password is checked against the database. If it matches, a session is created, and they are redirected to their account page.
-- **Login Requirement**: If a user tries to access the account page without logging in, they are redirected to the login page.
-- **Hyperlink Security**: The account page is secured by hyperlink restrictions, meaning simply typing `/account` in the URL will not allow access without being logged in.
-</details>
-
 ---
 
 ## Birthday Checker & Content Filtering
@@ -430,7 +429,7 @@ We implemented **session keys** into the server to handle user login and redirec
 <details>
 <summary>Birthday Checker & Content Filtering</summary>
 
-We added a **birthday checker** to ensure users over 18 can see all cocktail choices, while users under 18 can only see mocktails or non-alcoholic drinks.
+Since we are working with alcoholic drinks we have brainstormed a bit on how we can make it ethical. We added a **birthday checker** to ensure users over 18 can see all cocktail choices, while users under 18 can only see mocktails or non-alcoholic drinks. 
 
 ### Implementation:
 - **User Age Check**: Upon logging in, the server checks the user's date of birth against today’s date. If the user is over 18, all drinks are shown; otherwise, only mocktails are displayed.
@@ -455,7 +454,15 @@ We began implementing a **carousel** to display **current drinks** on the homepa
 1. **Single vs Multiple Functions**: We questioned whether to have one large function to load all carousels (`showCocktailsOnLoad()`) or to have separate functions for each carousel.
 
 ### Feedback:
-- The feedback suggested using **different functions for each carousel** step. This approach would help in debugging, as issues can be isolated more easily, and it allows for easier expansion of carousels without reworking the entire function.
+- The feedback suggested using **different functions for each carousel** . This approach would help in debugging, as issues can be isolated more easily, and it allows for easier expansion of carousels without reworking the entire function.
+</details>
+
+<details>
+<summary>Carousel Function & Drink Count Display</summary>
+
+We implemented a **carousel function** to load filtered drinks into the homepage carousel and added a feature to display the number of drinks in each category.
+
+- **Drink Count**: Each carousel now shows the number of drinks available, which provides users with better feedback.
 </details>
 
 ---
@@ -474,19 +481,7 @@ We optimized the **cocktail-fetching function** to make it smaller and more mana
 
 ---
 
-## Carousel Function & Drink Count Display
-
-<details>
-<summary>Carousel Function & Drink Count Display</summary>
-
-We implemented a **carousel function** to load filtered drinks into the homepage carousel and added a feature to display the number of drinks in each category.
-
-- **Drink Count**: Each carousel now shows the number of drinks available, which provides users with better feedback.
-</details>
-
----
-
-## Search Page Development
+## Search Page 
 
 <details>
 <summary>Search Page Development</summary>
@@ -500,10 +495,6 @@ We started working on the **search page**, which is separated from the index pag
 ### Reason for Separation:
 - **Page Load Speed**: The search page doesn’t require carousels or popular drinks, so separating the logic into different files helps improve performance.
 </details>
-
----
-
-## Sorting & Filtering Options for Search
 
 <details>
 <summary>Sorting & Filtering Options for Search</summary>
@@ -524,14 +515,9 @@ We added **filter** and **sort** buttons to the search page using the `<details>
 
 ---
 
-## Final Thoughts
 
-<details>
-<summary>Final Thoughts</summary>
 
-We’ve encountered several challenges, especially with the search and filter functionalities, but are confident that we can resolve them with more tweaking. We’ve decided to prioritize **functionality** over **form** for now, as the goal is to make sure everything works before focusing on fine-tuning the UI.
 
-</details>
 
 ## Session keys - Julian
 - 
