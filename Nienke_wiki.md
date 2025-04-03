@@ -176,6 +176,9 @@ This works fine as it is, but I still now need to loop twice through the cocktai
   
 The next lesson, I asked my teacher if this could be more efficient. The answer was yes, in theory it could, but it was a lot of work and would not do a lot to the actual loading time, and considering the time we have left. I have decided I should focus on something else and turn back to this if there is time.  
 
+For next time:  
+I had not asked for feedback in a while when making the first iteration of the functions. In the future I will try to validate how useful my code is by asking my teachers (or other experts) earlier in the process of making it. Especially when the functions are big and important like these were.
+
 # Week 8 
 
 ## Feedback session with another group
