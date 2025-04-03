@@ -466,3 +466,19 @@ I experimented with different **backgrounds for the search page** and compared r
 
 </details>
 
+<details>  
+<summary><h2>Competencies</h2></summary>  
+
+### A. Orientation and Understanding  
+This week, I focused on improving both the visual and technical aspects of the project. I researched styling techniques for SVG icons and experimented with different ways to integrate them efficiently. I also explored solutions for making a header sticky, troubleshooting issues through online research and testing. Additionally, I worked on fixing grid layout problems caused by structural changes in the HTML and investigated ways to maintain styling consistency after merging backend and frontend components.  
+
+### B. Visualization and Conceptualization  
+The main user-related improvements this week included refining the favorite button and adjusting the menu design based on user testing feedback. I switched the menu label to an icon because users associated the word "menu" with restaurants, which led to confusion. To further enhance usability, I tested animations and styling updates to ensure the interface remained intuitive. The changes were validated by iterating on feedback from testing sessions.  
+
+### C. Prototyping and Development  
+I implemented various fixes in the prototype, including improving the carousel functionality, integrating the favorite button with backend data, and adjusting styling inconsistencies. To solve layout issues, I used `display: contents;` to ensure elements inside a grid remained structured correctly. Additionally, I cleaned up the CSS, added comments for clarity, and ensured consistency across stylesheets. I also attempted to run Stylelint but had to first fix errors in the code.  
+
+### D. Evaluation  
+Throughout the week, I validated improvements through user testing and debugging sessions. The favorite button and menu changes were tested for usability, and I documented styling inconsistencies caused by recent merges. After investigating the issues, I restored the correct styles from a backup branch. If I were to improve anything in the next iteration, I would focus on further refining navigation, particularly making the header sticky and enhancing the back-button functionality.  
+
+</details>  
