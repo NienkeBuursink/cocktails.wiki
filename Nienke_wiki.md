@@ -24,7 +24,73 @@ These are the wireframes I've made and the notes I got out of them:
 <img width="500" alt="wireframe first sketches" src="https://github.com/user-attachments/assets/6a2ce572-bf07-4536-9eaa-27db65cf23c0" />
 <img width="200" alt="wireframe notes" src="https://github.com/user-attachments/assets/0fc631c5-561b-4b59-80cf-a464ec6a095e" />
 
+## User Journey
+# Validating 
 
+To ensure we are on the right track and keep users in mind from the start, we will be doing a user journey. We have formulated the following questions
+ 
+## Introduction  
+Hi, we are working on a school project. We are studying web design and have been given the assignment to create a website that uses a database and develop a concept for it.  
+
+We would like to conduct a short user survey to validate our ideas so far and potentially gain new inspiration. Would you be willing to help us by answering a few questions?  
+
+It is important that you share your first impressions with us. There are no right or wrong answers—every piece of input is valuable to us.  
+
+## Concept  
+We would like to present a concept to you to see if it interests you and whether it is something you would use.  
+
+**Concept:**  
+An app where you can find cocktail recipes. You can filter by ingredients, taste, type of alcohol, etc. Additionally, you can fill out a short questionnaire to receive a personalized recipe recommendation. Within the app, you can discover even more recipes in various ways (homepage, related recipes). Think of it as a cocktail version of the Allerhande app.  
+
+- What are your first reactions?  
+- What appeals to you?  
+- What raises questions for you?  
+
+## More Recipes  
+A potential feature could allow you to find additional cocktails for a party. You would specify how much extra money you are willing to spend, and the app would suggest recipes based on the ingredients you already have. This way, you can create a variety of cocktails without needing to buy too many extra ingredients.  
+- Would you use this feature?  
+
+## Color Themes  
+- Which three colors do you associate with cocktails?  
+- Which color palette best suits cocktails?  
+- Which color palette do you find the most professional?  
+
+![coloroptions](https://github.com/user-attachments/assets/8a75e1fb-11cb-4068-b85b-2a4fa9c30b45)
+
+
+
+# User journey
+
+We went to the cocktailbar called NJOY, which our teacher recommended to us. It was very cozy and the people there were really nice! We We did some observations here about our target audience, asked some questions and of course tried out some cocktails.  
+
+<img width="550" alt="NJOY group picture" src="https://github.com/user-attachments/assets/705d8207-50e8-4110-af4e-f6fb8795e924" />
+<img width="250" alt="NJOY menu" src="https://github.com/user-attachments/assets/75ccfd5e-1918-4fe1-b219-12965b1d1de9" />
+
+## Our target audience
+
+When we went to the cocktailbar, we noticed a few things:  
+- The age range varied more than we expected, with both younger and older patrons enjoying cocktails.
+- Groups of friends made up the majority of guests, emphasising the social aspect of cocktails.
+- Presentation and aesthetics played a role, as guests took photos and selfies with their drinks before sipping.
+- The patrons and staff were very easy to talk to, they recommended us a few drinks. This only confirms the social dynamic they have going on.
+
+## Test results
+
+### First impressions
+The people there very enthusiastic about our idea. Here are some of the important things they said:  
+- They found the idea very useful, since they sometimes struggled with finding easy recipes online with specific ingredients. 
+- Others that did not yet have made cocktails of their own would also like to try it sometimes, this app would lower the threshold for them to make that first step.
+- They wondered how the filtering would work. Could they **exclude** ingredients they don't like, or only search for drinks that **include** that specific ingredient?
+- They asked if the app would include virgin cocktails too.
+
+### Party feature
+The feature for cocktail party's sounded like an interesting feature to the patrons there. They said it would be a fun idea to be able to find cocktails which would fit the theme that they had for their party.  
+For the staff it wasn't often they actually hosted a cocktail party at home since it was already their job. 
+
+### Colorscheme
+We asked for what color scheme they would find more appealing. From the four that we picked out, they chose the one displayed below here. 
+<img width="1017" alt="Scherm­afbeelding 2025-03-06 om 10 25 42" src="https://github.com/user-attachments/assets/745e9282-7c51-4020-89ce-048bab514f17" />
+The staff thought this one felt more chique and exclusive with the dark red tones. Funnily enough their own cocktail bar fell mostly under this color scheme.
 
 # Week 4
 
